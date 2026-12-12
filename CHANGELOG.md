@@ -4,7 +4,7 @@ All notable changes to this archive are listed here. Releases use [semantic vers
 
 ---
 
-## [1.0.0] — 2026-12-09
+## [1.0.0] — 2026-12-12
 
 ### Added
 
