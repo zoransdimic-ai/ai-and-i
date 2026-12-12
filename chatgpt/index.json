@@ -1,0 +1,1305 @@
+[
+  {
+    "title": "Space: Cosmic Vastness & Exploration",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2023-11-24T13:04:52.380698Z",
+    "updated_utc": "2023-11-24T13:16:59.457411Z",
+    "conversation_uuid": "4d01903a-be23-4a88-a1f4-b022d2d0a3d9",
+    "messages": 12,
+    "message_records": 12,
+    "model": "text-davinci-002-render-sha",
+    "models": [
+      "text-davinci-002-render-sha"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 0,
+    "thinking_kind": "none",
+    "language": "en",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2023-11-24_space-cosmic-vastness-exploration.md",
+    "file_json": "chatgpt/raw/2023-11-24_space-cosmic-vastness-exploration.json",
+    "tags": []
+  },
+  {
+    "title": "Perm. and Permeab. of Space",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2023-04-02T00:56:01.904793Z",
+    "updated_utc": "2023-10-15T14:54:43.035989Z",
+    "conversation_uuid": "5b56e44a-bc6a-41a4-b94d-b47bb1ceaa40",
+    "messages": 108,
+    "message_records": 108,
+    "model": "text-davinci-002-render-sha",
+    "models": [
+      "text-davinci-002-render-sha"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 3,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 0,
+    "thinking_kind": "none",
+    "language": "en",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2023-04-02_perm-and-permeab-of-space.md",
+    "file_json": "chatgpt/raw/2023-04-02_perm-and-permeab-of-space.json",
+    "tags": []
+  },
+  {
+    "title": "Energy to Heat Water",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2024-11-10T13:24:37.423487Z",
+    "updated_utc": "2024-11-10T13:24:46.761521Z",
+    "conversation_uuid": "6730b415-3f64-800a-be31-404806fecd01",
+    "messages": 2,
+    "message_records": 2,
+    "model": "gpt-4o",
+    "models": [
+      "gpt-4o"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 0,
+    "thinking_kind": "none",
+    "language": "en",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2024-11-10_energy-to-heat-water.md",
+    "file_json": "chatgpt/raw/2024-11-10_energy-to-heat-water.json",
+    "tags": []
+  },
+  {
+    "title": "Why Liquids Form Spheres",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2024-11-15T22:57:21.378016Z",
+    "updated_utc": "2026-07-21T11:14:16.474102Z",
+    "conversation_uuid": "6737d1d1-22a0-800a-aa3d-3c2faeda4f02",
+    "messages": 2,
+    "message_records": 2,
+    "model": "gpt-4o",
+    "models": [
+      "gpt-4o"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 0,
+    "thinking_kind": "none",
+    "language": "en",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2024-11-15_why-liquids-form-spheres.md",
+    "file_json": "chatgpt/raw/2024-11-15_why-liquids-form-spheres.json",
+    "tags": []
+  },
+  {
+    "title": "Foton-foton sudar i efekti",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2025-02-06T11:52:19.675068Z",
+    "updated_utc": "2025-02-06T14:19:48.542958Z",
+    "conversation_uuid": "67a4a273-79f8-800a-94d8-a0bc326bc1f2",
+    "messages": 8,
+    "message_records": 8,
+    "model": "gpt-4o",
+    "models": [
+      "gpt-4o"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 0,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2025-02-06_foton-foton-sudar-i-efekti.md",
+    "file_json": "chatgpt/raw/2025-02-06_foton-foton-sudar-i-efekti.json",
+    "tags": []
+  },
+  {
+    "title": "Komentar na dokument",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2025-06-16T23:37:28.697020Z",
+    "updated_utc": "2026-02-12T12:39:50.434855Z",
+    "conversation_uuid": "6850aab8-5610-800a-a043-5d99cbdf4f11",
+    "messages": 8,
+    "message_records": 8,
+    "model": "gpt-4o",
+    "models": [
+      "gpt-4o"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 0,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2025-06-16_komentar-na-dokument.md",
+    "file_json": "chatgpt/raw/2025-06-16_komentar-na-dokument.json",
+    "tags": []
+  },
+  {
+    "title": "Analiza filozofskog eseja",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2025-06-25T22:22:04.085693Z",
+    "updated_utc": "2025-06-25T22:40:07.772401Z",
+    "conversation_uuid": "685c768b-a9c0-800a-ae69-a1c7b6036570",
+    "messages": 2,
+    "message_records": 4,
+    "model": "o4-mini",
+    "models": [
+      "o4-mini"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 2,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2025-06-25_analiza-filozofskog-eseja.md",
+    "file_json": "chatgpt/raw/2025-06-25_analiza-filozofskog-eseja.json",
+    "tags": []
+  },
+  {
+    "title": "Komentar na dokument",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2025-06-30T14:20:53.028572Z",
+    "updated_utc": "2025-06-30T21:40:09.508225Z",
+    "conversation_uuid": "68629d44-d80c-800a-b5c5-d887e4cc08c6",
+    "messages": 6,
+    "message_records": 6,
+    "model": "gpt-4o",
+    "models": [
+      "gpt-4o"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 0,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2025-06-30_komentar-na-dokument.md",
+    "file_json": "chatgpt/raw/2025-06-30_komentar-na-dokument.json",
+    "tags": []
+  },
+  {
+    "title": "Komentar na tekst",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2025-07-01T22:59:44.143509Z",
+    "updated_utc": "2025-07-01T23:21:22.386057Z",
+    "conversation_uuid": "6864685f-df0c-800a-8a2e-0112cae0c57b",
+    "messages": 4,
+    "message_records": 4,
+    "model": "gpt-4o",
+    "models": [
+      "gpt-4o"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 0,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2025-07-01_komentar-na-tekst.md",
+    "file_json": "chatgpt/raw/2025-07-01_komentar-na-tekst.json",
+    "tags": []
+  },
+  {
+    "title": "Analiza filozofskih osnova",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2025-07-02T21:27:56.235903Z",
+    "updated_utc": "2026-02-12T12:37:14.608428Z",
+    "conversation_uuid": "6865a45b-fdd0-800a-a2cf-862119197757",
+    "messages": 2,
+    "message_records": 2,
+    "model": "gpt-4o",
+    "models": [
+      "gpt-4o"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 0,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2025-07-02_analiza-filozofskih-osnova.md",
+    "file_json": "chatgpt/raw/2025-07-02_analiza-filozofskih-osnova.json",
+    "tags": []
+  },
+  {
+    "title": "Komentar na tekst",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2025-07-12T22:12:50.520424Z",
+    "updated_utc": "2026-02-14T17:26:26.092111Z",
+    "conversation_uuid": "6872dde2-624c-800a-896a-32e3fb06bf42",
+    "messages": 6,
+    "message_records": 6,
+    "model": "gpt-4o",
+    "models": [
+      "gpt-4o"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 0,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2025-07-12_komentar-na-tekst.md",
+    "file_json": "chatgpt/raw/2025-07-12_komentar-na-tekst.json",
+    "tags": []
+  },
+  {
+    "title": "Analiza dokumenta i komentar",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2025-07-13T15:33:18.733933Z",
+    "updated_utc": "2025-07-13T15:37:01.864766Z",
+    "conversation_uuid": "6873d1be-76f4-800a-a1ac-b437911c0eee",
+    "messages": 2,
+    "message_records": 2,
+    "model": "gpt-4o",
+    "models": [
+      "gpt-4o"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 0,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2025-07-13_analiza-dokumenta-i-komentar.md",
+    "file_json": "chatgpt/raw/2025-07-13_analiza-dokumenta-i-komentar.json",
+    "tags": []
+  },
+  {
+    "title": "Higgs Boson Detection Details",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2025-07-13T16:19:59.582388Z",
+    "updated_utc": "2025-07-13T16:51:34.290771Z",
+    "conversation_uuid": "6873dcaf-6b5c-800a-825d-2301adfdc170",
+    "messages": 10,
+    "message_records": 10,
+    "model": "gpt-4o",
+    "models": [
+      "gpt-4o"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 0,
+    "thinking_kind": "none",
+    "language": "en",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2025-07-13_higgs-boson-detection-details.md",
+    "file_json": "chatgpt/raw/2025-07-13_higgs-boson-detection-details.json",
+    "tags": []
+  },
+  {
+    "title": "Tekst o postojanju",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2025-07-21T07:05:46.527364Z",
+    "updated_utc": "2026-10-11T17:14:10.104696Z",
+    "conversation_uuid": "687de6ca-2c64-800a-b22b-416815707b73",
+    "messages": 46,
+    "message_records": 46,
+    "model": "gpt-4o",
+    "models": [
+      "gpt-4o"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics",
+      "ancient-knowledge"
+    ],
+    "branch_messages_omitted": 2,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 0,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2025-07-21_tekst-o-postojanju.md",
+    "file_json": "chatgpt/raw/2025-07-21_tekst-o-postojanju.json",
+    "tags": []
+  },
+  {
+    "title": "Validnost teorije postojanja",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2025-07-22T19:17:42.567799Z",
+    "updated_utc": "2025-09-21T18:46:25.086237Z",
+    "conversation_uuid": "687fe3d6-5764-800a-8950-c3e01fa88395",
+    "messages": 2,
+    "message_records": 2,
+    "model": "gpt-4o",
+    "models": [
+      "gpt-4o"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 0,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2025-07-22_validnost-teorije-postojanja.md",
+    "file_json": "chatgpt/raw/2025-07-22_validnost-teorije-postojanja.json",
+    "tags": []
+  },
+  {
+    "title": "Gravitaciono skretanje fotona",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2025-08-13T09:25:44.437078Z",
+    "updated_utc": "2026-07-21T18:25:38.139565Z",
+    "conversation_uuid": "689c5990-c36c-8327-95c2-6bf16661322a",
+    "messages": 234,
+    "message_records": 270,
+    "model": "multiple",
+    "models": [
+      "gpt-5-thinking",
+      "gpt-5"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 1,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 36,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2025-08-13_gravitaciono-skretanje-fotona.md",
+    "file_json": "chatgpt/raw/2025-08-13_gravitaciono-skretanje-fotona.json",
+    "tags": []
+  },
+  {
+    "title": "Analiza anihilacije fotona",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2025-08-30T13:39:24.262929Z",
+    "updated_utc": "2025-10-24T11:16:50.127573Z",
+    "conversation_uuid": "68b2fe40-f868-8330-ba0f-d88abfc25991",
+    "messages": 53,
+    "message_records": 82,
+    "model": "multiple",
+    "models": [
+      "gpt-5",
+      "gpt-5-thinking"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 3,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 29,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2025-08-30_analiza-anihilacije-fotona.md",
+    "file_json": "chatgpt/raw/2025-08-30_analiza-anihilacije-fotona.json",
+    "tags": []
+  },
+  {
+    "title": "Interpretacija Drveta života",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2025-09-12T17:21:46.956467Z",
+    "updated_utc": "2026-04-02T20:01:07.868878Z",
+    "conversation_uuid": "68c45699-9f4c-8328-b377-1c1c3b7d0a5d",
+    "messages": 67,
+    "message_records": 152,
+    "model": "gpt-5-thinking",
+    "models": [
+      "gpt-5-thinking"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics",
+      "ancient-knowledge"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 85,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2025-09-12_interpretacija-drveta-zivota.md",
+    "file_json": "chatgpt/raw/2025-09-12_interpretacija-drveta-zivota.json",
+    "tags": []
+  },
+  {
+    "title": "Jevrejski pogled na paradokse",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2025-09-14T16:09:43.640132Z",
+    "updated_utc": "2025-09-15T15:51:41.881653Z",
+    "conversation_uuid": "68c6e891-52ac-8320-adb1-0712adf24d4a",
+    "messages": 18,
+    "message_records": 45,
+    "model": "gpt-5-thinking",
+    "models": [
+      "gpt-5-thinking"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "ancient-knowledge",
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 27,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2025-09-14_jevrejski-pogled-na-paradokse.md",
+    "file_json": "chatgpt/raw/2025-09-14_jevrejski-pogled-na-paradokse.json",
+    "tags": []
+  },
+  {
+    "title": "Juxtaposition šeme prikaz",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2025-09-14T17:42:11.017124Z",
+    "updated_utc": "2025-09-14T18:12:31.739181Z",
+    "conversation_uuid": "68c6fdeb-0670-8333-b564-6d5369818bba",
+    "messages": 8,
+    "message_records": 20,
+    "model": "gpt-5-thinking",
+    "models": [
+      "gpt-5-thinking"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 12,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2025-09-14_juxtaposition-seme-prikaz.md",
+    "file_json": "chatgpt/raw/2025-09-14_juxtaposition-seme-prikaz.json",
+    "tags": []
+  },
+  {
+    "title": "Proizvod konstanti",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2025-10-14T18:59:45.128850Z",
+    "updated_utc": "2025-10-14T19:02:47.455139Z",
+    "conversation_uuid": "68ee9d72-e49c-832c-9f92-e90e0cbaed78",
+    "messages": 4,
+    "message_records": 4,
+    "model": "gpt-5",
+    "models": [
+      "gpt-5"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 0,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2025-10-14_proizvod-konstanti.md",
+    "file_json": "chatgpt/raw/2025-10-14_proizvod-konstanti.json",
+    "tags": []
+  },
+  {
+    "title": "Izvođenje konstanti iz matematike",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2025-10-22T10:57:31.764843Z",
+    "updated_utc": "2025-10-22T12:11:01.942471Z",
+    "conversation_uuid": "68f8b7d8-4444-8333-9115-4d58b52ea203",
+    "messages": 10,
+    "message_records": 15,
+    "model": "multiple",
+    "models": [
+      "gpt-5",
+      "gpt-5-thinking"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 5,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2025-10-22_izvodjenje-konstanti-iz-matematike.md",
+    "file_json": "chatgpt/raw/2025-10-22_izvodjenje-konstanti-iz-matematike.json",
+    "tags": []
+  },
+  {
+    "title": "Crveni pomak u CMB",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2025-10-22T12:18:16.717354Z",
+    "updated_utc": "2025-10-22T12:34:01.764967Z",
+    "conversation_uuid": "68f8cb31-e830-8327-ade4-eb08c0ba6a45",
+    "messages": 8,
+    "message_records": 11,
+    "model": "multiple",
+    "models": [
+      "gpt-5",
+      "gpt-5-thinking"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 3,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2025-10-22_crveni-pomak-u-cmb.md",
+    "file_json": "chatgpt/raw/2025-10-22_crveni-pomak-u-cmb.json",
+    "tags": []
+  },
+  {
+    "title": "Proton vs elektron dijametar",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2025-10-22T13:28:16.697265Z",
+    "updated_utc": "2025-10-22T13:31:16.423386Z",
+    "conversation_uuid": "68f8dbe2-cdd4-8328-961c-336b63fde32b",
+    "messages": 4,
+    "message_records": 4,
+    "model": "gpt-5",
+    "models": [
+      "gpt-5"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 0,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2025-10-22_proton-vs-elektron-dijametar.md",
+    "file_json": "chatgpt/raw/2025-10-22_proton-vs-elektron-dijametar.json",
+    "tags": []
+  },
+  {
+    "title": "Precesija Merkurove orbite",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2026-01-18T02:06:02.345138Z",
+    "updated_utc": "2026-04-26T22:01:03.926867Z",
+    "conversation_uuid": "696c4009-43ec-8326-9055-83f7c83fcad7",
+    "messages": 2,
+    "message_records": 2,
+    "model": "gpt-5-2",
+    "models": [
+      "gpt-5-2"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 0,
+    "thinking_kind": "none",
+    "language": "en",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2026-01-18_precesija-merkurove-orbite.md",
+    "file_json": "chatgpt/raw/2026-01-18_precesija-merkurove-orbite.json",
+    "tags": []
+  },
+  {
+    "title": "Gamma-gamma procesi",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2026-01-29T12:24:14.162862Z",
+    "updated_utc": "2026-01-29T17:46:46.467324Z",
+    "conversation_uuid": "697b50f2-3ae4-832e-b9b4-2ab3edaf024a",
+    "messages": 34,
+    "message_records": 91,
+    "model": "multiple",
+    "models": [
+      "gpt-5-2",
+      "gpt-5-2-thinking"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 57,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2026-01-29_gamma-gamma-procesi.md",
+    "file_json": "chatgpt/raw/2026-01-29_gamma-gamma-procesi.json",
+    "tags": []
+  },
+  {
+    "title": "Gamma-gamma procesi",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2026-02-03T13:19:15.008197Z",
+    "updated_utc": "2026-02-04T22:02:00.929092Z",
+    "conversation_uuid": "6981f5cf-2b0c-8395-a127-44f47ea1008e",
+    "messages": 66,
+    "message_records": 131,
+    "model": "multiple",
+    "models": [
+      "gpt-5-2",
+      "gpt-5-2-thinking"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 1,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 65,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2026-02-03_gamma-gamma-procesi.md",
+    "file_json": "chatgpt/raw/2026-02-03_gamma-gamma-procesi.json",
+    "tags": []
+  },
+  {
+    "title": "Pregled godine uz ChatGPT",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2026-02-05T19:42:45.000995Z",
+    "updated_utc": "2026-02-15T19:08:35.976656Z",
+    "conversation_uuid": "6984f2b4-10a4-8395-8acb-683586e4f756",
+    "messages": 28,
+    "message_records": 28,
+    "model": "gpt-5-2",
+    "models": [
+      "gpt-5-2"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 0,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2026-02-05_pregled-godine-uz-chatgpt.md",
+    "file_json": "chatgpt/raw/2026-02-05_pregled-godine-uz-chatgpt.json",
+    "tags": []
+  },
+  {
+    "title": "Formatiranje i teorija postojanja",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2026-05-18T21:25:11.442721Z",
+    "updated_utc": "2026-05-21T00:08:30.081195Z",
+    "conversation_uuid": "6a0b831f-ac28-83eb-ad81-19dac8ea3b72",
+    "messages": 18,
+    "message_records": 49,
+    "model": "gpt-5-5-thinking",
+    "models": [
+      "gpt-5-5-thinking"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 31,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [
+      {
+        "file": "chatgpt/assets/2026-05-18_formatiranje-i-teorija-postojanja_01.docx",
+        "title": "UvodZaMojuTeoriju_ispravljeno_v2.docx",
+        "provenance": "author-uploaded"
+      },
+      {
+        "file": "chatgpt/assets/2026-05-18_formatiranje-i-teorija-postojanja_02.docx",
+        "title": "UvodZaMojuTeoriju.docx",
+        "provenance": "author-uploaded"
+      },
+      {
+        "file": "chatgpt/assets/2026-05-18_formatiranje-i-teorija-postojanja_03.docx",
+        "title": "UvodZaMojuTeoriju_MAIN.docx",
+        "provenance": "author-uploaded"
+      }
+    ],
+    "file_md": "chatgpt/conversations/2026-05-18_formatiranje-i-teorija-postojanja.md",
+    "file_json": "chatgpt/raw/2026-05-18_formatiranje-i-teorija-postojanja.json",
+    "tags": []
+  },
+  {
+    "title": "Brzina u gravitacionom polju",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2026-05-23T16:42:39.305815Z",
+    "updated_utc": "2026-05-23T16:43:10.067860Z",
+    "conversation_uuid": "6a11d88c-d9f4-83eb-a221-b9aaae644bc5",
+    "messages": 3,
+    "message_records": 5,
+    "model": "gpt-5-5-thinking",
+    "models": [
+      "gpt-5-5-thinking"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 2,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [
+      {
+        "file": "chatgpt/assets/2026-05-23_brzina-u-gravitacionom-polju_01.docx",
+        "title": "UvodZaMojuTeoriju_MAIN_precisceno.docx",
+        "provenance": "unknown"
+      }
+    ],
+    "file_md": "chatgpt/conversations/2026-05-23_brzina-u-gravitacionom-polju.md",
+    "file_json": "chatgpt/raw/2026-05-23_brzina-u-gravitacionom-polju.json",
+    "tags": []
+  },
+  {
+    "title": "Analiza teksta u nastajanju",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2026-06-22T12:10:03.034411Z",
+    "updated_utc": "2026-06-22T22:15:01.213430Z",
+    "conversation_uuid": "6a39260c-979c-83eb-bd01-7df827f9952e",
+    "messages": 28,
+    "message_records": 59,
+    "model": "gpt-5-5-thinking",
+    "models": [
+      "gpt-5-5-thinking"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 3,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 31,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [
+      {
+        "file": "chatgpt/assets/2026-06-22_analiza-teksta-u-nastajanju_01.docx",
+        "title": "UvodZaMojuTeoriju_ispravljeno_v4.docx",
+        "provenance": "author-uploaded"
+      },
+      {
+        "file": "chatgpt/assets/2026-06-22_analiza-teksta-u-nastajanju_02.png",
+        "title": "Snimak ekrana 2026-06-22 213855.png",
+        "provenance": "author-uploaded"
+      },
+      {
+        "file": "chatgpt/assets/2026-06-22_analiza-teksta-u-nastajanju_03.png",
+        "title": "Snimak ekrana 2026-06-22 213855.png",
+        "provenance": "author-uploaded"
+      }
+    ],
+    "file_md": "chatgpt/conversations/2026-06-22_analiza-teksta-u-nastajanju.md",
+    "file_json": "chatgpt/raw/2026-06-22_analiza-teksta-u-nastajanju.json",
+    "tags": []
+  },
+  {
+    "title": "Plankov zakon zračenja",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2026-07-05T15:11:46.432556Z",
+    "updated_utc": "2026-07-05T15:12:09.240208Z",
+    "conversation_uuid": "6a4a7423-53ac-83eb-a970-423ed7014b51",
+    "messages": 3,
+    "message_records": 5,
+    "model": "gpt-5-5-thinking",
+    "models": [
+      "gpt-5-5-thinking"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 2,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [
+      {
+        "file": "chatgpt/assets/2026-07-05_plankov-zakon-zracenja_01.docx",
+        "title": "UvodZaMojuTeoriju_MAIN_precisceno.docx",
+        "provenance": "unknown"
+      }
+    ],
+    "file_md": "chatgpt/conversations/2026-07-05_plankov-zakon-zracenja.md",
+    "file_json": "chatgpt/raw/2026-07-05_plankov-zakon-zracenja.json",
+    "tags": []
+  },
+  {
+    "title": "Recenzija projekta i sugestije",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2026-08-12T15:14:16.559699Z",
+    "updated_utc": "2026-09-30T08:39:09.891615Z",
+    "conversation_uuid": "6a7c8db8-773c-83eb-a9e3-0aa42867b026",
+    "messages": 167,
+    "message_records": 328,
+    "model": "gpt-5-6-thinking",
+    "models": [
+      "gpt-5-6-thinking"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 13,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 161,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [
+      {
+        "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_01.md",
+        "title": "main-concept.md",
+        "provenance": "author-uploaded"
+      },
+      {
+        "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_02.md",
+        "title": "readme.md",
+        "provenance": "author-uploaded"
+      },
+      {
+        "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_03.md",
+        "title": "roadmap.md",
+        "provenance": "author-uploaded"
+      },
+      {
+        "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_04.md",
+        "title": "main-concept(1).md",
+        "provenance": "author-uploaded"
+      },
+      {
+        "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_05.md",
+        "title": "readme(1).md",
+        "provenance": "author-uploaded"
+      },
+      {
+        "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_06.md",
+        "title": "roadmap(1).md",
+        "provenance": "author-uploaded"
+      },
+      {
+        "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_07.md",
+        "title": "gravitacioni-talasi-tenzorsko-prosirenje.sr.md",
+        "provenance": "author-uploaded"
+      },
+      {
+        "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_08.md",
+        "title": "gravitacioni-talasi-tenzorsko-prosirenje.sr(2).md",
+        "provenance": "author-uploaded"
+      },
+      {
+        "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_09.md",
+        "title": "gravitacioni-talasi-tenzorsko-prosirenje.sr(3).md",
+        "provenance": "author-uploaded"
+      },
+      {
+        "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_10.py",
+        "title": "brzina_na_obodu_galaksije.py",
+        "provenance": "author-uploaded"
+      },
+      {
+        "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_11.py",
+        "title": "deepseek_python_20260922_f37cb4.py",
+        "provenance": "author-uploaded"
+      },
+      {
+        "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_12.png",
+        "title": "1_cell.png",
+        "provenance": "author-uploaded"
+      },
+      {
+        "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_13.png",
+        "title": "1_cell.png",
+        "provenance": "author-uploaded"
+      }
+    ],
+    "file_md": "chatgpt/conversations/2026-08-12_recenzija-projekta-i-sugestije.md",
+    "file_json": "chatgpt/raw/2026-08-12_recenzija-projekta-i-sugestije.json",
+    "tags": []
+  },
+  {
+    "title": "Lifschitzovo skaliranje i dokaz",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2026-08-13T19:54:23.156654Z",
+    "updated_utc": "2026-08-17T12:27:26.793151Z",
+    "conversation_uuid": "6a7e20e3-6264-83eb-8eeb-f260b089482a",
+    "messages": 61,
+    "message_records": 107,
+    "model": "gpt-5-6-thinking",
+    "models": [
+      "gpt-5-6-thinking"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics",
+      "mathematics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 46,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [
+      {
+        "file": "chatgpt/assets/2026-08-13_lifschitzovo-skaliranje-i-dokaz_01.md",
+        "title": "main-concept-excerpt.md",
+        "provenance": "author-uploaded"
+      },
+      {
+        "file": "chatgpt/assets/2026-08-13_lifschitzovo-skaliranje-i-dokaz_02.md",
+        "title": "main-concept-section-II.en(1).md",
+        "provenance": "author-uploaded"
+      }
+    ],
+    "file_md": "chatgpt/conversations/2026-08-13_lifschitzovo-skaliranje-i-dokaz.md",
+    "file_json": "chatgpt/raw/2026-08-13_lifschitzovo-skaliranje-i-dokaz.json",
+    "tags": []
+  },
+  {
+    "title": "Fizika i GoogleAI analiza",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2026-08-15T22:03:56.208532Z",
+    "updated_utc": "2026-08-15T23:21:34.746897Z",
+    "conversation_uuid": "6a80e249-eecc-83eb-97ce-acc2a0d03154",
+    "messages": 17,
+    "message_records": 36,
+    "model": "gpt-5-6-thinking",
+    "models": [
+      "gpt-5-6-thinking"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 19,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [
+      {
+        "file": "chatgpt/assets/2026-08-15_fizika-i-googleai-analiza_01.txt",
+        "title": "Налепљени текст.txt",
+        "provenance": "author-uploaded"
+      }
+    ],
+    "file_md": "chatgpt/conversations/2026-08-15_fizika-i-googleai-analiza.md",
+    "file_json": "chatgpt/raw/2026-08-15_fizika-i-googleai-analiza.json",
+    "tags": []
+  },
+  {
+    "title": "Pronalaženje modela epsilon mu v",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2026-10-11T16:06:20.170072Z",
+    "updated_utc": "2026-10-11T16:45:16.795104Z",
+    "conversation_uuid": "6acbb3fa-86c0-83eb-a56f-2eb8d39ee459",
+    "messages": 4,
+    "message_records": 8,
+    "model": "gpt-6-thinking",
+    "models": [
+      "gpt-6-thinking"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 4,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2026-10-11_pronalazenje-modela-epsilon-mu-v.md",
+    "file_json": "chatgpt/raw/2026-10-11_pronalazenje-modela-epsilon-mu-v.json",
+    "tags": []
+  },
+  {
+    "title": "Izrada Word fajla",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2026-10-11T17:22:15.767196Z",
+    "updated_utc": "2026-10-11T17:26:11.013607Z",
+    "conversation_uuid": "6acbc5c6-e908-83ed-b01f-2fba05306387",
+    "messages": 3,
+    "message_records": 5,
+    "model": "gpt-6-thinking",
+    "models": [
+      "gpt-6-thinking"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 2,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2026-10-11_izrada-word-fajla.md",
+    "file_json": "chatgpt/raw/2026-10-11_izrada-word-fajla.json",
+    "tags": []
+  },
+  {
+    "title": "Izvođenja gravitacionih testova",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2026-10-11T18:15:18.952993Z",
+    "updated_utc": "2026-10-11T18:19:52.198860Z",
+    "conversation_uuid": "6acbd235-ac08-83ed-bbe7-bac0b2f1c499",
+    "messages": 4,
+    "message_records": 6,
+    "model": "gpt-6-thinking",
+    "models": [
+      "gpt-6-thinking"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 2,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2026-10-11_izvodjenja-gravitacionih-testova.md",
+    "file_json": "chatgpt/raw/2026-10-11_izvodjenja-gravitacionih-testova.json",
+    "tags": []
+  },
+  {
+    "title": "Holografska teorija objašnjenje",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2026-11-23T12:29:11.016465Z",
+    "updated_utc": "2026-11-25T14:31:14.055199Z",
+    "conversation_uuid": "6b043196-695c-83ed-bcde-0d70965569c7",
+    "messages": 23,
+    "message_records": 44,
+    "model": "gpt-6-thinking",
+    "models": [
+      "gpt-6-thinking"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 0,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 21,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [
+      {
+        "file": "chatgpt/assets/2026-11-23_holografska-teorija-objasnjenje_01.md",
+        "title": "gravitacioni_testovi_izvodjenja.md",
+        "provenance": "assistant-generated"
+      }
+    ],
+    "file_md": "chatgpt/conversations/2026-11-23_holografska-teorija-objasnjenje.md",
+    "file_json": "chatgpt/raw/2026-11-23_holografska-teorija-objasnjenje.json",
+    "tags": []
+  },
+  {
+    "title": "Brzina svetlosti u materiji",
+    "assistant": "ChatGPT (OpenAI)",
+    "created_utc": "2023-02-25T20:19:58.635832Z",
+    "updated_utc": "2023-02-25T20:19:58.635832Z",
+    "conversation_uuid": "77a508e6-5848-41ed-86ce-b90c03d0547c",
+    "messages": 12,
+    "message_records": 12,
+    "model": "text-davinci-002-render-sha",
+    "models": [
+      "text-davinci-002-render-sha"
+    ],
+    "model_source": "export",
+    "model_note": "Oznake zabeležene u izvozu.",
+    "topic": [
+      "physics"
+    ],
+    "branch_messages_omitted": 1,
+    "thinking_blocks": 0,
+    "thinking_blocks_unreadable": 0,
+    "thinking_kind": "none",
+    "language": "sr",
+    "source": "ChatGPT data export, 2026-11-30",
+    "processed_by": "Codex (OpenAI)",
+    "assets": [],
+    "file_md": "chatgpt/conversations/2023-02-25_brzina-svetlosti-u-materiji.md",
+    "file_json": "chatgpt/raw/2023-02-25_brzina-svetlosti-u-materiji.json",
+    "tags": []
+  }
+]

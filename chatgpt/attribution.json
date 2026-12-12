@@ -1,0 +1,216 @@
+{
+  "repository_license_notice": "Opšta licenca repozitorijuma ne obuhvata materijal trećih lica za koji autor nema pravo sublicenciranja. Za njega važi osnov korišćenja naveden uz pojedinačnu stavku.",
+  "author_decision_notice": "Odluka o zadržavanju i prihvaćeni rizik ne predstavljaju dozvolu nosioca prava.",
+  "items": [
+    {
+      "assessment": "documented_basis",
+      "basis": "Odeljak o originalnim generisanim rezultatima Google uslova od 22. maja 2024.",
+      "credit": "Google AI pregled o prezentizmu",
+      "id": "T-01",
+      "license_scope": "excluded_from_repository_license",
+      "references": [
+        "https://policies.google.com/terms/archive/20240522?hl=en-GB"
+      ],
+      "author_decision": "retain_original",
+      "residual_risk_accepted": true,
+      "files": [
+        "chatgpt/conversations/2025-07-21_tekst-o-postojanju.md"
+      ],
+      "message_index": 0
+    },
+    {
+      "assessment": "documented_basis",
+      "basis": "CC BY-SA 4.0 za izdvojeni tekst Vikipedije. Prateća bibliografska referenca u članku ostaje pripisana svom izvoru.",
+      "credit": "Saradnici Vikipedije na srpskom, „Scientia potestas est“, odeljak „Tumačenje“, revizija 31170353",
+      "id": "T-02",
+      "license_scope": "item_specific",
+      "references": [
+        "https://sr.wikipedia.org/w/index.php?title=Scientia_potestas_est&oldid=31170353",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "author_decision": "retain_original",
+      "residual_risk_accepted": true,
+      "files": [
+        "chatgpt/conversations/2025-07-21_tekst-o-postojanju.md"
+      ],
+      "message_index": 7
+    },
+    {
+      "assessment": "documented_basis",
+      "basis": "CC BY-SA 4.0 za izdvojeni tekst iz uvoda. Isticanje u razgovoru dodao je autor arhive.",
+      "credit": "Saradnici engleske Wikipedije, „Soliton“, uvod, pregledana stranica sa izmenom od 30. novembra 2026. u 12.23 UTC",
+      "id": "T-03",
+      "license_scope": "item_specific",
+      "references": [
+        "https://en.wikipedia.org/wiki/Soliton",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "author_decision": "retain_original",
+      "residual_risk_accepted": true,
+      "files": [
+        "chatgpt/conversations/2025-07-21_tekst-o-postojanju.md"
+      ],
+      "message_index": 20
+    },
+    {
+      "assessment": "documented_basis",
+      "basis": "Odeljak o originalnim generisanim rezultatima Google uslova od 22. maja 2024.",
+      "credit": "Google AI pregled o prelamanju svetlosti",
+      "id": "T-04",
+      "license_scope": "excluded_from_repository_license",
+      "references": [
+        "https://policies.google.com/terms/archive/20240522?hl=en-GB"
+      ],
+      "author_decision": "retain_original",
+      "residual_risk_accepted": true,
+      "files": [
+        "chatgpt/conversations/2025-07-21_tekst-o-postojanju.md"
+      ],
+      "message_index": 11
+    },
+    {
+      "assessment": "documented_basis",
+      "basis": "DeepSeek uslovi za generisane rezultate. Potpuna podudarnost sa zvaničnim izvozom i tačna verzija uslova prihvaćena na nalogu ostaju nepotvrđene.",
+      "credit": "AI odgovor DeepSeek-a na autorove fizičke postavke, prema identifikaciji autora",
+      "id": "T-05",
+      "license_scope": "excluded_from_repository_license",
+      "references": [
+        "https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html"
+      ],
+      "author_decision": "retain_original",
+      "residual_risk_accepted": true,
+      "files": [
+        "chatgpt/conversations/2025-07-21_tekst-o-postojanju.md"
+      ],
+      "message_index": 13
+    },
+    {
+      "assessment": "residual_uncertainty",
+      "basis": "Poreklo je potvrđeno kao AI prema izjavi autora. Zasebna licenca formulacije nije pripisana.",
+      "credit": "Kratko AI objašnjenje fizičkog koncepta, servis neutvrđen",
+      "id": "T-06",
+      "license_scope": "excluded_from_repository_license",
+      "references": [],
+      "author_decision": "retain_original",
+      "residual_risk_accepted": true,
+      "files": [
+        "chatgpt/conversations/2025-07-21_tekst-o-postojanju.md"
+      ],
+      "message_index": 45
+    },
+    {
+      "assessment": "documented_basis",
+      "basis": "Predloženi osnov je pravo citiranja radi komentara prema članu 49 Zakona o autorskom i srodnim pravima Republike Srbije. Potpuna doslovna podudarnost i tačan vremenski položaj nisu potvrđeni.",
+      "credit": "George Carlin, You Are All Diseased (1999), odlomak o religiji",
+      "id": "T-07",
+      "license_scope": "excluded_from_repository_license",
+      "references": [
+        "https://www.youtube.com/watch?v=gPOfurmrjxo",
+        "https://georgecarlin.com/shop-2/you-are-all-diseased/",
+        "https://www.rgz.gov.rs/content/pages/dokumenta/zakoni/_Zakon%20o%20autorskom%20i%20srodnim%20pravima.pdf"
+      ],
+      "author_decision": "retain_original",
+      "residual_risk_accepted": true,
+      "files": [
+        "chatgpt/conversations/2025-07-21_tekst-o-postojanju.md"
+      ],
+      "message_index": 14
+    },
+    {
+      "assessment": "author_accepted_risk",
+      "basis": "Pravo citiranja prema članu 49 je razmatrano. Potreba za punim rasponom nije potvrđena u prethodnoj proveri. Autor je informisano odobrio zadržavanje celog citata i prihvatio preostali rizik.",
+      "credit": "John Forbes Nash Jr., An Interesting Equation, str. 4, Existing Ideas of the Literature on Quantum Gravity",
+      "id": "T-08",
+      "license_scope": "excluded_from_repository_license",
+      "references": [
+        "https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/An_Interesting_Equation_and_An_Interesting_Possibility/An_Interesting_Equation/Equation.general.vac/From.PennState/intereq.r.pdf#page=4",
+        "https://www.rgz.gov.rs/content/pages/dokumenta/zakoni/_Zakon%20o%20autorskom%20i%20srodnim%20pravima.pdf"
+      ],
+      "author_decision": "retain_original",
+      "residual_risk_accepted": true,
+      "files": [
+        "chatgpt/conversations/2025-07-21_tekst-o-postojanju.md"
+      ],
+      "message_index": 27
+    },
+    {
+      "assessment": "residual_uncertainty",
+      "basis": "Poreklo formulacije nije potvrđeno kao doslovan citat Wikipedije. Referenca je bibliografska.",
+      "credit": "Verovatan Google AI sažetak, uz bibliografsku referencu na Wikipediju",
+      "id": "T-09",
+      "license_scope": "excluded_from_repository_license",
+      "references": [
+        "https://en.wikipedia.org/wiki/Tests_of_relativistic_energy_and_momentum#:~:text=Electrons%20traveling%20between%200.25%E2%80%930.75c%20indicated%20an%20increase,such%20as%20the%20one%20of%20Max%20Abraham."
+      ],
+      "author_decision": "retain_original",
+      "residual_risk_accepted": true,
+      "files": [
+        "chatgpt/conversations/2025-08-30_analiza-anihilacije-fotona.md"
+      ],
+      "message_index": 76
+    },
+    {
+      "assessment": "residual_uncertainty",
+      "basis": "Poreklo formulacije nije potvrđeno kao doslovan citat referenciranog rada.",
+      "credit": "Verovatan Google AI sažetak, uz bibliografsku referencu na General Science Journal",
+      "id": "T-10",
+      "license_scope": "excluded_from_repository_license",
+      "references": [
+        "https://www.gsjournal.net/Science-Journals/Research%20Papers-Mechanics%20/%20Electrodynamics/Download/3734"
+      ],
+      "author_decision": "retain_original",
+      "residual_risk_accepted": true,
+      "files": [
+        "chatgpt/conversations/2025-08-30_analiza-anihilacije-fotona.md"
+      ],
+      "message_index": 76
+    },
+    {
+      "assessment": "residual_uncertainty",
+      "basis": "CC BY 4.0 prema izdavaču odnosi se na referencirani članak. Pratećoj formulaciji nije pripisana ta licenca.",
+      "credit": "Verovatan Google AI sažetak, uz rad Konstantinosa Patrinosa iz 2020.",
+      "id": "T-11",
+      "license_scope": "excluded_from_repository_license",
+      "references": [
+        "https://www.scirp.org/html/6-1721921_100639.htm"
+      ],
+      "author_decision": "retain_original",
+      "residual_risk_accepted": true,
+      "files": [
+        "chatgpt/conversations/2025-08-30_analiza-anihilacije-fotona.md"
+      ],
+      "message_index": 76
+    },
+    {
+      "assessment": "documented_basis",
+      "basis": "Uslovi za generisane rezultate DeepSeek-a. Verzija modela i tehnička ili naučna ispravnost nisu potvrđene.",
+      "credit": "Istraživački Python kod generisan tokom rada sa DeepSeek-om, prema potvrdi autora",
+      "id": "A-16",
+      "license_scope": "excluded_from_repository_license",
+      "references": [
+        "https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html"
+      ],
+      "author_decision": "retain_original",
+      "residual_risk_accepted": true,
+      "files": [
+        "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_11.py"
+      ]
+    },
+    {
+      "assessment": "documented_basis",
+      "basis": "Google uslovi za originalne generisane rezultate. Dijalog je ručno sačuvan, a naučne reference su deo priloga.",
+      "credit": "Ručno sačuvani dijalog autora sa Google AI o Gausovim raspodelama i Kazimirovom efektu",
+      "id": "A-21",
+      "license_scope": "excluded_from_repository_license",
+      "references": [
+        "https://policies.google.com/terms/archive/20240522?hl=en-GB",
+        "https://policies.google.com/terms?hl=en-GB"
+      ],
+      "author_decision": "retain_original",
+      "residual_risk_accepted": true,
+      "files": [
+        "chatgpt/assets/2026-08-15_fizika-i-googleai-analiza_01.txt"
+      ]
+    }
+  ]
+}

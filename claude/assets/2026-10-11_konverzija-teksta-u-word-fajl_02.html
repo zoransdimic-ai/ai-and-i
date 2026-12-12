@@ -1,0 +1,324 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Kolica na granici</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Laboratorijska sveska: kontrole gore, dve scene jedna pored druge, grafik ugla ispod, kratko objašnjenje na dnu */
+:root{
+  --bg:#f4f6f8; --surface:#ffffff; --fg:#17202a; --muted:#5b6876; --line:#cfd8e1;
+  --air:#f4f6f8; --glass:#d6ebf1; --glass-edge:#5a9bb0;
+  --narrow:#1f5fbf; --wide:#b85f05; --slow:#c0392b; --accent:#0f766e;
+  --display:"Source Serif 4", Georgia, "Times New Roman", serif;
+  --body:"IBM Plex Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#0f1419; --surface:#161d24; --fg:#e3e9ef; --muted:#93a1af; --line:#2c3742;
+  --air:#0f1419; --glass:#123039; --glass-edge:#4fa3bb;
+  --narrow:#6ea8ff; --wide:#f0a54a; --slow:#ff7b6b; --accent:#3cc4b4; color-scheme:dark }}
+:root[data-theme="dark"]{
+  --bg:#0f1419; --surface:#161d24; --fg:#e3e9ef; --muted:#93a1af; --line:#2c3742;
+  --air:#0f1419; --glass:#123039; --glass-edge:#4fa3bb;
+  --narrow:#6ea8ff; --wide:#f0a54a; --slow:#ff7b6b; --accent:#3cc4b4; color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.5}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:16px;padding-block:20px 40px;display:grid;gap:18px}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3vw,2.1rem);margin:0;text-wrap:balance;letter-spacing:-.01em}
+.lead{margin:4px 0 0;color:var(--muted);max-width:70ch}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px}
+.controls{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));align-items:end}
+.ctl{display:grid;gap:4px;min-width:0}
+.ctl label{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.ctl .val{font-family:var(--mono);font-variant-numeric:tabular-nums;color:var(--fg);text-transform:none;letter-spacing:0}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.modes{display:flex;flex-wrap:wrap;gap:8px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:transparent;color:var(--fg);padding:8px 12px;font:inherit;font-size:.9rem;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--surface)}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.btn{border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:8px;padding:8px 14px;font:inherit;font-weight:500;cursor:pointer}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.btn:focus-visible,.seg button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.scenes{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.scene{display:grid;gap:6px;min-width:0}
+.scene h2{font-size:.95rem;font-weight:600;margin:0;display:flex;align-items:center;gap:8px}
+.sw{width:12px;height:12px;border-radius:3px;display:inline-block}
+canvas{width:100%;display:block;border-radius:8px;border:1px solid var(--line);background:var(--air)}
+.stats{font-family:var(--mono);font-size:.82rem;font-variant-numeric:tabular-nums;display:grid;grid-template-columns:auto 1fr;gap:2px 12px;color:var(--muted)}
+.stats b{color:var(--fg);font-weight:500;text-align:right}
+.chartbox h2{font-size:.95rem;font-weight:600;margin:0 0 6px}
+.note{display:grid;gap:10px;max-width:78ch}
+.note p{margin:0}
+#txt-granica,#txt-misaoni{display:grid;gap:10px}
+#txt-granica[hidden],#txt-misaoni[hidden]{display:none}
+.result{font-family:var(--mono);font-size:.9rem;font-variant-numeric:tabular-nums;padding:10px 12px;border-left:3px solid var(--accent);background:var(--bg);border-radius:4px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+@media (prefers-reduced-motion: reduce){ *{scroll-behavior:auto} }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Kolica na granici dve sredine</h1>
+    <p class="lead">Dvoja kolica, uža i šira, prelaze pravu granicu između brže i sporije podloge. Svaki točak se kreće brzinom podloge na kojoj se trenutno nalazi, a kolica se zaokreću zbog razlike brzina točkova. Tačke na tragovima označavaju jednake vremenske korake.</p>
+  </header>
+
+  <section class="panel" aria-label="Podešavanja">
+    <div class="controls">
+      <div class="ctl" style="grid-column:1/-1">
+        <label>Ogled</label>
+        <div class="modes">
+          <div class="seg" role="group" aria-label="Izbor ogleda">
+            <button id="m-granica" aria-pressed="true">Granica dve podloge</button>
+            <button id="m-misaoni" aria-pressed="false">Misaoni ogled: isto trajanje razlike</button>
+          </div>
+        </div>
+      </div>
+      <div class="ctl"><label for="s-theta">Upadni ugao θ₁ <span class="val" id="v-theta"></span></label><input id="s-theta" type="range" min="10" max="70" step="1" value="40"></div>
+      <div class="ctl"><label for="s-n">Odnos brzina u₁/u₂ <span class="val" id="v-n"></span></label><input id="s-n" type="range" min="1.1" max="2.0" step="0.05" value="1.5"></div>
+      <div class="ctl"><label for="s-wn">Širina užih kolica <span class="val" id="v-wn"></span></label><input id="s-wn" type="range" min="0.5" max="2" step="0.1" value="1"></div>
+      <div class="ctl"><label for="s-ww">Širina širih kolica <span class="val" id="v-ww"></span></label><input id="s-ww" type="range" min="1.5" max="4" step="0.1" value="3"></div>
+      <div class="ctl" style="grid-column:1/-1">
+        <div class="btns">
+          <button class="btn primary" id="b-play">Pusti</button>
+          <button class="btn" id="b-step">Jedan korak</button>
+          <button class="btn" id="b-reset">Ispočetka</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="scenes" aria-label="Scene">
+    <div class="scene">
+      <h2><span class="sw" style="background:var(--narrow)"></span>Uža kolica</h2>
+      <canvas id="c-n" aria-label="Uža kolica"></canvas>
+      <div class="stats" id="st-n"></div>
+    </div>
+    <div class="scene">
+      <h2><span class="sw" style="background:var(--wide)"></span>Šira kolica</h2>
+      <canvas id="c-w" aria-label="Šira kolica"></canvas>
+      <div class="stats" id="st-w"></div>
+    </div>
+  </section>
+
+  <section class="panel chartbox" aria-label="Pravac kretanja kroz vreme">
+    <h2>Pravac kretanja kroz vreme</h2>
+    <div class="legend">
+      <span><span class="sw" style="background:var(--narrow)"></span>uža kolica</span>
+      <span><span class="sw" style="background:var(--wide)"></span>šira kolica</span>
+      <span id="lg-snell"><span class="sw" style="background:var(--accent)"></span>ugao po Snelovom zakonu</span>
+    </div>
+    <canvas id="c-chart" aria-label="Grafik ugla kroz vreme"></canvas>
+  </section>
+
+  <section class="panel note" aria-label="Objašnjenje">
+    <div class="result" id="result"></div>
+    <div id="txt-granica">
+      <p><strong>Šta se vidi.</strong> Uža kolica se zaokreću brže (strmiji nagib na grafiku), jer je brzina zaokretanja jednaka razlici brzina točkova podeljenoj razmakom između njih, Δu/w. Ali uža kolica i kraće stoje „rastegnuta“ preko granice: vreme od trenutka kada prvi točak pređe granicu do trenutka kada je pređe i drugi srazmerno je širini w. Brzina zaokretanja je srazmerna 1/w, trajanje je srazmerno w, i proizvod, ukupni ugao, ne zavisi od širine.</p>
+      <p>Oba para kolica završavaju pod istim uglom, i to tačno pod uglom koji daje Snelov zakon, sin θ₁ / sin θ₂ = u₁ / u₂.</p>
+    </div>
+    <div id="txt-misaoni" hidden>
+      <p><strong>Šta se vidi.</strong> Ovde nema granice: oba para kolica voze po istoj podlozi, a jedan točak je usporen tokom <em>istog</em> vremenskog intervala (označen crveno). Tada uža kolica zaista skrenu više, i to obrnuto srazmerno širini. To je ispravna intuicija za slučaj kada razlika brzina traje isto vreme.</p>
+      <p>Na granici dve sredine to nije slučaj, jer trajanje razlike nije zadato spolja, već ga određuje sama širina kolica. Uporedi sa prvim ogledom.</p>
+    </div>
+  </section>
+</div>
+
+<script>
+(function(){
+  const $=id=>document.getElementById(id);
+  const S={mode:'granica',theta:40,n:1.5,wn:1,ww:3,playing:false};
+  const DT=0.002, STEP=0.5, SLOW_T0=1.0, SLOW_TAU=1.5, TMAX=40;
+  let carts=[];
+
+  function css(name){return getComputedStyle(document.documentElement).getPropertyValue(name).trim();}
+  const deg=r=>r*180/Math.PI, rad=d=>d*Math.PI/180;
+  function snell(){return Math.asin(Math.sin(rad(S.theta))/S.n);}
+
+  function makeCart(w){
+    const th=rad(S.theta), u1=1;
+    let x,y,phi;
+    if(S.mode==='granica'){
+      const L=6.5; x=-L*Math.cos(th); y=-L*Math.sin(th)-0.5; phi=th;
+    } else { x=-7; y=-4; phi=rad(10); }
+    return {w,x,y,phi,phi0:phi,t:0,strad:0,done:false,hA:[],hB:[],marks:[],ph:[[0,deg(phi)]],rate:0,slowA:false};
+  }
+  function reset(){
+    S.playing=false; $('b-play').textContent='Pusti';
+    carts=[makeCart(S.wn),makeCart(S.ww)];
+    carts.forEach(c=>{const p=wheels(c);c.hA.push(p.A);c.hB.push(p.B);c.marks.push([p.A,p.B]);});
+    draw();
+  }
+  function wheels(c){
+    const fx=-Math.sin(c.phi), fy=Math.cos(c.phi);
+    return {A:[c.x+0.5*c.w*fx,c.y+0.5*c.w*fy],B:[c.x-0.5*c.w*fx,c.y-0.5*c.w*fy]};
+  }
+  function speeds(c,p){
+    const u1=1,u2=1/S.n;
+    if(S.mode==='granica') return [p.A[0]<0?u1:u2, p.B[0]<0?u1:u2];
+    const slow=c.t>=SLOW_T0&&c.t<SLOW_T0+SLOW_TAU;
+    return [slow?u2:u1, u1];
+  }
+  function advance(c,T){
+    let target=c.t+T;
+    while(c.t<target-1e-9 && !c.done){
+      const p=wheels(c), [uA,uB]=speeds(c,p);
+      const rate=(uB-uA)/c.w;
+      c.rate=rate; c.slowA=uA<uB;
+      if(uA!==uB) c.strad+=DT;
+      c.phi+=rate*DT;
+      const um=(uA+uB)/2; c.x+=um*Math.cos(c.phi)*DT; c.y+=um*Math.sin(c.phi)*DT;
+      c.t+=DT;
+      const q=wheels(c);
+      if(Math.round(c.t/DT)%10===0){c.hA.push(q.A);c.hB.push(q.B);c.ph.push([c.t,deg(c.phi)]);}
+      const k=Math.round(c.t/DT), every=Math.round(STEP/DT);
+      if(k%every===0) c.marks.push([q.A,q.B]);
+      if(c.x>8.4||c.t>TMAX||c.y>8.8) c.done=true;
+    }
+    if(Math.abs(c.t-Math.round(c.t/DT)*DT)<1e-9){}
+  }
+
+  // ---------- drawing ----------
+  const view={x0:-8,x1:9.5,y0:-8,y1:9.5};
+  function setup(cv,ratio){
+    const dpr=window.devicePixelRatio||1, w=cv.clientWidth, h=Math.round(w*ratio);
+    cv.style.height=h+'px';
+    if(cv.width!==Math.round(w*dpr)||cv.height!==Math.round(h*dpr)){cv.width=Math.round(w*dpr);cv.height=Math.round(h*dpr);}
+    const g=cv.getContext('2d'); g.setTransform(dpr,0,0,dpr,0,0); return {g,w,h};
+  }
+  function drawScene(cv,c,color){
+    const {g,w,h}=setup(cv,(view.y1-view.y0)/(view.x1-view.x0));
+    const sc=w/(view.x1-view.x0), X=x=>(x-view.x0)*sc, Y=y=>(y-view.y0)*sc;
+    g.clearRect(0,0,w,h);
+    g.fillStyle=css('--air'); g.fillRect(0,0,w,h);
+    if(S.mode==='granica'){
+      g.fillStyle=css('--glass'); g.fillRect(X(0),0,w-X(0),h);
+      g.strokeStyle=css('--glass-edge'); g.lineWidth=2; g.beginPath(); g.moveTo(X(0),0); g.lineTo(X(0),h); g.stroke();
+      g.fillStyle=css('--muted'); g.font='12px '+css('--body');
+      g.fillText('brža podloga  u₁',8,16); g.fillText('sporija podloga  u₂',X(0)+8,16);
+      // normal + incidence guide
+      g.setLineDash([4,4]); g.strokeStyle=css('--line'); g.lineWidth=1;
+      g.beginPath(); g.moveTo(X(-3),Y(-0.5)); g.lineTo(X(3),Y(-0.5)); g.stroke();
+      const s=snell(); g.strokeStyle=css('--accent');
+      g.beginPath(); g.moveTo(X(0),Y(-0.5)); g.lineTo(X(9*Math.cos(s)),Y(-0.5+9*Math.sin(s))); g.stroke();
+      g.setLineDash([]);
+    } else {
+      g.fillStyle=css('--muted'); g.font='12px '+css('--body');
+      g.fillText('ista podloga svuda  u₁',8,16);
+    }
+    // tracks
+    g.lineWidth=1.5; g.strokeStyle=color; g.globalAlpha=0.55;
+    for(const H of [c.hA,c.hB]){g.beginPath();H.forEach((p,i)=>i?g.lineTo(X(p[0]),Y(p[1])):g.moveTo(X(p[0]),Y(p[1])));g.stroke();}
+    g.globalAlpha=1;
+    // time marks
+    g.fillStyle=color;
+    c.marks.forEach(([a,b])=>{for(const p of [a,b]){g.beginPath();g.arc(X(p[0]),Y(p[1]),2.2,0,7);g.fill();}});
+    // cart
+    const p=wheels(c), [uA,uB]=speeds(c,p);
+    g.strokeStyle=css('--fg'); g.lineWidth=2;
+    g.beginPath(); g.moveTo(X(p.A[0]),Y(p.A[1])); g.lineTo(X(p.B[0]),Y(p.B[1])); g.stroke();
+    const dx=Math.cos(c.phi), dy=Math.sin(c.phi), wl=0.55, ww=0.22;
+    for(const [P,u] of [[p.A,uA],[p.B,uB]]){
+      g.save(); g.translate(X(P[0]),Y(P[1])); g.rotate(c.phi);
+      g.fillStyle=(u<1-1e-9)?css('--slow'):color;
+      g.fillRect(-wl*sc/2,-ww*sc/2,wl*sc,ww*sc); g.restore();
+    }
+    // heading arrow
+    const cx=X(c.x),cy=Y(c.y),L=1.4*sc;
+    g.strokeStyle=css('--fg'); g.lineWidth=1.5;
+    g.beginPath(); g.moveTo(cx,cy); g.lineTo(cx+L*dx,cy+L*dy); g.stroke();
+    g.beginPath(); g.moveTo(cx+L*dx,cy+L*dy);
+    g.lineTo(cx+L*dx-8*Math.cos(c.phi-0.4),cy+L*dy-8*Math.sin(c.phi-0.4));
+    g.lineTo(cx+L*dx-8*Math.cos(c.phi+0.4),cy+L*dy-8*Math.sin(c.phi+0.4)); g.closePath();
+    g.fillStyle=css('--fg'); g.fill();
+  }
+  function stats(el,c){
+    const turned=Math.abs(deg(c.phi-c.phi0));
+    el.innerHTML=
+      `<span>širina w</span><b>${c.w.toFixed(1)}</b>`+
+      `<span>vreme</span><b>${c.t.toFixed(2)}</b>`+
+      `<span>pravac (od normale)</span><b>${deg(c.phi).toFixed(2)}°</b>`+
+      `<span>brzina zaokretanja</span><b>${(deg(c.rate)).toFixed(1)}°/jed.</b>`+
+      `<span>trajanje razlike brzina</span><b>${c.strad.toFixed(2)}</b>`+
+      `<span>ukupno zaokrenuto</span><b>${turned.toFixed(2)}°</b>`;
+  }
+  function drawChart(){
+    const cv=$('c-chart'); const {g,w,h}=setup(cv,Math.max(0.28,Math.min(0.5,260/Math.max(cv.clientWidth,1))));
+    g.clearRect(0,0,w,h); g.fillStyle=css('--surface'); g.fillRect(0,0,w,h);
+    const pl=48,pr=12,pt=10,pb=28;
+    const tmax=Math.max(4,...carts.map(c=>c.t));
+    const all=carts.flatMap(c=>c.ph.map(p=>p[1]));
+    let ymin=Math.min(...all), ymax=Math.max(...all);
+    if(S.mode==='granica'){ymin=Math.min(ymin,deg(snell()));ymax=Math.max(ymax,S.theta);}
+    const pad=Math.max(2,(ymax-ymin)*0.12); ymin-=pad; ymax+=pad;
+    const X=t=>pl+(t/tmax)*(w-pl-pr), Y=v=>pt+(1-(v-ymin)/(ymax-ymin))*(h-pt-pb);
+    g.strokeStyle=css('--line'); g.lineWidth=1; g.fillStyle=css('--muted'); g.font='11px '+css('--mono');
+    const step=niceStep((ymax-ymin)/4);
+    for(let v=Math.ceil(ymin/step)*step; v<=ymax; v+=step){g.beginPath();g.moveTo(pl,Y(v));g.lineTo(w-pr,Y(v));g.stroke();g.fillText(v.toFixed(step<1?1:0)+'°',4,Y(v)+4);}
+    const ts=niceStep(tmax/6);
+    for(let t=0;t<=tmax+1e-9;t+=ts){g.fillText(t.toFixed(ts<1?1:0),X(t)-6,h-8);}
+    g.fillText('vreme',w-pr-40,h-8);
+    if(S.mode==='granica'){
+      g.setLineDash([5,4]); g.strokeStyle=css('--accent'); g.lineWidth=1.5;
+      g.beginPath(); g.moveTo(pl,Y(deg(snell()))); g.lineTo(w-pr,Y(deg(snell()))); g.stroke(); g.setLineDash([]);
+    } else {
+      g.fillStyle=css('--slow'); g.globalAlpha=0.12;
+      g.fillRect(X(SLOW_T0),pt,X(SLOW_T0+SLOW_TAU)-X(SLOW_T0),h-pt-pb); g.globalAlpha=1;
+    }
+    [[carts[0],'--narrow'],[carts[1],'--wide']].forEach(([c,col])=>{
+      g.strokeStyle=css(col); g.lineWidth=2.2; g.beginPath();
+      c.ph.forEach((p,i)=>i?g.lineTo(X(p[0]),Y(p[1])):g.moveTo(X(p[0]),Y(p[1]))); g.stroke();
+    });
+  }
+  function niceStep(x){const p=Math.pow(10,Math.floor(Math.log10(x))), m=x/p; return (m<1.5?1:m<3.5?2:m<7.5?5:10)*p;}
+  function result(){
+    const [a,b]=carts;
+    if(S.mode==='granica'){
+      $('result').textContent=`Snelov zakon: θ₂ = ${deg(snell()).toFixed(2)}°   |   uža kolica: ${deg(a.phi).toFixed(2)}°   |   šira kolica: ${deg(b.phi).toFixed(2)}°`+
+        ((a.done&&b.done)?'':'   (u toku)');
+    } else {
+      $('result').textContent=`Isto trajanje razlike (${SLOW_TAU}): uža kolica zaokrenula ${deg(a.phi-a.phi0).toFixed(2)}°, šira ${deg(b.phi-b.phi0).toFixed(2)}°, odnos ${(b.phi-b.phi0===0?0:(a.phi-a.phi0)/(b.phi-b.phi0)).toFixed(2)} (odnos širina ${(b.w/a.w).toFixed(2)})`;
+    }
+  }
+  function draw(){
+    drawScene($('c-n'),carts[0],css('--narrow'));
+    drawScene($('c-w'),carts[1],css('--wide'));
+    stats($('st-n'),carts[0]); stats($('st-w'),carts[1]);
+    drawChart(); result();
+  }
+
+  // ---------- loop ----------
+  let last=0;
+  function loop(ts){
+    if(!S.playing) return;
+    const dt=Math.min(0.05,(ts-last)/1000||0); last=ts;
+    carts.forEach(c=>advance(c,dt*1.6));
+    draw();
+    if(carts.every(c=>c.done)){S.playing=false;$('b-play').textContent='Pusti';return;}
+    requestAnimationFrame(loop);
+  }
+  $('b-play').onclick=()=>{
+    if(carts.every(c=>c.done)) reset();
+    S.playing=!S.playing; $('b-play').textContent=S.playing?'Zaustavi':'Pusti';
+    if(S.playing){last=performance.now();requestAnimationFrame(loop);}
+  };
+  $('b-step').onclick=()=>{S.playing=false;$('b-play').textContent='Pusti';carts.forEach(c=>advance(c,STEP));draw();};
+  $('b-reset').onclick=reset;
+  function bind(id,key,fmt){const el=$(id),v=$('v-'+id.slice(2));const upd=()=>{S[key]=parseFloat(el.value);v.textContent=fmt(S[key]);};el.oninput=()=>{upd();reset();};upd();}
+  bind('s-theta','theta',v=>v+'°'); bind('s-n','n',v=>v.toFixed(2)); bind('s-wn','wn',v=>v.toFixed(1)); bind('s-ww','ww',v=>v.toFixed(1));
+  function setMode(m){
+    S.mode=m; $('m-granica').setAttribute('aria-pressed',m==='granica'); $('m-misaoni').setAttribute('aria-pressed',m==='misaoni');
+    $('txt-granica').hidden=m!=='granica'; $('txt-misaoni').hidden=m!=='misaoni';
+    $('s-theta').disabled=m!=='granica'; $('lg-snell').hidden=m!=='granica'; reset();
+  }
+  $('m-granica').onclick=()=>setMode('granica'); $('m-misaoni').onclick=()=>setMode('misaoni');
+  new ResizeObserver(()=>draw()).observe(document.querySelector('.wrap'));
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change',draw);
+  new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+  // start in a finished, informative state
+  reset(); carts.forEach(c=>advance(c,TMAX)); draw();
+})();
+</script>
+
+</body></html>

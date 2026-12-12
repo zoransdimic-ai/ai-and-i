@@ -1,0 +1,72 @@
+{
+  "conversation_id": "6730b415-3f64-800a-be31-404806fecd01",
+  "conversation_template_id": null,
+  "create_time": 1731245077.423487,
+  "current_node": "4861a28a-7ec0-40b1-89f3-a631eef42681",
+  "default_model_slug": "auto",
+  "id": "6730b415-3f64-800a-be31-404806fecd01",
+  "is_archived": false,
+  "is_do_not_remember": null,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "mapping": {
+    "4861a28a-7ec0-40b1-89f3-a631eef42681": {
+      "id": "4861a28a-7ec0-40b1-89f3-a631eef42681",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "To calculate the energy required to increase the temperature of 1 kg of water by 1 degree Celsius, you can use the formula:\n\n\\[\nQ = mc\\Delta T\n\\]\n\nwhere:\n- \\( Q \\) is the heat energy (in joules),\n- \\( m \\) is the mass of the water (in kg),\n- \\( c \\) is the specific heat capacity of water (4,186 J/kg°C),\n- \\( \\Delta T \\) is the temperature change (in °C).\n\nFor 1 kg of water and a temperature increase of 1°C:\n\n\\[\nQ = 1 \\, \\text{kg} \\times 4,186 \\, \\text{J/kg°C} \\times 1 \\, \\text{°C} = 4,186 \\, \\text{J}\n\\]\n\nSo, it takes **4,186 joules** to increase the temperature of 1 kg of water by 1 degree Celsius."
+          ]
+        },
+        "create_time": 1731245085.627047,
+        "id": "4861a28a-7ec0-40b1-89f3-a631eef42681",
+        "metadata": {
+          "content_references": [],
+          "model_slug": "gpt-4o",
+          "parent_id": "2be580ac-a745-44c2-9d73-a531e55a5db1"
+        }
+      },
+      "parent": "aaa286c0-3d1d-40a1-b835-82fad7150565"
+    },
+    "aaa11bae-d2bb-43b0-9ecc-4da11da30e8e": {
+      "id": "aaa11bae-d2bb-43b0-9ecc-4da11da30e8e",
+      "message": null,
+      "parent": null
+    },
+    "aaa286c0-3d1d-40a1-b835-82fad7150565": {
+      "id": "aaa286c0-3d1d-40a1-b835-82fad7150565",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "user"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "How much energy is needed to increase the temperature of 1Kg of water for 1 degree?"
+          ]
+        },
+        "create_time": 1731245077.42676,
+        "id": "aaa286c0-3d1d-40a1-b835-82fad7150565",
+        "metadata": {
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          }
+        }
+      },
+      "parent": "aaa11bae-d2bb-43b0-9ecc-4da11da30e8e"
+    }
+  },
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "plugin_ids": null,
+  "title": "Energy to Heat Water",
+  "update_time": 1731245086.761521,
+  "voice": null
+}

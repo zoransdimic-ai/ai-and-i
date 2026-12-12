@@ -1,0 +1,1435 @@
+[
+ {
+  "title": "Explore thought experiments",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-06-09T13:44:51.095271Z",
+  "updated_utc": "2025-06-12T17:25:45.140734Z",
+  "conversation_uuid": "f7ac9e6c-4040-4dde-8b74-b747a8cbb9d2",
+  "messages": 22,
+  "message_records": 22,
+  "branch_messages_omitted": 6,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-06-09_explore-thought-experiments.md",
+  "file_json": "claude/raw/2025-06-09_explore-thought-experiments.json",
+  "tags": []
+ },
+ {
+  "title": "Philosophical Timing of Events",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-06-12T17:49:50.911440Z",
+  "updated_utc": "2025-06-14T20:33:25.827828Z",
+  "conversation_uuid": "03673739-9285-4b8c-ac30-d68bd313fe92",
+  "messages": 32,
+  "message_records": 32,
+  "branch_messages_omitted": 1,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-06-12_philosophical-timing-of-events.md",
+  "file_json": "claude/raw/2025-06-12_philosophical-timing-of-events.json",
+  "tags": []
+ },
+ {
+  "title": "Resuming Interrupted Conversation",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-06-14T20:37:08.138271Z",
+  "updated_utc": "2025-06-14T22:38:05.158924Z",
+  "conversation_uuid": "d904dc90-e685-4730-a086-cf33b70ed711",
+  "messages": 24,
+  "message_records": 24,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-06-14_resuming-interrupted-conversation.md",
+  "file_json": "claude/raw/2025-06-14_resuming-interrupted-conversation.json",
+  "tags": []
+ },
+ {
+  "title": "Theory of Everything Analysis Request",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-06-14T23:32:24.548750Z",
+  "updated_utc": "2025-06-14T23:32:55.889476Z",
+  "conversation_uuid": "07c6472b-becc-48ef-93a1-56355b7f7833",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-06-14_theory-of-everything-analysis-request.md",
+  "file_json": "claude/raw/2025-06-14_theory-of-everything-analysis-request.json",
+  "tags": []
+ },
+ {
+  "title": "Physics Manuscript Review",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-06-16T23:53:05.309162Z",
+  "updated_utc": "2025-06-16T23:53:33.032553Z",
+  "conversation_uuid": "cde09a56-9bb0-4562-8be6-7283c2de45e2",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-06-16_physics-manuscript-review.md",
+  "file_json": "claude/raw/2025-06-16_physics-manuscript-review.json",
+  "tags": []
+ },
+ {
+  "title": "Tekst za pregled",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-07-04T21:37:43.909778Z",
+  "updated_utc": "2025-07-04T21:38:10.674484Z",
+  "conversation_uuid": "c8ebc184-da9d-496e-bbcd-5884fedb0e0d",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-07-04_tekst-za-pregled.md",
+  "file_json": "claude/raw/2025-07-04_tekst-za-pregled.json",
+  "tags": []
+ },
+ {
+  "title": "Philosophical Perspectives on Understanding",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-07-10T21:59:22.853600Z",
+  "updated_utc": "2025-07-10T22:00:01.204495Z",
+  "conversation_uuid": "c1452118-d3dd-464c-846a-8495c28205a7",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-07-10_philosophical-perspectives-on-understanding.md",
+  "file_json": "claude/raw/2025-07-10_philosophical-perspectives-on-understanding.json",
+  "tags": []
+ },
+ {
+  "title": "Five Fundamental Phenomena Theory",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-07-22T09:20:41.909941Z",
+  "updated_utc": "2025-07-22T09:29:26.021900Z",
+  "conversation_uuid": "c86eded6-46f4-4fb7-8279-7de3c134608a",
+  "messages": 22,
+  "message_records": 22,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-07-22_five-fundamental-phenomena-theory.md",
+  "file_json": "claude/raw/2025-07-22_five-fundamental-phenomena-theory.json",
+  "tags": []
+ },
+ {
+  "title": "Hajde da razmotrimo kretanje s...",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-07-22T09:38:51.869596Z",
+  "updated_utc": "2025-07-22T09:50:51.518125Z",
+  "conversation_uuid": "ab4226af-b50c-4dc1-b2b1-0807f074c6d1",
+  "messages": 20,
+  "message_records": 20,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-07-22_hajde-da-razmotrimo-kretanje-s.md",
+  "file_json": "claude/raw/2025-07-22_hajde-da-razmotrimo-kretanje-s.json",
+  "tags": []
+ },
+ {
+  "title": "Light Deflection in Gravitational Field",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-07-22T09:56:23.307159Z",
+  "updated_utc": "2025-07-26T01:07:25.069338Z",
+  "conversation_uuid": "5428c004-eae0-4933-86ad-92fc4861f258",
+  "messages": 12,
+  "message_records": 12,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-07-22_light-deflection-in-gravitational-field.md",
+  "file_json": "claude/raw/2025-07-22_light-deflection-in-gravitational-field.json",
+  "tags": []
+ },
+ {
+  "title": "Challenging Physics Paradigms",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-07-22T19:16:16.640038Z",
+  "updated_utc": "2025-07-22T19:30:08.696541Z",
+  "conversation_uuid": "2659bb29-831e-45c6-9fa7-4375fc4f81bc",
+  "messages": 4,
+  "message_records": 4,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-07-22_challenging-physics-paradigms.md",
+  "file_json": "claude/raw/2025-07-22_challenging-physics-paradigms.json",
+  "tags": []
+ },
+ {
+  "title": "Time perception in young children",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-09-21T13:26:43.611957Z",
+  "updated_utc": "2026-05-27T15:21:14.689180Z",
+  "conversation_uuid": "22e7b371-7dde-47e3-b27e-bea8802ee973",
+  "messages": 162,
+  "message_records": 162,
+  "branch_messages_omitted": 4,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.1",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži; razgovor je trajao do 2026-05-27, pa se model mogao menjati tokom razgovora",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-09-21_time-perception-in-young-children.md",
+  "file_json": "claude/raw/2025-09-21_time-perception-in-young-children.json",
+  "tags": []
+ },
+ {
+  "title": "Conversation recap request",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-10-24T12:49:10.592197Z",
+  "updated_utc": "2026-02-24T13:48:39.933778Z",
+  "conversation_uuid": "e354dee0-bdc7-45c9-8049-5f83e025883b",
+  "messages": 52,
+  "message_records": 52,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.1",
+   "Claude Sonnet 4.5"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži; razgovor je trajao do 2026-02-24, pa se model mogao menjati tokom razgovora",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-10-24_conversation-recap-request.md",
+  "file_json": "claude/raw/2025-10-24_conversation-recap-request.json",
+  "tags": []
+ },
+ {
+  "title": "QED model naelektrisanja i singularitet",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-01-22T10:11:02.071830Z",
+  "updated_utc": "2026-07-08T12:26:25.319007Z",
+  "conversation_uuid": "234c93b8-2f2b-49b6-8093-d56f39c206e6",
+  "messages": 24,
+  "message_records": 24,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.5",
+   "Claude Sonnet 4.5"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži; razgovor je trajao do 2026-07-08, pa se model mogao menjati tokom razgovora",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-01-22_qed-model-naelektrisanja-i-singularitet.md",
+  "file_json": "claude/raw/2026-01-22_qed-model-naelektrisanja-i-singularitet.json",
+  "tags": []
+ },
+ {
+  "title": "Kevendiš i merenje gravitacione konstante",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-04-05T12:00:03.627931Z",
+  "updated_utc": "2026-04-13T11:44:16.086697Z",
+  "conversation_uuid": "873a6c85-5be8-46bc-a5b7-d5df7665c29d",
+  "messages": 74,
+  "message_records": 74,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.6",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-04-05_kevendis-i-merenje-gravitacione-konstante.md",
+  "file_json": "claude/raw/2026-04-05_kevendis-i-merenje-gravitacione-konstante.json",
+  "tags": []
+ },
+ {
+  "title": "Pristup kameri laptopa",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-04-06T16:31:22.893207Z",
+  "updated_utc": "2026-04-10T22:37:06.869339Z",
+  "conversation_uuid": "16a0eeee-4884-46c1-bc97-1ce2819ed14c",
+  "messages": 20,
+  "message_records": 20,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.6",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "ancient-knowledge"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-04-06_pristup-kameri-laptopa.md",
+  "file_json": "claude/raw/2026-04-06_pristup-kameri-laptopa.json",
+  "tags": []
+ },
+ {
+  "title": "Istorija merenja vremena kroz uređaje",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-04-11T11:41:06.119653Z",
+  "updated_utc": "2026-04-11T11:56:47.720021Z",
+  "conversation_uuid": "824bef66-ac88-441d-935e-ca6978b5ff46",
+  "messages": 4,
+  "message_records": 4,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.6",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "ancient-knowledge"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-04-11_istorija-merenja-vremena-kroz-uredjaje.md",
+  "file_json": "claude/raw/2026-04-11_istorija-merenja-vremena-kroz-uredjaje.json",
+  "tags": []
+ },
+ {
+  "title": "Definicija izvoda funkcije",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-04-14T13:35:59.158575Z",
+  "updated_utc": "2026-04-22T21:18:07.640863Z",
+  "conversation_uuid": "d720449f-3a64-4814-84d2-c7fa550ea04d",
+  "messages": 188,
+  "message_records": 188,
+  "branch_messages_omitted": 2,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.6",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "mathematics",
+   "ancient-knowledge"
+  ],
+  "thinking_blocks": 25,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-04-14_definicija-izvoda-funkcije.md",
+  "file_json": "claude/raw/2026-04-14_definicija-izvoda-funkcije.json",
+  "tags": []
+ },
+ {
+  "title": "Thompson-Lampardov kondenzator",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-04-16T09:44:17.917095Z",
+  "updated_utc": "2026-04-16T15:20:20.030315Z",
+  "conversation_uuid": "e54483b7-e979-4dfb-93af-5f03af9a162a",
+  "messages": 28,
+  "message_records": 28,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.7",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 21,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-04-16_thompson-lampardov-kondenzator.md",
+  "file_json": "claude/raw/2026-04-16_thompson-lampardov-kondenzator.json",
+  "tags": []
+ },
+ {
+  "title": "Zaglavljena chat sesija zbog velikog PDF-a",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-04-20T11:05:32.821468Z",
+  "updated_utc": "2026-04-20T13:34:48.567151Z",
+  "conversation_uuid": "b7d8f3f6-eb67-45fa-8080-97b34aaa16ca",
+  "messages": 16,
+  "message_records": 16,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.7",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 13,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-04-20_zaglavljena-chat-sesija-zbog-velikog-pdf-a.md",
+  "file_json": "claude/raw/2026-04-20_zaglavljena-chat-sesija-zbog-velikog-pdf-a.json",
+  "tags": []
+ },
+ {
+  "title": "Određivanje vrednosti μ",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-04-23T10:47:01.083747Z",
+  "updated_utc": "2026-04-24T10:13:07.460857Z",
+  "conversation_uuid": "9840e507-4367-4323-a69d-24d9a9586a8c",
+  "messages": 34,
+  "message_records": 34,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.7",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "ancient-knowledge"
+  ],
+  "thinking_blocks": 21,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-04-23_odredjivanje-vrednosti-mu.md",
+  "file_json": "claude/raw/2026-04-23_odredjivanje-vrednosti-mu.json",
+  "tags": []
+ },
+ {
+  "title": "Fokusirani chat za specifičnu temu",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-04-28T12:28:17.264168Z",
+  "updated_utc": "2026-06-18T16:36:50.039554Z",
+  "conversation_uuid": "c456b267-cf7e-42dd-8ffb-1e965dd9cac2",
+  "messages": 120,
+  "message_records": 120,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.7",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži; razgovor je trajao do 2026-06-18, pa se model mogao menjati tokom razgovora",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 31,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-04-28_fokusirani-chat-za-specificnu-temu.md",
+  "file_json": "claude/raw/2026-04-28_fokusirani-chat-za-specificnu-temu.json",
+  "tags": []
+ },
+ {
+  "title": "Osnovni fizički fenomeni postojanja",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-05-01T13:41:47.010934Z",
+  "updated_utc": "2026-05-01T13:42:16.770038Z",
+  "conversation_uuid": "2213ee4d-5f3a-447d-a378-977c7e8b086a",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.7",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-05-01_osnovni-fizicki-fenomeni-postojanja.md",
+  "file_json": "claude/raw/2026-05-01_osnovni-fizicki-fenomeni-postojanja.json",
+  "tags": []
+ },
+ {
+  "title": "Merenje dielektrične konstante piezo-elementima",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-05-04T07:21:21.538524Z",
+  "updated_utc": "2026-05-04T07:30:39.022469Z",
+  "conversation_uuid": "e4ec1b71-3032-4b0c-b974-f158957dbe42",
+  "messages": 4,
+  "message_records": 4,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.7",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 2,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-05-04_merenje-dielektricne-konstante-piezo-elementima.md",
+  "file_json": "claude/raw/2026-05-04_merenje-dielektricne-konstante-piezo-elementima.json",
+  "tags": []
+ },
+ {
+  "title": "Komentarisanje prethodnog teksta",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-05-08T13:37:03.105444Z",
+  "updated_utc": "2026-05-09T00:15:19.298843Z",
+  "conversation_uuid": "4112aa6c-1dc8-4ff7-aab3-47dbbc734d64",
+  "messages": 30,
+  "message_records": 30,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.7",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 15,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-05-08_komentarisanje-prethodnog-teksta.md",
+  "file_json": "claude/raw/2026-05-08_komentarisanje-prethodnog-teksta.json",
+  "tags": []
+ },
+ {
+  "title": "Analiza dokumenta sa prekoračenjem limita",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-05-20T16:39:17.398172Z",
+  "updated_utc": "2026-05-20T17:04:08.389555Z",
+  "conversation_uuid": "839bd89a-c1fd-4abe-90f1-125f6631d016",
+  "messages": 4,
+  "message_records": 4,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.7",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 10,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-05-20_analiza-dokumenta-sa-prekoracenjem-limita.md",
+  "file_json": "claude/raw/2026-05-20_analiza-dokumenta-sa-prekoracenjem-limita.json",
+  "tags": []
+ },
+ {
+  "title": "Gausova raspodela i energija vrtologa",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-05-23T12:30:48.208227Z",
+  "updated_utc": "2026-05-23T20:57:57.705084Z",
+  "conversation_uuid": "91943b40-f1e0-410a-9486-44c8026c8fdc",
+  "messages": 48,
+  "message_records": 48,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.7",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "mathematics"
+  ],
+  "thinking_blocks": 16,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-05-23_gausova-raspodela-i-energija-vrtologa.md",
+  "file_json": "claude/raw/2026-05-23_gausova-raspodela-i-energija-vrtologa.json",
+  "tags": []
+ },
+ {
+  "title": "Integral sa eksponencijalnom permitivnošću",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-05-30T16:20:25.361302Z",
+  "updated_utc": "2026-07-13T16:59:59.100115Z",
+  "conversation_uuid": "b96d6312-3e58-4873-8185-4117b80602f4",
+  "messages": 64,
+  "message_records": 64,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.8",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži; razgovor je trajao do 2026-07-13, pa se model mogao menjati tokom razgovora",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "mathematics"
+  ],
+  "thinking_blocks": 54,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-05-30_integral-sa-eksponencijalnom-permitivnoscu.md",
+  "file_json": "claude/raw/2026-05-30_integral-sa-eksponencijalnom-permitivnoscu.json",
+  "tags": []
+ },
+ {
+  "title": "Poreklo i značenje zakona ET = h",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-06-06T13:15:23.958414Z",
+  "updated_utc": "2026-06-06T13:23:15.027117Z",
+  "conversation_uuid": "f43ce103-3e50-4939-b9ed-180e7019044b",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.8",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 11,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-06-06_poreklo-i-znacenje-zakona-et-h.md",
+  "file_json": "claude/raw/2026-06-06_poreklo-i-znacenje-zakona-et-h.json",
+  "tags": []
+ },
+ {
+  "title": "Maglena komora i dagerotipija za dodatke",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-06-18T16:52:57.563320Z",
+  "updated_utc": "2026-06-18T18:04:44.972665Z",
+  "conversation_uuid": "f47abb6f-ae60-4590-ae80-2ce46e4a29a9",
+  "messages": 8,
+  "message_records": 8,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.8",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 16,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-06-18_maglena-komora-i-dagerotipija-za-dodatke.md",
+  "file_json": "claude/raw/2026-06-18_maglena-komora-i-dagerotipija-za-dodatke.json",
+  "tags": []
+ },
+ {
+  "title": "Beskonačna površ sa konačnom zapreminom",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-06-19T22:58:05.796655Z",
+  "updated_utc": "2026-06-20T00:10:31.033964Z",
+  "conversation_uuid": "3f542d44-2fab-43e1-8188-6b38d9ef6186",
+  "messages": 6,
+  "message_records": 6,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.8",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "mathematics"
+  ],
+  "thinking_blocks": 3,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-06-19_beskonacna-povrs-sa-konacnom-zapreminom.md",
+  "file_json": "claude/raw/2026-06-19_beskonacna-povrs-sa-konacnom-zapreminom.json",
+  "tags": []
+ },
+ {
+  "title": "Logičko-matematičko modelovanje sprege i interakcije",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-06-21T20:28:27.023840Z",
+  "updated_utc": "2026-06-29T11:57:26.079083Z",
+  "conversation_uuid": "5a77473b-7fb1-41f0-b6a8-dc0e7258442f",
+  "messages": 14,
+  "message_records": 14,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.8",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "mathematics"
+  ],
+  "thinking_blocks": 5,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-06-21_logicko-matematicko-modelovanje-sprege-i-interakcije.md",
+  "file_json": "claude/raw/2026-06-21_logicko-matematicko-modelovanje-sprege-i-interakcije.json",
+  "tags": []
+ },
+ {
+  "title": "Izvođenje zakona zračenja crnog tela",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-07-06T13:12:08.773970Z",
+  "updated_utc": "2026-07-10T16:15:08.554471Z",
+  "conversation_uuid": "24571fb3-f980-4b55-a48b-e543b7fa0fc3",
+  "messages": 146,
+  "message_records": 146,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.8",
+   "Claude Sonnet 5"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 41,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-07-06_izvodjenje-zakona-zracenja-crnog-tela.md",
+  "file_json": "claude/raw/2026-07-06_izvodjenje-zakona-zracenja-crnog-tela.json",
+  "tags": []
+ },
+ {
+  "title": "Vizuelizacija normalizovane raspodele sa parametrom K",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-07-08T14:58:14.495461Z",
+  "updated_utc": "2026-07-08T16:19:39.858601Z",
+  "conversation_uuid": "6825308a-0172-45fd-b3a7-6218951c8db3",
+  "messages": 12,
+  "message_records": 12,
+  "branch_messages_omitted": 2,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.8",
+   "Claude Sonnet 5"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "mathematics"
+  ],
+  "thinking_blocks": 8,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-07-08_vizuelizacija-normalizovane-raspodele-sa-parametrom-k.md",
+  "file_json": "claude/raw/2026-07-08_vizuelizacija-normalizovane-raspodele-sa-parametrom-k.json",
+  "tags": []
+ },
+ {
+  "title": "Eksport razgovora na GitHub",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-08-05T21:43:07.552071Z",
+  "updated_utc": "2026-09-20T15:03:57.482361Z",
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "messages": 232,
+  "message_records": 232,
+  "branch_messages_omitted": 2,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 5",
+   "Claude Sonnet 5"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži; razgovor je trajao do 2026-09-20, pa se model mogao menjati tokom razgovora",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "ancient-knowledge"
+  ],
+  "thinking_blocks": 105,
+  "thinking_blocks_unreadable": 119,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-08-05_eksport-razgovora-na-github.md",
+  "file_json": "claude/raw/2026-08-05_eksport-razgovora-na-github.json",
+  "tags": []
+ },
+ {
+  "title": "Pristup i čitanje GitHub fajla",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-08-08T23:58:07.771506Z",
+  "updated_utc": "2026-08-09T00:39:46.607498Z",
+  "conversation_uuid": "6afe60ec-d890-4836-839f-515f290effca",
+  "messages": 4,
+  "message_records": 4,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 5",
+   "Claude Sonnet 5"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "mathematics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-08-08_pristup-i-citanje-github-fajla.md",
+  "file_json": "claude/raw/2026-08-08_pristup-i-citanje-github-fajla.json",
+  "tags": []
+ },
+ {
+  "title": "Lifschitz kontinuum i zakon energije-vremena",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-08-10T08:51:19.392358Z",
+  "updated_utc": "2026-08-10T14:02:41.644646Z",
+  "conversation_uuid": "0cf1aadb-b5f7-4031-9b71-022e4dd940da",
+  "messages": 16,
+  "message_records": 16,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 5",
+   "Claude Sonnet 5"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 5,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-08-10_lifschitz-kontinuum-i-zakon-energije-vremena.md",
+  "file_json": "claude/raw/2026-08-10_lifschitz-kontinuum-i-zakon-energije-vremena.json",
+  "tags": []
+ },
+ {
+  "title": "Konverzija teksta u Word fajl",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-10-11T17:28:51.878671Z",
+  "updated_utc": "2026-10-12T14:12:21.928790Z",
+  "conversation_uuid": "b1652dc4-be55-485f-92cb-b044b9ca0c0e",
+  "messages": 36,
+  "message_records": 36,
+  "branch_messages_omitted": 2,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 5.5",
+   "Claude Sonnet 5.5"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 43,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [
+   {
+    "file": "claude/assets/2026-10-11_konverzija-teksta-u-word-fajl_01.html",
+    "title": "Soliton na granici",
+    "provenance": "assistant-generated"
+   },
+   {
+    "file": "claude/assets/2026-10-11_konverzija-teksta-u-word-fajl_02.html",
+    "title": "Kolica na granici",
+    "provenance": "assistant-generated"
+   }
+  ],
+  "file_md": "claude/conversations/2026-10-11_konverzija-teksta-u-word-fajl.md",
+  "file_json": "claude/raw/2026-10-11_konverzija-teksta-u-word-fajl.json",
+  "tags": []
+ },
+ {
+  "title": "Snellov zakon i model fotona",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-10-26T14:40:15.602830Z",
+  "updated_utc": "2026-10-26T14:41:55.511236Z",
+  "conversation_uuid": "4f90bc74-fafa-4a98-beab-956ddf50bfb9",
+  "messages": 4,
+  "message_records": 4,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 5.5",
+   "Claude Sonnet 5.5"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 1,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-10-26_snellov-zakon-i-model-fotona.md",
+  "file_json": "claude/raw/2026-10-26_snellov-zakon-i-model-fotona.json",
+  "tags": []
+ },
+ {
+  "title": "Foton kao soliton i Snellov zakon",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-10-26T18:18:54.970953Z",
+  "updated_utc": "2026-10-27T13:15:42.106147Z",
+  "conversation_uuid": "45eed39d-f139-4ede-baa9-ee1832d704ce",
+  "messages": 44,
+  "message_records": 44,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 5.5",
+   "Claude Sonnet 5.5"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 66,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [
+   {
+    "file": "claude/assets/2026-10-26_foton-kao-soliton-i-snellov-zakon_01.md",
+    "title": "Zakrivljenost putanje Energieelement-a u gradijentu indeksa",
+    "provenance": "assistant-generated"
+   },
+   {
+    "file": "claude/assets/2026-10-26_foton-kao-soliton-i-snellov-zakon_02.md",
+    "title": "Eksponencijalni profil iz zakrivljenosti i prag za nastanak para",
+    "provenance": "assistant-generated"
+   }
+  ],
+  "file_md": "claude/conversations/2026-10-26_foton-kao-soliton-i-snellov-zakon.md",
+  "file_json": "claude/raw/2026-10-26_foton-kao-soliton-i-snellov-zakon.json",
+  "tags": []
+ }
+]

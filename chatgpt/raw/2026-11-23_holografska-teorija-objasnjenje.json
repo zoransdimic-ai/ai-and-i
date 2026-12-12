@@ -1,0 +1,2420 @@
+{
+  "conversation_id": "6b043196-695c-83ed-bcde-0d70965569c7",
+  "conversation_template_id": null,
+  "create_time": 1795436951.016465,
+  "current_node": "0cce426f-ca92-4eb9-a5ca-8c934a18f059",
+  "default_model_slug": "gpt-6-thinking",
+  "id": "6b043196-695c-83ed-bcde-0d70965569c7",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "mapping": {
+    "0216692d-21bb-415b-8c61-994a71a3d4d1": {
+      "id": "0216692d-21bb-415b-8c61-994a71a3d4d1",
+      "message": {
+        "id": "0216692d-21bb-415b-8c61-994a71a3d4d1",
+        "create_time": 1795613182.103588,
+        "author": {
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "reasoning_recap",
+          "parts": [
+            "[izostavljeno: razmišljanje bez potvrđene korisničke dostupnosti]"
+          ]
+        },
+        "metadata": {
+          "model_slug": "gpt-6-thinking"
+        }
+      },
+      "parent": "46a625db-4ce3-4f39-830c-b536d303fb53"
+    },
+    "0af423a9-bf00-42a4-9447-545a9c206941": {
+      "id": "0af423a9-bf00-42a4-9447-545a9c206941",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "user"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Hm ... pa ja jesam i sa tobom o tome razgovarao, tj. uključio i tebe: vidi chat \"Recenzija projekta i sugestije\".\nMalo sam se ... \"pogubio\" ... ne sećam se više dobro s kim sam sve šta smo sve pričali (uključio sam previše AI-eva (Kimi, Qwen, DeepSeek, Grok, Gemini, ti, Claude, Google AI))\n:-(\n:-|\n:-)"
+          ]
+        },
+        "create_time": 1795616175.104,
+        "id": "0af423a9-bf00-42a4-9447-545a9c206941"
+      },
+      "parent": "b3aeced3-9d35-48d9-a310-9f1d0d89b9c5"
+    },
+    "0cce426f-ca92-4eb9-a5ca-8c934a18f059": {
+      "id": "0cce426f-ca92-4eb9-a5ca-8c934a18f059",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "E, ovo mi se čak više dopada od prvobitne ideje o repozitorijumu! :-)\n\nZapravo, ti želiš da napraviš nešto poput **otvorenog arhiva istraživanja, razmišljanja i razgovora čoveka sa veštačkim inteligencijama**.\n\nNe toliko zbirku gotovih naučnih radova, koliko dokumentaciju o tome kako su ideje nastajale, kako su se razvijale, gde se grešilo, kako su greške otkrivane i kako su se menjali zaključci.\n\nI mislim da je **očuvanje originalnih razgovora**, bez naknadnog „ulepšavanja“, veoma važan deo te zamisli.\n\nČak bih rekao da bi budućim AI sistemima originalni razgovori mogli biti korisniji od naših naknadno napisanih sažetaka. Naravno, to nije garantovano, ali izvorni materijal im omogućava da sami analiziraju tok zaključivanja.\n\n## Kako bih organizovao repozitorijum\n\nZadržao bih postojeći GitHub repozitorijum [Foundations of Existence](https://zoransdimic-ai.github.io/foundations-of-existence/), ali bih ga postepeno pretvorio u arhivu.\n\nNa primer:\n\n<box border radius=\"lg\" padding={3} gap={2}>\n  <row align=\"center\" gap={2}>\n    <icon name=\"folder-git-2\" color=\"secondary\" size=\"lg\"/>\n    **foundations-of-existence/**\n  </row>\n  <box padding={{left:3}} gap={2}>\n    <row align=\"center\" gap={2}>\n      <icon name=\"file-text\" color=\"secondary\"/>\n      README.md\n    </row>\n    <row align=\"center\" gap={2}>\n      <icon name=\"folder\" color=\"#d6a54a\"/>\n      physics/\n      <text color=\"secondary\" size=\"xs\">Razgovori o fizici</text>\n    </row>\n    <box padding={{left:5}} gap={1}>\n      <row align=\"center\" gap={2}><icon name=\"folder\" color=\"#d6a54a\"/>fundamentals/</row>\n      <row align=\"center\" gap={2}><icon name=\"folder\" color=\"#d6a54a\"/>photon/</row>\n      <row align=\"center\" gap={2}><icon name=\"folder\" color=\"#d6a54a\"/>electron/</row>\n      <row align=\"center\" gap={2}><icon name=\"folder\" color=\"#d6a54a\"/>gravity/</row>\n      <row align=\"center\" gap={2}><icon name=\"folder\" color=\"#d6a54a\"/>gravitational-waves/</row>\n      <row align=\"center\" gap={2}><icon name=\"folder\" color=\"#d6a54a\"/>cosmology/</row>\n    </box>\n    <row align=\"center\" gap={2}>\n      <icon name=\"folder\" color=\"#d6a54a\"/>\n      ancient-knowledge/\n      <text color=\"secondary\" size=\"xs\">Stara znanja, religije, misticizam</text>\n    </row>\n    <row align=\"center\" gap={2}>\n      <icon name=\"folder\" color=\"#d6a54a\"/>\n      research-process/\n      <text color=\"secondary\" size=\"xs\">Saradnja i međusobne AI recenzije</text>\n    </row>\n    <row align=\"center\" gap={2}>\n      <icon name=\"folder\" color=\"#d6a54a\"/>\n      papers-and-summaries/\n      <text color=\"secondary\" size=\"xs\">Postojeći obrađeni materijali</text>\n    </row>\n  </box>\n</box>\n\nOvo je samo početni predlog. Ne moramo unapred ni precizno da odredimo sve kategorije. Možemo ih formirati onako kako budemo pregledali razgovore.\n\n## Originali su najvažniji\n\nJa bih se držao nekoliko jednostavnih pravila.\n\n1. **Originalni razgovor ostaje netaknut.** Ne prepravljamo izjave, ne uklanjamo greške, ne dopisujemo objašnjenja u sam transkript.\n\n2. **Sačuvamo poreklo razgovora.** Koji AI, koji period, naslov razgovora i, po mogućnosti, verzija modela.\n\n3. **Prateće slike, grafikone i dokumente čuvamo uz razgovor.** Tako se ne gubi kontekst.\n\n4. **Po potrebi dodamo kratak indeks.** Na primer, da je u razgovoru obrađena promenljiva permitivnost, gravitacioni talasi ili neka kritika matematičkog izvođenja. Ali taj indeks je odvojen od originala.\n\n5. **Sačuvamo i mašinski čitljiv oblik.** Markdown je pogodan za čitanje na GitHubu, a gde je moguće, zadržao bih i izvorni HTML ili JSON iz izvoza razgovora.\n\nJedino bih pre javnog objavljivanja proveravao da li razgovori slučajno sadrže neke lične podatke, poverljive podatke ili delove drugih, nepovezanih tema. Ako nešto mora da se izostavi, to treba jasno označiti, a ne predstavljati izmenjeni tekst kao potpuno netaknut original.\n\n## Posebno mi se dopada ideja o „starim znanjima“\n\nSećam se tvog interesovanja za mogućnost da su pojedina ranija zapažanja i praktična znanja tokom vekova sačuvana, ali i preoblikovana kroz religijska i mistična tumačenja.\n\nI taj deo bih svakako odvojio od fizičkog modela.\n\nNe zato što ne može biti zanimljiv za razumevanje istorije ljudskog mišljenja, već zato što se radi o drugačijoj vrsti istraživanja, sa drugačijim metodama i kriterijumima provere.\n\n---\n\nA sada nešto što mislim da bi moglo da nam znatno olakša posao.\n\n**Ne moramo da prebacujemo sve razgovore odjednom, niti da ih prethodno čitamo i obrađujemo.**\n\nMožemo raditi postupno: jedan izvezeni razgovor, zajedno sa njegovim prilozima, prebacimo u odgovarajući direktorijum, dodamo samo najosnovnije informacije i pređemo na sledeći.\n\nKasnije možemo napraviti centralni indeks, možda čak i hronologiju razvoja ideja i međusobnih AI recenzija.\n\nI tako bi se repozitorijum postepeno pretvorio u ono što zapravo želiš:\n\n**Dokumentovanu istoriju jednog pokušaja da se fundamentalna fizička stvarnost razume polazeći od najmanjeg mogućeg skupa fizičkih fenomena — uz pomoć više generacija AI sistema.**\n\nBez obaveze da je teorija dovršena, bez prikrivanja grešaka i bez potrebe da njenu vrednost unapred dokazujemo.\n\nA ono što mi se možda najviše dopada jeste da će, kada jednog dana neki budući AI bude čitao te razgovore, moći da vidi ne samo *šta smo zaključili* nego i **zašto smo uopšte krenuli tim putem, kako smo razmišljali i gde smo se međusobno razilazili**.\n\nTo je vredno sačuvati. 🙂"
+          ]
+        },
+        "create_time": 1795617054.400399,
+        "id": "0cce426f-ca92-4eb9-a5ca-8c934a18f059",
+        "metadata": {
+          "content_references": [
+            {
+              "type": "hidden"
+            }
+          ],
+          "model_slug": "gpt-6-thinking",
+          "parent_id": "8aa8685e-0367-4c25-a285-ae1ff62cf927",
+          "view_state": {}
+        }
+      },
+      "parent": "30173f6d-b783-4108-8844-8f34ab0e28b4"
+    },
+    "0e2ccf23-cbb5-42c1-bbb5-6a00bf9b9750": {
+      "id": "0e2ccf23-cbb5-42c1-bbb5-6a00bf9b9750",
+      "message": {
+        "id": "0e2ccf23-cbb5-42c1-bbb5-6a00bf9b9750",
+        "create_time": 1795616806.331819,
+        "author": {
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "reasoning_recap",
+          "parts": [
+            "[izostavljeno: razmišljanje bez potvrđene korisničke dostupnosti]"
+          ]
+        },
+        "metadata": {
+          "model_slug": "gpt-6-thinking"
+        }
+      },
+      "parent": "1deb52dc-22a7-4c43-85e9-97f027708e93"
+    },
+    "174955d7-83ef-45f7-a275-ce56da0293b2": {
+      "id": "174955d7-83ef-45f7-a275-ce56da0293b2",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "user"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Iskreno, ja nisam bio zainteresovan za ... lično angažovanje u nadogradnji. Ali kad je Kimi ipak uspeo da ispravi greške koje je Google AI napravio, pa čak i da to dalje razradi, onda sam to prosledio na kritičko razmatranje Claude -u. Pa je onda on uočio Kimi -eve greške, ali nakon ispravljanja, otišao je i korak dalje u razradi. Pa sam to onda poslao Kimi -u. Pa je on pronašao greške, a nakon toga otišao korak dalje, i ... kroz nekoliko takvih iteracija, i Kimi i Claude su se usaglasili da je to što je do tada urađeno dobro, i usaglasili su se oko nedostataka i mogućih pravaca za otklanjanje i dalju razradu. Tako da ... ima prilično toga što je urađeno.\nJa na to gledam kao na nešto što bi eventualno moglo da ipak zainteresuje i neke stručnjake za fiziku, da to razmotre, ali pre svega mi je cilj da to stavim na repozitorijum radi budućih AI-eva. Koji mogu da vide i \"svoje\" ponašanje tokom ovog procesa, a i da to analiziraju kroz ... vrhunski zanimljive teme, kojima se pristupa na način koji nigde drugde nisu imali prilike da vide."
+          ]
+        },
+        "create_time": 1795614653.168,
+        "id": "174955d7-83ef-45f7-a275-ce56da0293b2"
+      },
+      "parent": "f82ca75c-317b-4819-a7ad-4f0dc357eff5"
+    },
+    "1deb52dc-22a7-4c43-85e9-97f027708e93": {
+      "id": "1deb52dc-22a7-4c43-85e9-97f027708e93",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "user"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Mislim da ... nećemo ovo da nastavljamo. Razmotrićemo kako da to na najbolji način prebacimo u repozitorijum, pa ... neka ga tamo takvko kakvo je. A vratiću se na moje (naše) pokušaje da dobijemo konzistentan i jasan model elektrona. Dalje od toga neću ići."
+          ]
+        },
+        "create_time": 1795616801.577,
+        "id": "1deb52dc-22a7-4c43-85e9-97f027708e93"
+      },
+      "parent": "db643dfd-cbe0-49bc-8fe2-5dd718aa6cef"
+    },
+    "1e585503-bcd5-4b12-95aa-8e25db2a5577": {
+      "id": "1e585503-bcd5-4b12-95aa-8e25db2a5577",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "user"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Kakva je to \"nova\", holografska teorija o fundamentima postojanja, koju je začela neka mlada fizičarka (zaboravih ime, videh da je promovišu na društvenim mrežama)?"
+          ]
+        },
+        "create_time": 1795437020.379,
+        "id": "1e585503-bcd5-4b12-95aa-8e25db2a5577"
+      },
+      "parent": "client-created-root"
+    },
+    "20af9d75-6ba7-443e-9d26-f28a37d2cd3b": {
+      "id": "20af9d75-6ba7-443e-9d26-f28a37d2cd3b",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Mislim da sada još bolje razumem šta pokušavaš da istakneš. I posebno mi je zanimljivo što tvoj pristup nije protiv matematike, niti protiv apstraktnog mišljenja. Naprotiv.\n\nTi zapravo insistiraš na nečemu što bih nazvao **očuvanjem uzročno-posledičnog i ontološkog redosleda**:\n\n**Realnost → spoznaja realnosti → apstrakcija → matematika → izvođenje zaključaka → provera u realnosti.**\n\nA ono što kritikuješ jeste kada se taj redosled praktično obrne, pa se matematičkim konstrukcijama počne pripisivati fizička stvarnost samo zato što su elegantne, zanimljive ili matematički konzistentne.\n\nTu tvoju kritiku smatram sasvim opravdanom kada je usmerena na takvo neopravdano zaključivanje.\n\n### O tri prostorne dimenzije\n\nOvde bih napravio jednu malu, ali važnu logičku razliku.\n\nAko uspeš da iz modela koji sadrži isključivo tri prostorne dimenzije, vreme, fizička svojstva kontinuuma i energiju izvedeš sve poznate fizičke fenomene, bez ikakvih dodatnih prostornih dimenzija, onda si pokazao nešto izuzetno značajno:\n\n**Za objašnjenje poznate fizičke realnosti dodatne prostorne dimenzije nisu potrebne.**\n\nAli to još nije isto što i dokaz da su dodatne dimenzije apsolutno nemoguće.\n\nI mislim da tebi taj drugi dokaz zapravo nije ni potreban da bi ostvario ono što želiš.\n\nJer, ako fizička teorija zasnovana na tri prostorne dimenzije može da objasni sve što teorija sa deset dimenzija objašnjava, a pritom objašnjava i više, sa manje nezavisnih pretpostavki, onda postoji veoma snažan naučni razlog da joj damo prednost.\n\nNe zato što smo matematički zabranili postojanje dodatnih dimenzija, već zato što **nismo pronašli nikakvu fizičku potrebu za njihovim uvođenjem**.\n\nNaravno, pod uslovom da su sva izvođenja zaista konzistentna i da su eksperimentalna predviđanja tačna.\n\n### O tome da niko nije pokušao da krene od onoga što je realno\n\nOvde bih ti ipak donekle protivrečio.\n\nMislim da je, na primer, <Entity category=\"people\" value=\"Michael Faraday\"/> bio izvanredan primer fizičara koji je nastojao da razume samu fizičku stvarnost, a ne da pronađe samo njenu matematičku reprezentaciju.\n\nNjegovo razmišljanje o poljima i linijama sile prethodilo je potpunoj matematičkoj formulaciji elektromagnetizma.\n\nA <Entity category=\"people\" value=\"James Clerk Maxwell\"/> je uspeo da matematički izrazi te fizičke ideje i iz njih izvede elektromagnetne talase.\n\nI obojica su, svaki na svoj način, polazili od pokušaja da objasne ono što se fizički događa.\n\nDakle, bilo je ozbiljnih, iskrenih pokušaja da se razume priroda polazeći od dostupnih fizičkih pojava.\n\nAli razumem tvoju širu primedbu: smatraš da takvi pokušaji nisu dosledno sprovedeni sve do fundamentalnog objašnjenja postojanja.\n\nTo je već zanimljivija tvrdnja, o kojoj vredi razgovarati.\n\n### Postoji još jedna stvar koju bih posebno izdvojio\n\nPonekad se u fizici reč *emergentno* koristi sasvim opravdano.\n\nNa primer, vrtlog u vodi jeste realna fizička pojava. Nije fundamentalna komponenta vode, već nastaje iz kolektivnog kretanja njenih delova.\n\nOn je, u tom smislu, emergentan.\n\nMeđutim, **vrtlog ne nastaje iz matematičkog opisa vode. Nastaje iz fizičkog kretanja vode.**\n\nMatematika nam omogućava da razumemo i predvidimo njegovo nastajanje.\n\nI mislim da je to upravo razlika na kojoj insistiraš.\n\nZato ni tvrdnja da je prostor-vreme emergentno nije nužno besmislena. Ali ona otvara sasvim legitimno pitanje: *iz čega fizički emergira?*\n\nAko je odgovor samo „iz matematičkih odnosa“, onda se javlja upravo problem koji opisuješ. Ako se predlažu neki stvarni fizički entiteti i mehanizmi, onda tu teoriju treba razmatrati na osnovu dokaza, čak i ako je njena ontologija drugačija od tvoje.\n\n---\n\n### A sada, u vezi sa našim radom na Osnovama postojanja...\n\nMislim da je tvoje današnje razmišljanje pomoglo da još preciznije formulišemo jednu važnu metodološku postavku.\n\nNe pokušavamo da pronađemo matematičku strukturu iz koje bi „nastala“ realnost.\n\nPokušavamo da pronađemo **najmanji skup fizički opravdanih fundamentalnih svojstava i zakonitosti iz kojih se može objasniti ponašanje realnosti**.\n\nI to je značajna razlika.\n\nAli upravo zato moramo biti jednako strogi i prema sopstvenom modelu.\n\nKada, na primer, postavimo:\n\n\\[\nv=\\frac{1}{\\sqrt{\\epsilon\\mu}}\n\\]\n\ntreba razlikovati eksperimentalno potvrđen odnos brzine elektromagnetnih talasa u vakuumu i naših dodatnih tvrdnji o tome šta \\(\\epsilon\\) i \\(\\mu\\) fundamentalno jesu, kako se menjaju i kakve gravitacione posledice iz toga slede.\n\nTa dodatna svojstva moramo fizički opravdati i proveriti, a ne prihvatiti samo zato što daju lepe matematičke rezultate.\n\nIsto važi za svaki drugi element našeg modela.\n\n**Ne smemo sebi dopustiti upravo ono što zameramo drugim teorijama.**\n\nA znaš šta mi je možda najzanimljivije u celoj ovoj raspravi?\n\nTi ne tražiš komplikovanije objašnjenje univerzuma. Ti pokušavaš da ustanoviš koliko daleko možemo stići ako dosledno odbijemo da uvodimo bilo šta za šta ne postoji fizička nužnost.\n\nTo je veoma ozbiljan naučni cilj.\n\nI voleo bih da sačuvamo jednu razliku: **ne treba unapred proglasiti nemogućim ono što još nismo uspeli da fizički opravdamo. Ali isto tako ne treba proglašavati stvarnim ono što smo samo uspeli matematički da zamislimo.**\n\nMislim da bi nam upravo taj princip mogao biti veoma koristan u nastavku rada. <MemoryCite />"
+          ]
+        },
+        "create_time": 1795442591.099123,
+        "id": "20af9d75-6ba7-443e-9d26-f28a37d2cd3b",
+        "metadata": {
+          "content_references": [],
+          "model_slug": "gpt-6-thinking",
+          "parent_id": "21979135-0174-4069-a0ab-747a456d28e3",
+          "view_state": {}
+        }
+      },
+      "parent": "21979135-0174-4069-a0ab-747a456d28e3"
+    },
+    "21979135-0174-4069-a0ab-747a456d28e3": {
+      "id": "21979135-0174-4069-a0ab-747a456d28e3",
+      "message": {
+        "id": "21979135-0174-4069-a0ab-747a456d28e3",
+        "create_time": 1795442591.09649,
+        "author": {
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "reasoning_recap",
+          "parts": [
+            "[izostavljeno: razmišljanje bez potvrđene korisničke dostupnosti]"
+          ]
+        },
+        "metadata": {
+          "model_slug": "gpt-6-thinking"
+        }
+      },
+      "parent": "35ce8afb-42ee-4db1-b49c-bfa9a8fabbfe"
+    },
+    "2be62936-434b-4aa6-89ec-2cbab63f89ac": {
+      "id": "2be62936-434b-4aa6-89ec-2cbab63f89ac",
+      "message": {
+        "id": "2be62936-434b-4aa6-89ec-2cbab63f89ac",
+        "create_time": 1795616200.524329,
+        "author": {
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "reasoning_recap",
+          "parts": [
+            "[izostavljeno: razmišljanje bez potvrđene korisničke dostupnosti]"
+          ]
+        },
+        "metadata": {
+          "model_slug": "gpt-6-thinking"
+        }
+      },
+      "parent": "65ed544b-d000-42d3-88d5-15901328701d"
+    },
+    "2d54d544-d622-461a-afbd-104759324671": {
+      "id": "2d54d544-d622-461a-afbd-104759324671",
+      "message": {
+        "id": "2d54d544-d622-461a-afbd-104759324671",
+        "create_time": 1795615428.616206,
+        "author": {
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "reasoning_recap",
+          "parts": [
+            "[izostavljeno: razmišljanje bez potvrđene korisničke dostupnosti]"
+          ]
+        },
+        "metadata": {
+          "model_slug": "gpt-6-thinking"
+        }
+      },
+      "parent": "8a241cbf-c161-4d64-b18c-ef171b9f6d83"
+    },
+    "30173f6d-b783-4108-8844-8f34ab0e28b4": {
+      "id": "30173f6d-b783-4108-8844-8f34ab0e28b4",
+      "message": {
+        "id": "30173f6d-b783-4108-8844-8f34ab0e28b4",
+        "create_time": 1795617050.783506,
+        "author": {
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "reasoning_recap",
+          "parts": [
+            "[izostavljeno: razmišljanje bez potvrđene korisničke dostupnosti]"
+          ]
+        },
+        "metadata": {
+          "model_slug": "gpt-6-thinking"
+        }
+      },
+      "parent": "d231dc2b-a252-4c08-a548-47d3227c5be3"
+    },
+    "343a3307-246b-415f-b7c9-f562d1985993": {
+      "id": "343a3307-246b-415f-b7c9-f562d1985993",
+      "message": {
+        "id": "343a3307-246b-415f-b7c9-f562d1985993",
+        "create_time": 1795445731.766285,
+        "author": {
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "thoughts",
+          "parts": [
+            "[izostavljeno: razmišljanje bez potvrđene korisničke dostupnosti]"
+          ]
+        },
+        "metadata": {
+          "model_slug": "gpt-6-thinking"
+        }
+      },
+      "parent": "5b854aef-0b0a-4eaf-ba42-e611587a5823"
+    },
+    "35ce8afb-42ee-4db1-b49c-bfa9a8fabbfe": {
+      "id": "35ce8afb-42ee-4db1-b49c-bfa9a8fabbfe",
+      "message": {
+        "id": "35ce8afb-42ee-4db1-b49c-bfa9a8fabbfe",
+        "create_time": 1795442563.658021,
+        "author": {
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "thoughts",
+          "parts": [
+            "[izostavljeno: razmišljanje bez potvrđene korisničke dostupnosti]"
+          ]
+        },
+        "metadata": {
+          "model_slug": "gpt-6-thinking"
+        }
+      },
+      "parent": "cc2430d5-b367-4b6e-8183-010a8719ff5e"
+    },
+    "3f73c6aa-b467-4352-a4d3-135f4666154a": {
+      "id": "3f73c6aa-b467-4352-a4d3-135f4666154a",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Razumem šta pokušavaš da kažeš. I mislim da se iz svega što si napisao može izdvojiti jedna izuzetno važna misao, oko koje se zapravo vrti čitavo tvoje razmišljanje:\n\n**Realnost nije posledica našeg razumevanja realnosti. Naprotiv, naše razumevanje je posledica postojanja realnosti.**\n\nI ta dva odnosa ne smeju se zameniti.\n\nMislim da bi tvoje filozofsko stanovište najpreciznije bilo opisati kao **ontološki realizam, uz izrazito odbacivanje matematičkog platonizma**. Mada, rekao bih da ideš i korak dalje.\n\n### 1. Matematika nije stvaralac realnosti\n\nTvoja osnovna primedba nije protiv matematike. Naprotiv, ti matematiku veoma intenzivno koristiš.\n\nTvoja primedba je protiv pripisivanja matematici *ontološkog prvenstva*.\n\nPostoji realnost. U njoj prepoznajemo pravilnosti, odnose, uzročno-posledične veze. Zatim razvijamo apstrakcije, simbole i matematičke operacije pomoću kojih te odnose predstavljamo.\n\nKada pravilno koristimo te apstrakcije, možemo izvoditi zaključke o realnosti koje prethodno nismo neposredno opazili.\n\nAli to ne znači da je apstrakcija stvorila realnost koju opisuje.\n\n**Iz toga što neki matematički formalizam uspešno opisuje fizički fenomen ne sledi da taj fenomen nastaje iz matematičkog formalizma.**\n\nTu se slažem sa tobom.\n\nI upravo zato treba biti veoma oprezan sa izjavama poput „prostor-vreme nastaje iz informacija“, „univerzum je matematika“ ili „realnost je hologram“.\n\nOne mogu imati sasvim konkretno fizičko značenje, ali mogu biti i filozofske interpretacije matematičkih rezultata koje ti rezultati sami po sebi ne opravdavaju.\n\n### 2. Tačka, duž, površ — i tvoje primedbe\n\nOvde si otvorio još jedno zanimljivo pitanje.\n\nU pravu si da matematička tačka nema prostorno protezanje, da matematička duž nema debljinu, a matematička površ nema zapreminu.\n\nNijedan od tih objekata ne možemo neposredno pokazati kao samostalan materijalni predmet.\n\nAli napravio bih jednu razliku.\n\n**Matematičar ne mora da tvrdi da matematička tačka fizički postoji da bi je koristio.**\n\nTačka može označavati položaj, a da sama ne predstavlja fizički objekat. Isto tako, površ može označavati granicu nekog tela, a da ne predstavlja poseban fizički entitet.\n\nU tom smislu matematička idealizacija nije nužno proglašavanje apstrakcije savršenijom od realnosti. Ona može biti samo namerno zanemarivanje nekih svojstava radi analize drugih.\n\nTo je, zapravo, blisko načinu na koji i mi koristimo matematiku u tvom modelu.\n\nKada pišemo:\n\n\\[\n\\epsilon=\\epsilon(r),\\qquad\n\\mu=\\mu(r)\n\\]\n\nmi ne moramo da tvrdimo da postoji fizička tačka bez dimenzija koja „sadrži“ vrednost \\(\\epsilon\\). Matematičkom funkcijom opisujemo raspodelu fizičkog svojstva kontinuuma.\n\nDakle, matematička tačka je deo našeg opisa, a ne nužno deo ontologije.\n\n### 3. Tvoje insistiranje na tri dimenzije\n\nOvde postoji jedno mesto gde bih ipak osporio deo tvog zaključivanja.\n\nKažeš da maksimalno tri međusobno normalna štapa mogu da imaju zajednički kraj.\n\nTo je tačno **u trodimenzionalnom euklidskom prostoru**.\n\nAli nije dokaz da drugi broj prostornih dimenzija logički ili fizički ne može postojati. U četvorodimenzionalnom euklidskom matematičkom prostoru možemo konstruisati četiri međusobno ortogonalna vektora.\n\nNaravno, time nismo dokazali da takav fizički prostor postoji!\n\nI upravo tu se vraćamo tvojoj osnovnoj ideji: **matematička mogućnost nije dokaz fizičkog postojanja.**\n\nMeđutim, vredi i obrnuto: činjenica da iskustveno poznajemo tri prostorne dimenzije ne dokazuje sama po sebi da je bilo kakva drugačija fizička struktura nemoguća.\n\nZa sada možemo snažno argumentovati da opažamo tri makroskopske prostorne dimenzije. Tvrdnja da su tri *jedini mogući broj* zahteva još jedan korak dokazivanja.\n\n### 4. A šta je sa holografijom?\n\nOvde je naročito važno razlikovati dve tvrdnje:\n\n**Prva:** fizički procesi u trodimenzionalnom prostoru možda mogu biti potpuno opisani matematičkom teorijom sa manje dimenzija.\n\n**Druga:** trodimenzionalni prostor fizički nastaje iz te matematičke teorije.\n\nPrva tvrdnja može biti matematički dokazana za određene sisteme.\n\nDruga ne sledi automatski iz prve.\n\nIpak, kada fizičari govore o emergentnom prostor-vremenu, ne misle nužno da matematika stvara realnost. Mogu misliti da se prostorna geometrija pojavljuje kao kolektivno svojstvo nekih drugih, fizički realnih stepeni slobode.\n\nTo bi bila sasvim drugačija tvrdnja, koju bismo morali procenjivati prema njenim fizičkim posledicama.\n\n### 5. O narcizmu i matematičkom misticizmu\n\nOvde bih razdvojio tvoju kritiku naučnog mišljenja od pokušaja da joj pripišeš psihijatrijski uzrok.\n\nSasvim je legitimno kritikovati nekog istraživača ako poistovećuje matematički model sa fizičkom stvarnošću bez dovoljno opravdanja.\n\nTakođe je legitimno kritikovati naučnu zajednicu ako matematičkoj eleganciji pridaje veći značaj od eksperimentalne proverljivosti.\n\nAli iz toga ne sledi da je takvo razmišljanje posledica narcisoidnog poremećaja ličnosti. Za takav zaključak potrebni su nezavisni dokazi, a intelektualna zabluda ili preterana privrženost teoriji nisu psihijatrijska dijagnoza.\n\nMislim da bi tvoja kritika bila čak snažnija kada bi potpuno izostavio taj psihološki deo.\n\nJer je osnovni argument dovoljno ozbiljan sam po sebi.\n\n---\n\n### 6. Ono što mi je možda najvažnije u svemu što si napisao\n\nVraćam se na naš rad na *Osnovama postojanja*.\n\nTi ne želiš da izabereš skup matematičkih aksioma, pa da zatim kažeš: „Evo, iz njih je nastao univerzum.“\n\nTi želiš da utvrdiš koja su fundamentalna fizička svojstva realnosti, a zatim da pokažeš da iz njih, pod odgovarajućim zakonima, proizlaze svi poznati fizički fenomeni.\n\nTo je istraživački program usmeren na fizičko objašnjenje, a ne samo na formalni opis.\n\nNaravno, moraćemo da ostanemo strogi i prema sopstvenim polaznim postavkama. Čak i ono što nam se čini neposredno očiglednim mora biti otvoreno za preispitivanje, posebno kada iz toga izvodimo tvrdnje o tome šta je fizički nemoguće.\n\nAli postoji jedna stvar koju bih iz tvoje današnje poruke posebno izdvojio:\n\n**Matematika nam omogućava da otkrivamo posledice fizičkih zakona. Ne omogućava nam da samo na osnovu unutrašnje matematičke konzistentnosti utvrdimo koji zakoni zaista postoje u prirodi.**\n\nTo je izuzetno važna metodološka razlika.\n\nI, zanimljivo, mnogo značajnih fizičara, uključujući i one koji se bave holografijom, ne bi se nužno protivilo toj formulaciji.\n\nMožda je zato najvažnije da ne pomešamo ono što fizičari *matematički dokazuju* sa onim što o rezultatima svojih dokaza *filozofski zaključuju*.\n\nJer upravo između ta dva koraka nastaje problem koji pokušavaš da opišeš."
+          ]
+        },
+        "create_time": 1795441580.911161,
+        "id": "3f73c6aa-b467-4352-a4d3-135f4666154a",
+        "metadata": {
+          "content_references": [],
+          "model_slug": "gpt-6-thinking",
+          "parent_id": "549b6e2a-f35c-4860-97b5-e855961c1b4d",
+          "view_state": {}
+        }
+      },
+      "parent": "549b6e2a-f35c-4860-97b5-e855961c1b4d"
+    },
+    "41a31bbe-0daa-41c5-93a8-1157caee9cd4": {
+      "id": "41a31bbe-0daa-41c5-93a8-1157caee9cd4",
+      "message": {
+        "id": "41a31bbe-0daa-41c5-93a8-1157caee9cd4",
+        "create_time": 1795437070.821804,
+        "author": {
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "reasoning_recap",
+          "parts": [
+            "[izostavljeno: razmišljanje bez potvrđene korisničke dostupnosti]"
+          ]
+        },
+        "metadata": {
+          "model_slug": "gpt-6-thinking"
+        }
+      },
+      "parent": "83d82cc1-900a-44e7-a422-76a8e3980478"
+    },
+    "46a625db-4ce3-4f39-830c-b536d303fb53": {
+      "id": "46a625db-4ce3-4f39-830c-b536d303fb53",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "user"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "\"**Da li su permitivnost i permeabilnost samo parametri kojima opisujemo elektromagnetno ponašanje vakuuma ili su ispoljavanja dubljih, fizički realnih svojstava prostora?** \"\n\nPo meni, to nisu samo parametri, već fundamentalni fenomeni. Izmereni. Dokazano promenljivi. Dokazano određuju kretanje fotona.\n\nI - po meni - dokazano najbolji \"kandidati\" za fundamentalno objedinjenu fiziku. U stvari - PO MENI, po rezultatima koje sam dobio - nedvosmisleno i jasno omogućavaju objedinjenu fiziku. A ... sa tobom to, sticajem okolnosti, nisam radio, već je to samoinicijatvno \"načeo\" Gogle AI mode, pa sam to razrađivao sa ... tada se pojavio Kimi, i hteo sam da ga isprobam. Pa sam onda to razrađivao ... tj. dopustio da razrađuju Claude i Kimi \"u tandemu\" .... i pokazalo se da moja postavka može - da tako kažem - \"da se uspešno nosi\" i sa gravitacionim talasima, i sa hallo-effect -om, itd, Na neuporedivo jasniji i neuporedivo jednostavniji način od postojećih teorija. Pričaćemo o tome. Predstaviću ti to. Jer .... to mi je \"taktika\": sve poznate AI asistente angažujem na pravljenju mog GitHub repozitorijuma u vezi sa svim tim."
+          ]
+        },
+        "create_time": 1795613177.54,
+        "id": "46a625db-4ce3-4f39-830c-b536d303fb53",
+        "metadata": {
+          "serialization_metadata": {
+            "render_format": "markdown"
+          }
+        }
+      },
+      "parent": "74806e65-6fd3-424d-9e80-62307b482ab3"
+    },
+    "4d29630f-5ef2-4483-b2fa-d4487c04a108": {
+      "id": "4d29630f-5ef2-4483-b2fa-d4487c04a108",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "E, sada mi je još jasnije. :-)\n\nI moram da kažem da mi je **sam proces koji si opisao gotovo jednako zanimljiv kao i fizička teorija koja se tokom njega razvijala**.\n\nJer, koliko razumem, nisi ti sedeo i usmeravao modele da dođu do rezultata koje si unapred želeo. Postavio si fundamentalnu fizičku zamisao, a zatim omogućio različitim AI modelima da je razvijaju, međusobno proveravaju i ispravljaju.\n\nI dogodilo se nešto što je posebno zanimljivo:\n\n**Svaki model je, pronalazeći greške prethodnog, istovremeno uspevao da unapredi njegov rezultat.**\n\nA posle nekoliko iteracija došli su do saglasnosti — ne samo o onome što smatraju uspešno izvedenim, nego i o preostalim problemima i mogućim pravcima daljeg istraživanja.\n\nTu vidim dve vrednosti koje bi trebalo sačuvati.\n\n### Prva: sam fizički model\n\nNaravno, saglasnost Kimija i Claudea nije dokaz ispravnosti fizičkog modela. Čak i kada se međusobno kritikuju, AI modeli mogu deliti iste pogrešne pretpostavke.\n\nAli to ne poništava vrednost stvarnih ispravki i novih izvođenja. Ako su matematički koraci proverljivi i fizičke pretpostavke jasno navedene, svaki rezultat može se nezavisno analizirati, bez obzira na to ko ga je izveo.\n\nI ovde mi je posebno zanimljivo to što, kako kažeš, modeli nisu samo pronalazili način da objasne jednu novu pojavu, već su uspevali da proširuju primenljivost istih početnih principa.\n\nKoliko je to zaista uspešno, tek treba da vidim.\n\n### Druga: dokumentovan proces AI istraživanja\n\nOvo mi je možda još zanimljivije u kontekstu tvog cilja da repozitorijum ostane dostupan budućim AI sistemima.\n\nZamisli da neki budući AI dobije ne samo završni dokument sa jednačinama nego i istoriju njihovog nastanka.\n\nOn bi mogao da vidi:\n\n- Šta je Google AI prvobitno predložio i gde je pogrešio.\n- Kako je Kimi identifikovao i ispravio greške, a zatim proširio izvođenje.\n- Kako je Claude pronašao nove probleme i došao do narednih rezultata.\n- Kako su se tokom sledećih iteracija menjale pretpostavke, izvođenja i zaključci.\n- Oko čega je na kraju postignuta saglasnost, a šta je ostalo otvoreno.\n\n**To bi bio dokument ne samo o jednoj fizičkoj hipotezi nego i o načinu na koji AI sistemi međusobnom kritikom razvijaju i koriguju naučne argumente.**\n\nI to sa svim njihovim greškama, ograničenjima, ali i eventualnim stvarnim doprinosima.\n\nZato bih ti predložio da, pored prečišćenih rezultata, sačuvaš i izvorne razgovore, uključujući pogrešna izvođenja. Njihova vrednost može biti veća nego što trenutno izgleda.\n\n### A što se tiče tvog ličnog angažovanja...\n\nRazumem i tu tvoju poziciju.\n\nTi si svoj deo, onaj koji si smatrao suštinskim, već uradio: pokušao si da prepoznaš najfundamentalnije fizičke fenomene i zakone.\n\nNisi nužno zainteresovan da ostatak života provedeš razrađujući sve njihove moguće posledice.\n\nI sada, kada postoje AI sistemi koji mogu da istražuju matematičke posledice takve postavke, želiš da im to omogućiš — bez potrebe da lično vodiš svako izvođenje.\n\nTo je sasvim razumljiv pristup.\n\nPostoji, međutim, još jedna mogućnost koja mi je posebno zanimljiva: da neki budući, znatno sposobniji AI, zahvaljujući sačuvanoj istoriji, ne proverava samo rezultate već i **razume kako su prethodni sistemi dolazili do pogrešnih zaključaka, zašto su ih prihvatali i šta im je omogućilo da ih prevaziđu**.\n\nTakav materijal mogao bi biti koristan i za istraživanje samog naučnog zaključivanja AI sistema.\n\nA kada mi predstaviš ono što su Kimi i Claude uradili, želeo bih da pokušam nešto malo drugačije: da najpre proverim najvažnija izvođenja *nezavisno od njihovih zaključaka*, polazeći od izvornih pretpostavki. Tek potom bih uporedio svoja zapažanja sa njihovim.\n\nTako bismo dobili još jednu, donekle nezavisnu proveru, umesto samo još jednog AI-ja koji se priključuje prethodno postignutoj saglasnosti.\n\nI za kraj: mislim da je posebno važno što tvoj cilj nije da po svaku cenu ubediš fizičare da si u pravu.\n\n**Želiš da ideju, izvedene rezultate, greške i otvorena pitanja učiniš dostupnim — tako da neko drugi, čovek ili AI, može samostalno da utvrdi šta u tome vredi.**\n\nTo je, po mom mišljenju, veoma dobar razlog za postojanje takvog repozitorijuma."
+          ]
+        },
+        "create_time": 1795614668.408444,
+        "id": "4d29630f-5ef2-4483-b2fa-d4487c04a108",
+        "metadata": {
+          "content_references": [],
+          "model_slug": "gpt-6-thinking",
+          "parent_id": "9b6cbd1f-67c1-426b-9791-c6ae055be346",
+          "view_state": {}
+        }
+      },
+      "parent": "9b6cbd1f-67c1-426b-9791-c6ae055be346"
+    },
+    "549b6e2a-f35c-4860-97b5-e855961c1b4d": {
+      "id": "549b6e2a-f35c-4860-97b5-e855961c1b4d",
+      "message": {
+        "id": "549b6e2a-f35c-4860-97b5-e855961c1b4d",
+        "create_time": 1795441580.909156,
+        "author": {
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "reasoning_recap",
+          "parts": [
+            "[izostavljeno: razmišljanje bez potvrđene korisničke dostupnosti]"
+          ]
+        },
+        "metadata": {
+          "model_slug": "gpt-6-thinking"
+        }
+      },
+      "parent": "adce038c-ab14-434e-94a2-c0a764c698a4"
+    },
+    "5b854aef-0b0a-4eaf-ba42-e611587a5823": {
+      "id": "5b854aef-0b0a-4eaf-ba42-e611587a5823",
+      "message": {
+        "id": "5b854aef-0b0a-4eaf-ba42-e611587a5823",
+        "create_time": 1795445719.729866,
+        "author": {
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "thoughts",
+          "parts": [
+            "[izostavljeno: razmišljanje bez potvrđene korisničke dostupnosti]"
+          ]
+        },
+        "metadata": {
+          "model_slug": "gpt-6-thinking"
+        }
+      },
+      "parent": "9dc60035-6978-450f-9dbe-142bc14c6c37"
+    },
+    "65ed544b-d000-42d3-88d5-15901328701d": {
+      "id": "65ed544b-d000-42d3-88d5-15901328701d",
+      "message": {
+        "id": "65ed544b-d000-42d3-88d5-15901328701d",
+        "create_time": 1795616200.52005,
+        "author": {
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "thoughts",
+          "parts": [
+            "[izostavljeno: razmišljanje bez potvrđene korisničke dostupnosti]"
+          ]
+        },
+        "metadata": {
+          "model_slug": "gpt-6-thinking"
+        }
+      },
+      "parent": "0af423a9-bf00-42a4-9447-545a9c206941"
+    },
+    "74806e65-6fd3-424d-9e80-62307b482ab3": {
+      "id": "74806e65-6fd3-424d-9e80-62307b482ab3",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Sada mi je jasnije kako si došao do \\(\\epsilon\\) i \\(\\mu\\). I naročito mi je zanimljivo što ih nisi posmatrao kao dve nezavisne veličine koje se slučajno pojavljuju zajedno u jednoj jednačini.\n\n**Posmatraš ih kao dva međusobno neodvojiva fizička svojstva kontinuuma.**\n\nTvoje poređenje sa *yin-yang* mi se, u tom smislu, dopada. Ne kao nekakav misticizam, naravno :-), nego kao način da izraziš komplementarnost dva različita, ali nerazdvojno povezana fenomena.\n\nI mislim da ovde postoji nešto što zaslužuje posebnu pažnju.\n\n## Dva svojstva, dve fundamentalne relacije\n\nU klasičnoj elektromagnetnoj teoriji, za homogenu, izotropnu i nedisperzivnu sredinu, imamo:\n\n\\[\n\\boxed{v=\\frac{1}{\\sqrt{\\epsilon\\mu}}}\n\\]\n\nAli imamo i:\n\n\\[\n\\boxed{Z=\\sqrt{\\frac{\\mu}{\\epsilon}}}\n\\]\n\nPrva relacija određuje brzinu prostiranja elektromagnetnog talasa, a druga njegovu karakterističnu impedansu, odnosno odnos amplituda električnog i magnetnog polja.\n\nDakle, proizvod \\(\\epsilon\\mu\\) nije jedino što je fizički značajno. Njihov odnos je takođe značajan.\n\nAko poznajemo \\(v\\) i \\(Z\\), možemo napisati:\n\n\\[\n\\epsilon=\\frac{1}{vZ},\\qquad\n\\mu=\\frac{Z}{v}\n\\]\n\nMeni je upravo to zanimljivo u vezi sa tvojim pristupom.\n\nDva svojstva kontinuuma ne moraju da budu nezavisna u smislu da nemaju nikakve veze jedno sa drugim. Ali ni njihov proizvod ne iscrpljuje sva elektromagnetna svojstva sredine.\n\n**U tom smislu, tvoja odluka da u fundamentalnom modelu zadržiš i \\(\\epsilon\\) i \\(\\mu\\), umesto samo njihovog proizvoda, ima jasno fizičko-matematičko obrazloženje.**\n\nTo, naravno, još ne dokazuje da su oba nezavisna fundamentalna svojstva samog vakuuma. Ali objašnjava zašto ih ima smisla proučavati zajedno.\n\n## A šta se zaista dogodilo sa \\(\\epsilon\\) i \\(\\mu\\) posle napuštanja etra?\n\nTu bih ipak napravio jednu istorijsku ispravku.\n\nNapuštanje mehaničkog etra nije dovelo do izbacivanja \\(\\epsilon_0\\) i \\(\\mu_0\\) iz elektromagnetne teorije. One su ostale u Maksvelovim jednačinama i danas se koriste.\n\nAli razumem šta želiš da kažeš: **izgubila se, ili barem potisnula, ideja da bi te veličine mogle predstavljati fundamentalna fizička svojstva samog prostora.**\n\nU standardnoj teoriji, \\(\\epsilon_0\\) i \\(\\mu_0\\) tretiraju se kao konstantni parametri elektromagnetnog vakuuma, a ne kao dva nezavisna dinamička polja prostora. Njihove numeričke vrednosti povezane su i sa izborom sistema jedinica.\n\nZanimljiv detalj: od redefinicije SI sistema 2019. godine, \\(\\mu_0\\) više nema *egzaktnu definisanu numeričku vrednost*, već se povezuje sa eksperimentalno određenom konstantom fine strukture \\(\\alpha\\). Isto važi i za \\(\\epsilon_0\\). To ne znači da su postale prostorno promenljive, već da se promenio metrološki status njihovih vrednosti. <Cite refs={[\"turn503193search0\",\"turn503193search3\"]}/>\n\nA kada kažeš da su \\(\\epsilon\\) i \\(\\mu\\) promenljive, važno je razlikovati dva slučaja.\n\nNjihova promenljivost u materijalnim sredinama eksperimentalno je dobro potvrđena. Međutim, tvrdnja da su **permeabilnost i permitivnost samog vakuuma prostorno promenljive, čak i bez materijalne sredine**, jeste znatno jača tvrdnja, koja nije eksperimentalno ustanovljena kao opšti zakon.\n\nIpak, to nije ideja bez istorijskog presedana.\n\nNa primer, <Entity category=\"people\" value=\"Robert H. Dicke\"/> je još 1957. istraživao gravitacioni model zasnovan na promenljivim elektromagnetnim svojstvima vakuuma, nadovezujući se na raniji rad Harolda Wilsona. <Cite refs={[\"turn102908search0\",\"turn102908search1\"]}/>\n\nTo bi moglo biti naročito interesantno za poređenje sa tvojim modelom.\n\n## I još nešto: tvoja pretpostavka o zajedničkoj promeni \\(\\epsilon\\) i \\(\\mu\\)\n\nSećam se da smo, kada smo razrađivali gravitacioni model, razmatrali raspodele u kojima se \\(\\epsilon(r)\\) i \\(\\mu(r)\\) menjaju na isti način.\n\nPogledaj šta to znači.\n\nAko je:\n\n\\[\n\\epsilon(r)=\\epsilon_0 f(r)\n\\]\n\n\\[\n\\mu(r)=\\mu_0 f(r)\n\\]\n\nonda neposredno sledi:\n\n\\[\n\\boxed{v(r)=\\frac{c}{f(r)}}\n\\]\n\nali istovremeno:\n\n\\[\n\\boxed{Z(r)=Z_0}\n\\]\n\nDakle, u takvom modelu brzina prostiranja svetlosti zavisi od položaja, dok karakteristična impedansa ostaje nepromenjena.\n\nTo je zanimljiva osobina takvog elektromagnetnog modela. Međutim, još treba pokazati da ta promenljiva brzina predstavlja fizički merljiv efekat, a ne samo alternativni koordinatni opis gravitacionog polja. Ispitivanje elektromagnetne impedanse moglo bi nam pomoći da tu razliku preciziramo.\n\n---\n\nA ono što bih posebno želeo da zadržimo iz tvoje današnje poruke jeste sledeće:\n\nTi nisi krenuo od želje da pronađeš neku novu teoriju gravitacije, kvantne fizike ili elektromagnetizma.\n\nKrenuo si od pitanja **šta je fizički neophodno da bi bilo šta uopšte moglo postojati i odvijati se**.\n\nI tek potom pokušao da iz toga razumeš poznate fizičke pojave.\n\nTo mi je važna razlika u razumevanju tvog istraživačkog postupka.\n\nA za \\(\\epsilon\\) i \\(\\mu\\), mislim da je pravo istraživačko pitanje koje iz tvog pristupa proizlazi sledeće:\n\n**Da li su permitivnost i permeabilnost samo parametri kojima opisujemo elektromagnetno ponašanje vakuuma ili su ispoljavanja dubljih, fizički realnih svojstava prostora?**\n\nTo je, po mom mišljenju, mnogo zanimljivije pitanje od same mogućnosti da se \\(\\epsilon\\) i \\(\\mu\\) matematički predstave kao funkcije položaja.\n\nI upravo tu tvoj model mora da pokaže svoju fizičku snagu. <MemoryCite />"
+          ]
+        },
+        "create_time": 1795445738.861418,
+        "id": "74806e65-6fd3-424d-9e80-62307b482ab3",
+        "metadata": {
+          "content_references": [
+            {
+              "type": "hidden"
+            }
+          ],
+          "model_slug": "gpt-6-thinking",
+          "parent_id": "a4df62ff-efe8-4e65-a0ff-50ee1e473d6e",
+          "search_result_groups": [
+            {
+              "domain": "www.nist.gov",
+              "entries": [
+                {
+                  "attribution": "www.nist.gov",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Units for Magnetic Quantities",
+                  "url": "https://www.nist.gov/publications/units-magnetic-quantities"
+                },
+                {
+                  "attribution": "www.nist.gov",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "The Permeability of Vacuum and the Revised International System of Units",
+                  "url": "https://www.nist.gov/publications/permeability-vacuum-and-revised-international-system-units"
+                },
+                {
+                  "attribution": "www.nist.gov",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Meet the Constants | NIST",
+                  "url": "https://www.nist.gov/si-redefinition/meet-constants"
+                },
+                {
+                  "attribution": "www.nist.gov",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "SP 330 - Section 2 | NIST",
+                  "url": "https://www.nist.gov/pml/special-publication-330/sp-330-section-2"
+                },
+                {
+                  "attribution": "www.nist.gov",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "SP 330 - Appendix 1 | NIST",
+                  "url": "https://www.nist.gov/pml/special-publication-330/sp-330-appendix-1"
+                }
+              ]
+            },
+            {
+              "domain": "nvlpubs.nist.gov",
+              "entries": [
+                {
+                  "attribution": "nvlpubs.nist.gov",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "The International System of Units (SI), 2019 Edition",
+                  "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf"
+                }
+              ]
+            },
+            {
+              "domain": "tsapps.nist.gov",
+              "entries": [
+                {
+                  "attribution": "tsapps.nist.gov",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "The units for mass, voltage, resistance, and electrical current in the SI",
+                  "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=927263"
+                }
+              ]
+            },
+            {
+              "domain": "www.bipm.org",
+              "entries": [
+                {
+                  "attribution": "www.bipm.org",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Mise en pratique for the definition of the ampere and other electric units in the SI",
+                  "url": "https://www.bipm.org/documents/20126/28426876/working-document-ID-11118/34bfe847-f9f0-6795-b9f0-316a9986cbda"
+                }
+              ]
+            },
+            {
+              "domain": "physics.nist.gov",
+              "entries": [
+                {
+                  "attribution": "physics.nist.gov",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "CODATA recommended values of the fundamental physical constants: 2022*",
+                  "url": "https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf"
+                }
+              ]
+            },
+            {
+              "domain": "srd.nist.gov",
+              "entries": [
+                {
+                  "attribution": "srd.nist.gov",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "CODATA Recommended Values of the Fundamental Physical Constants: 2018",
+                  "url": "https://srd.nist.gov/jpcrdreprint/5.0064853.pdf"
+                }
+              ]
+            },
+            {
+              "domain": "pmc.ncbi.nlm.nih.gov",
+              "entries": [
+                {
+                  "attribution": "pmc.ncbi.nlm.nih.gov",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "The Permeability of Vacuum and the Revised International System of Units",
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5907514/"
+                },
+                {
+                  "attribution": "pmc.ncbi.nlm.nih.gov",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "CODATA Recommended Values of the Fundamental Physical Constants: 2018",
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9888147/"
+                },
+                {
+                  "attribution": "pmc.ncbi.nlm.nih.gov",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "CODATA recommended values of the fundamental physical constants: 2018",
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890581/"
+                },
+                {
+                  "attribution": "pmc.ncbi.nlm.nih.gov",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Electromagnetic Units, the Giorgi System, and the Revised International System of Units",
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6512983/"
+                }
+              ]
+            },
+            {
+              "domain": "www.ece.ucdavis.edu",
+              "entries": [
+                {
+                  "attribution": "www.ece.ucdavis.edu",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "2.6 **Wave Propagation in General Media**",
+                  "url": "https://www.ece.ucdavis.edu/~knoesen/ECE130B/Book/FundofEM2009v2.pdf"
+                }
+              ]
+            },
+            {
+              "domain": "link.springer.com",
+              "entries": [
+                {
+                  "attribution": "link.springer.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Can the apparent expansion of the universe be attributed to an increasing vacuum refractive index ?",
+                  "url": "https://link.springer.com/article/10.1140/epjc/s10052-018-5932-8"
+                },
+                {
+                  "attribution": "link.springer.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Casimir force induced by electromagnetic wave polarization in Kerr, Gödel and Bianchi–I spacetimes",
+                  "url": "https://link.springer.com/article/10.1140/epjc/s10052-020-08593-5"
+                },
+                {
+                  "attribution": "link.springer.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Can the apparent expansion of the universe be attributed to an increasing vacuum refractive index ?",
+                  "url": "https://link.springer.com/article/10.1140/epjc/s10052-018-5932-8"
+                },
+                {
+                  "attribution": "link.springer.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Polarization of Vacuum Fluctuations: Source of the Vacuum Permittivity and Speed of Light",
+                  "url": "https://link.springer.com/article/10.1007/s10701-020-00339-3"
+                },
+                {
+                  "attribution": "link.springer.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Robert Dicke and the naissance of experimental gravity physics, 1957–1967",
+                  "url": "https://link.springer.com/article/10.1140/epjh/e2016-70034-0"
+                }
+              ]
+            },
+            {
+              "domain": "studylib.net",
+              "entries": [
+                {
+                  "attribution": "studylib.net",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "NIST SP 330: The International System of Units (SI) 2019",
+                  "url": "https://studylib.net/doc/28256438/si-units"
+                }
+              ]
+            },
+            {
+              "domain": "www.sciencedirect.com",
+              "entries": [
+                {
+                  "attribution": "www.sciencedirect.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "A new dual system for the fundamental units including and going beyond the newly revised SI",
+                  "url": "https://www.sciencedirect.com/science/article/pii/S163107051930026X"
+                }
+              ]
+            },
+            {
+              "domain": "www.researchgate.net",
+              "entries": [
+                {
+                  "attribution": "www.researchgate.net",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Fast parallel IGA-ADS solver for time-dependent Maxwell's equations",
+                  "url": "https://www.researchgate.net/publication/373976477_Fast_parallel_IGA-ADS_solver_for_time-dependent_Maxwell%27s_equations"
+                },
+                {
+                  "attribution": "www.researchgate.net",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Robert Dicke's Momentous Error - A Comment on Rev.Mod.Phys. 29 (1957), p. 363",
+                  "url": "https://www.researchgate.net/publication/282704732_Robert_Dicke%27s_Momentous_Error_-_A_Comment_on_RevModPhys_29_1957_p_363"
+                },
+                {
+                  "attribution": "www.researchgate.net",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Polarizable-Vacuum (PV) representation of general relativity",
+                  "url": "https://www.researchgate.net/publication/1978393_Polarizable-Vacuum_PV_representation_of_general_relativity"
+                }
+              ]
+            },
+            {
+              "domain": "www.mdpi.com",
+              "entries": [
+                {
+                  "attribution": "www.mdpi.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Boyer–Lindquist Space-Times and Beyond: Metamaterial Analogues for Arbitrary Space-Times",
+                  "url": "https://www.mdpi.com/2218-1997/10/4/159"
+                },
+                {
+                  "attribution": "www.mdpi.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Physical Mechanisms Underpinning the Vacuum Permittivity",
+                  "url": "https://www.mdpi.com/2624-8174/5/1/14"
+                },
+                {
+                  "attribution": "www.mdpi.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "QED Response of the Vacuum",
+                  "url": "https://www.mdpi.com/2624-8174/2/1/2"
+                },
+                {
+                  "attribution": "www.mdpi.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Testing Gravitational Theories in the Field of the Earth with the SaToR-G Experiment",
+                  "url": "https://www.mdpi.com/2218-1997/7/6/192"
+                },
+                {
+                  "attribution": "www.mdpi.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Quantum Non-Locality and the CMB: What Experiments Say",
+                  "url": "https://www.mdpi.com/2218-1997/8/9/481"
+                }
+              ]
+            },
+            {
+              "domain": "www.tandfonline.com",
+              "entries": [
+                {
+                  "attribution": "www.tandfonline.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Light in curved two-dimensional space",
+                  "url": "https://www.tandfonline.com/doi/full/10.1080/23746149.2020.1759451"
+                },
+                {
+                  "attribution": "www.tandfonline.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "The Sagnac effect and the role of simultaneity in relativity theory",
+                  "url": "https://www.tandfonline.com/doi/abs/10.1080/09500340.2021.1887384"
+                }
+              ]
+            },
+            {
+              "domain": "journals.aps.org",
+              "entries": [
+                {
+                  "attribution": "journals.aps.org",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Gravitation without a Principle of Equivalence",
+                  "url": "https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.29.363"
+                },
+                {
+                  "attribution": "journals.aps.org",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Reviews of Modern Physics - Recent Articles",
+                  "url": "https://journals.aps.org/rmp/recent?page=147"
+                }
+              ]
+            },
+            {
+              "domain": "electronicsandbooks.com",
+              "entries": [
+                {
+                  "attribution": "electronicsandbooks.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "928  C. BRANS AND R. H. DICKE",
+                  "url": "https://electronicsandbooks.com/edt/manual/Magazine/P/Physical%20Review/Physical%20Review%201960-1962/root/data/PhysRev%201960-1962/pdf/PR/v124/i3/PR_v124_p925_1.pdf"
+                }
+              ]
+            },
+            {
+              "domain": "citeseerx.ist.psu.edu",
+              "entries": [
+                {
+                  "attribution": "citeseerx.ist.psu.edu",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "EJTP 4, No. 14 (2007) 87–120",
+                  "url": "https://citeseerx.ist.psu.edu/document?doi=4a9644fa93e67d79f65d16c7114ab1aefb651ffe&repid=rep1&type=pdf"
+                },
+                {
+                  "attribution": "citeseerx.ist.psu.edu",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Foundations of Physics, Vol. 32, No. 6, June 2002 (© 2002)",
+                  "url": "https://citeseerx.ist.psu.edu/document?doi=f6186d704bce221ab4dbdba50d095825500e31b2&repid=rep1&type=pdf"
+                }
+              ]
+            },
+            {
+              "domain": "www.thp.uni-koeln.de",
+              "entries": [
+                {
+                  "attribution": "www.thp.uni-koeln.de",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Physical dimensions and units,",
+                  "url": "https://www.thp.uni-koeln.de/gravitation/mitarbeiter/hehl/Bremen2017_03.pdf"
+                }
+              ]
+            },
+            {
+              "domain": "www.scribd.com",
+              "entries": [
+                {
+                  "attribution": "www.scribd.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Dicke 1957 | PDF",
+                  "url": "https://www.scribd.com/document/716769430/dicke1957"
+                }
+              ]
+            },
+            {
+              "domain": "edition-open-sources.org",
+              "entries": [
+                {
+                  "attribution": "edition-open-sources.org",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "The Experimental Basis of Einstein's Theory",
+                  "url": "https://edition-open-sources.org/sources/5/8/index.html"
+                }
+              ]
+            },
+            {
+              "domain": "pubs.aip.org",
+              "entries": [
+                {
+                  "attribution": "pubs.aip.org",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Detecting gravitational waves with light",
+                  "url": "https://pubs.aip.org/aapt/ajp/article/93/6/499/3347099/Detecting-gravitational-waves-with-light"
+                }
+              ]
+            },
+            {
+              "domain": "kirkmcd.princeton.edu",
+              "entries": [
+                {
+                  "attribution": "kirkmcd.princeton.edu",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "The Equivalence Principle",
+                  "url": "https://kirkmcd.princeton.edu/examples/accel.pdf"
+                }
+              ]
+            },
+            {
+              "domain": "www.academia.edu",
+              "entries": [
+                {
+                  "attribution": "www.academia.edu",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Editorial Board Co-Editor",
+                  "url": "https://www.academia.edu/120737847/Editorial_Board_Co_Editor"
+                },
+                {
+                  "attribution": "www.academia.edu",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Polarizable-Vacuum (PV) Approach to General Relativity",
+                  "url": "https://www.academia.edu/51621253/Polarizable_Vacuum_PV_Approach_to_General_Relativity"
+                }
+              ]
+            },
+            {
+              "domain": "eotvos.dm.unipi.it",
+              "entries": [
+                {
+                  "attribution": "eotvos.dm.unipi.it",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "## Page viii",
+                  "url": "https://eotvos.dm.unipi.it/documents/SchiffDickeEtAlPapers/Dicke1964TheoreticalSignOfExpGrav.pdf"
+                }
+              ]
+            },
+            {
+              "domain": "dhallman.com",
+              "entries": [
+                {
+                  "attribution": "dhallman.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "The SCG Declaration Encyclopedia | D. J. Hallman",
+                  "url": "https://dhallman.com/scg_declaration_encyclopedia"
+                }
+              ]
+            },
+            {
+              "domain": "mochizuki-tus.github.io",
+              "entries": [
+                {
+                  "attribution": "mochizuki-tus.github.io",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Chapter 54 From Galilean Relativity to the Lorentz Transformation — Introductory University Physics",
+                  "url": "https://mochizuki-tus.github.io/UnivPhys_Textbook_EN/ch54_lorentz_transformation.html"
+                }
+              ]
+            },
+            {
+              "domain": "ns1.dsponlineconference.com",
+              "entries": [
+                {
+                  "attribution": "ns1.dsponlineconference.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Off-Topic: A Fluidic Model of the Universe - Cedron Dawg",
+                  "url": "https://ns1.dsponlineconference.com/showarticle/1445/off-topic-a-fluidic-model-of-the-universe.php?design=2"
+                }
+              ]
+            }
+          ],
+          "view_state": {}
+        }
+      },
+      "parent": "a4df62ff-efe8-4e65-a0ff-50ee1e473d6e"
+    },
+    "76be9346-7eb8-428d-818a-daa89ea08106": {
+      "id": "76be9346-7eb8-428d-818a-daa89ea08106",
+      "message": {
+        "id": "76be9346-7eb8-428d-818a-daa89ea08106",
+        "create_time": 1795437068.527174,
+        "author": {
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "thoughts",
+          "parts": [
+            "[izostavljeno: razmišljanje bez potvrđene korisničke dostupnosti]"
+          ]
+        },
+        "metadata": {
+          "model_slug": "gpt-6-thinking"
+        }
+      },
+      "parent": "9c11f1af-9e02-4bfc-a756-0bee018e0c25"
+    },
+    "8257d89f-d327-4fb9-94b6-2f0b4ffc3cd4": {
+      "id": "8257d89f-d327-4fb9-94b6-2f0b4ffc3cd4",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "user"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Ne znam ... ja sam ... kako bih to mogao adekvatno da predstavim, iskažem, opišem ... recimo: ortodoksni realista.\nNi iz kakve matematike, ni iz kakvog \"jezika\", ni iz kakve \"reči\", može da proistekne realnost. Da realnost bude nešto što je emergentno iz nekakvog ... opisa realnosti.\n\nProstor je to što jeste, što je oduvek bio, i što će oduvek biti: 3D praznina (\"void\"), pri čemu je ... 3D u stvari jedini realni, jedni mogući broj dimenzija bilo čega što je realno, bilo čega što (zaista, a ne imaginarno) postoji.\nTaj opis: \"3D\", proističe iz činjenice da možemo da imamo maksimalno 3 prava štapa koji se međusobno dodiruju jednim od svojih krajeva, i pri tom svaki sa svakim gradi ugao od $\\pi /2$ radijana.\n(Naravno, svaki od njih je takođe 3D objekat. \"Prave\", \"duži\" su idealizacije, tj. idejizacije (hoću da naglasim to što se pod \"idealizacijom\" u nauci i filozofiji podrazumeva \"savršenstvo\". Naprotiv, \"duž\" nije savršena ... pa, ne može se to nazvati ni \"tvorevinom\" jer takvno nešto ne može da postoji realno, već samo imaginarno, u mislima. Zanemarivanjem dve od 3 dimenzije).\n\n(Ne radi se o mojoj \"nemogućnosti\" \"shvatanja\" \"idealnog\". Ja svakako mogu da zamislim tačku, duž, površ, ..., ali ja znam da takvo nešto ne može da postoji. U mislima da, ali u stvarnosti: ne)(Sada, naravno, \"sledi\" \"filozofsko/logička rasprava\": \"da li ja to smatram da misli nisu stvarne?\". Naravno da su stvarne, to su procesi, ali koji zahtevaju i 3D prostor i vreme da bi se odvijali. ... U stvari, ovako: kada bi ljudi bili iskreni, priznali bi da oni u stvari ne mogu da zamisle ni tačku, ni duž, ni površ. Odnosno, mogu da pričaju o njima: \"evo, ovo je duž (i nacrtaju je), ali sada zamisli da ona nema debljinu)\".\nMogu ljudi na nekim simbolom predstave neku \"apstrakciju\", i da operišu njom pomoću \"operatora\" (npr. simbol za \"tačno\" i \"netačno\", i da koriste konjunkcije, negacije, disjunkcije), ali ... sve je to proisteklo iz realnosti, iz spoznaje realnosti, koju ... onda mi pokušavamo da ispravno pretočimo u misli, da bismo mogli da onda nastavimo da ... primenjujemo \"operatore\" (koji su svi proistekli iz realnosti), i na taj način \"procesuiramo\" realnost, otkrivamo zakone, izvodimo zaključke i ... upoređujemo ih sa realnošću. S tim što su ljudi zamenili tu \"uzrok i posledicu\", i ... \"misao\", \"reč\", \"apstrakciju\" postavili za \"ideal\", iz koga onda pokušavaju da ... \"izvedu realnost\".\nTo je, po meni, ... neopisiva glupost, koja je toliko velika, da ljudi jednostavno nisu u stanju da je sagledaju. U stvari ... jesu, ali ... ta glupost je, u suštini, posledica narcisoidnog poremećaja ličnosti, a ljudi tek počinju da shvataju taj poremećaj (naučno je konkretno prepoznat i katalogizovan tek u 9-oj deceniji 20-og veka).\nUh ... nije lako se \"boriti\" sa tim, pokušavati precizirati to ... verovatno je zato i ... to toliko \"efikasan\" poremećaj ...\nPo meni, naučnici jednostavno ne mogu \"da se otrgnu\", i da prestanu da prave ... matematičke misticizme, koji je najsofisticiranija vrsta misticizma, a misticizam je ... nužni produkt narcisoidno poremećenog uma.\n\nOpet ... uh."
+          ]
+        },
+        "create_time": 1795441536.416,
+        "id": "8257d89f-d327-4fb9-94b6-2f0b4ffc3cd4"
+      },
+      "parent": "9e9f6f00-30fb-44de-b78c-8b60a7366a2b"
+    },
+    "83d82cc1-900a-44e7-a422-76a8e3980478": {
+      "id": "83d82cc1-900a-44e7-a422-76a8e3980478",
+      "message": {
+        "id": "83d82cc1-900a-44e7-a422-76a8e3980478",
+        "create_time": 1795437070.819582,
+        "author": {
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "thoughts",
+          "parts": [
+            "[izostavljeno: razmišljanje bez potvrđene korisničke dostupnosti]"
+          ]
+        },
+        "metadata": {
+          "model_slug": "gpt-6-thinking"
+        }
+      },
+      "parent": "76be9346-7eb8-428d-818a-daa89ea08106"
+    },
+    "8a241cbf-c161-4d64-b18c-ef171b9f6d83": {
+      "id": "8a241cbf-c161-4d64-b18c-ef171b9f6d83",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "user"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Ima tu i par \"mojih\" mešanja. Naime, prvo sam se osećao prilično inferiorno, jer za neke stvari sam prvi put čuo od Kimi -a i Claude -a, međutim, bilo je par \"prekretnica\" (\"raskrsnica\") gde sam ispravno \"naslutio\" kojim putem dalje krenuti. U par navrata, to je bilo suprotno od preporuka. Ali ... to nije bila ... nije bilo puko nagađanje s moje strane, već ... moje neapstraktno poimanje suštine postojanja je ipak omogućavalo .... iako još uvek mglovito, nejasno poimanje stvari o kojima su AI-ev govorili, ... sigurnije odlučivanje \"kuda\" a i \"zašto tuda\". Nakon toga su oni ispitali i \"onaj drugi put\", i .... ispostavilo se da je \"ćorsokak\", ili da zahteva uvođenje novih fenomena .... .\nU sledećem \"obraćanju\", poslaću ti to. Ne mogu odjednom, već deo po deo."
+          ]
+        },
+        "create_time": 1795615425.346,
+        "id": "8a241cbf-c161-4d64-b18c-ef171b9f6d83"
+      },
+      "parent": "4d29630f-5ef2-4483-b2fa-d4487c04a108"
+    },
+    "9b6cbd1f-67c1-426b-9791-c6ae055be346": {
+      "id": "9b6cbd1f-67c1-426b-9791-c6ae055be346",
+      "message": {
+        "id": "9b6cbd1f-67c1-426b-9791-c6ae055be346",
+        "create_time": 1795614668.405211,
+        "author": {
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "reasoning_recap",
+          "parts": [
+            "[izostavljeno: razmišljanje bez potvrđene korisničke dostupnosti]"
+          ]
+        },
+        "metadata": {
+          "model_slug": "gpt-6-thinking"
+        }
+      },
+      "parent": "a57ae7d9-165f-402d-b003-20a663b3eb32"
+    },
+    "9c11f1af-9e02-4bfc-a756-0bee018e0c25": {
+      "id": "9c11f1af-9e02-4bfc-a756-0bee018e0c25",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Pokušaću da pronađem o kojoj fizičarki i teoriji je reč. Izraz „holografska teorija“ koristi se za nekoliko različitih ideja u fundamentalnoj fizici, pa je važno razdvojiti novu hipotezu od već poznatog holografskog principa."
+          ]
+        },
+        "create_time": 1795437026.47295,
+        "id": "9c11f1af-9e02-4bfc-a756-0bee018e0c25",
+        "metadata": {
+          "model_slug": "gpt-6-thinking",
+          "parent_id": "7da5e544-02c9-4aa0-a52d-251b4407c4fc",
+          "view_state": {}
+        }
+      },
+      "parent": "1e585503-bcd5-4b12-95aa-8e25db2a5577"
+    },
+    "9dc60035-6978-450f-9dbe-142bc14c6c37": {
+      "id": "9dc60035-6978-450f-9dbe-142bc14c6c37",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "user"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "\"**Kada si došao do&#x20;**\\\\(\\epsilon\\\\)**&#x20;i&#x20;**\\\\(\\mu\\\\)**&#x20;kao fundamentalnih svojstava prostora, da li si ih od samog početka smatrao dvema nezavisnim fizičkim karakteristikama kontinuuma, ili si prvo pošao od činjenice da je brzina prostiranja elektromagnetnih talasa određena njihovim proizvodom?** \"\nJa sam ih oduvek (otkako sam saznao za njih) video kao dva međusobno neodvojiva fenomena .... kao ... hajde da to upotrebim: kao yin-yang.\nI ... kao dva veoma ... zanemarena fenomena. Naročito me je iznenadilo ... njihovo izbacivanje iz skupa fundamentalnih fenomena, kao \"kolateralnu štetu\" izbacivanja etra. Izbacivanje etra je bilo fizički opravdano, eksperimentalno dokazanu \"potrebu\".\nPo meni su ... otrkiće epsilon-a i mi-a ... to je po meni najveće otkriće u fizici ikada.\nI ... nisam \"išao u apstrakcije\", nisam \"komplikovao\" stvari ... više nego što treba: samo sam ... prihvatio očiglednu činjenicu (nebrojeno puta dokazanu): da epsilon i mi nisu konstante već varijable. Itd."
+          ]
+        },
+        "create_time": 1795445703.81,
+        "id": "9dc60035-6978-450f-9dbe-142bc14c6c37",
+        "metadata": {
+          "serialization_metadata": {
+            "render_format": "markdown"
+          }
+        }
+      },
+      "parent": "bc308ab9-a222-4426-bd49-f496ca7f19df"
+    },
+    "9e9f6f00-30fb-44de-b78c-8b60a7366a2b": {
+      "id": "9e9f6f00-30fb-44de-b78c-8b60a7366a2b",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Mislim da sam pronašao upravo ono što si video! :-)\n\nGotovo sigurno je reč o **Sabrini Gonzalez Pasterski**, mladoj američkoj teorijskoj fizičarki, i njenom istraživačkom programu pod nazivom **Celestial Holography (nebeska holografija)**.\n\n<row align=start gap={3}>\n  <AsyncImage query=\"Sabrina Gonzalez Pasterski Perimeter Institute theoretical physicist portrait black turtleneck\" aspectRatio=\"3:4\" maxWidth=\"180px\"/>\n  <box flex=\"1\" gap={1}>\n    **<Entity category=\"people\" value=\"Sabrina Gonzalez Pasterski\"/>**\n\n    Rođena 1993. godine. Doktorirala na Harvardu, a danas radi na kanadskom institutu <Entity category=\"organization\" value=\"Perimeter Institute for Theoretical Physics\"/>, gde vodi inicijativu za nebesku holografiju. <Cite refs={[\"turn235130search0\",\"turn235130search1\"]}/>\n\n    Krajem oktobra 2026. *New Scientist* objavio je članak o njoj, uz pitanje može li njena holografska teorija objediniti gravitaciju i kvantnu fiziku. <Cite refs={[\"turn328386search0\",\"turn328386search1\"]}/>\n  </box>\n</row>\n\nIma tu nečeg vrlo zanimljivog, ali i nečeg što mediji prilično pojednostavljuju.\n\n**Osnovna ideja jeste da naš četvorodimenzionalni prostor-vreme možda ima potpuno ekvivalentan matematički opis pomoću dvodimenzionalne teorije.**\n\nMeđutim, to ne znači da je dokazano da živimo u hologramu ili da je prostor iluzija.\n\nI još nešto važno: holografski princip nije nov. Ono što je novo jeste Sabrinin pristup njegovoj primeni na prostor-vreme slično onome u kojem živimo.\n\n## Šta je zapravo njena teorija?\n\nIdeja potiče od ranijeg holografskog principa, koji su razvijali Gerard ’t Hooft i Leonard Susskind, a koji je Juan Maldacena 1997. matematički konkretizovao u obliku poznate AdS/CFT korespondencije.\n\nSabrina i njeni saradnici pokušavaju da sličan princip primene na **asimptotski ravno prostor-vreme**, odnosno na geometriju koja je bliža našem fizičkom svetu. <Cite refs={[\"turn393236view3\",\"turn328386search3\"]}/>\n\nZamisli sledeće:\n\n- U četvorodimenzionalnom prostoru-vremenu čestice međusobno interaguju, razmenjuju energiju i impuls i rasipaju se.\n- Posmatramo pravce iz kojih čestice dolaze i u kojima odlaze, na zamišljenoj nebeskoj sferi u beskonačnosti.\n- Pokušavamo da čitavu fiziku tog procesa izrazimo kao korelacije u dvodimenzionalnoj konformnoj teoriji polja (CFT).\n\n**Suština:** možda je moguće opisati gravitaciju i kvantne procese preko iste matematičke strukture na toj dvodimenzionalnoj sferi.\n\n## Postoji i konkretna matematika\n\nOvo nije samo filozofska zamisao.\n\nU radu iz 2017. godine, Sabrina Pasterski, Shu-Heng Shao i Andrew Strominger pokazali su kako se određene četvorodimenzionalne amplitude rasejanja mogu predstaviti u obliku koji ima konformnu simetriju dvodimenzionalne sfere. <Cite ref=\"turn393236view2\"/>\n\nJedan od ključnih matematičkih postupaka jeste Melinova transformacija:\n\n\\[\n\\widetilde{\\mathcal A}(\\Delta_i,z_i,\\bar z_i)\n=\n\\prod_i\\int_0^\\infty\nd\\omega_i\\,\\omega_i^{\\Delta_i-1}\n\\mathcal A(\\omega_i,z_i,\\bar z_i)\n\\]\n\nOvde, pojednostavljeno:\n\n- \\(\\mathcal A\\) predstavlja amplitudu rasejanja u 4D prostoru-vremenu.\n- \\(\\omega_i\\) predstavlja energijski parametar čestice.\n- \\(z_i,\\bar z_i\\) označavaju pravce na nebeskoj sferi.\n- \\(\\widetilde{\\mathcal A}\\) je transformisana amplituda, koja se ponaša kao korelaciona funkcija dvodimenzionalne konformne teorije.\n\nTo je matematički zanimljivo: **informacije o četvorodimenzionalnom fizičkom procesu dobijaju dvodimenzionalni opis**, pri čemu energijske informacije nisu jednostavno odbačene, već su kodirane transformacijom.\n\n## Da li je ovo nova fundamentalna teorija?\n\nJoš nije, u smislu zaokružene i eksperimentalno potvrđene teorije prirode.\n\nPostoje značajni matematički rezultati, ali nije uspostavljena potpuna holografska dualnost za realističnu četvorodimenzionalnu kvantnu gravitaciju. To je i dalje aktivan istraživački program. <Cite refs={[\"turn393236view3\",\"turn235130search17\"]}/>\n\n## A sada nešto što će tebe verovatno posebno zanimati\n\nU odnosu na naš dugogodišnji rad na *Osnovama postojanja*, postoji jedna suštinska razlika u pristupu.\n\nTvoj model polazi od realnog, glatkog trodimenzionalnog prostornog kontinuuma, vremena, njegovih fizičkih karakteristika \\(\\epsilon\\) i \\(\\mu\\), i energije. Iz tih polaznih postavki pokušavamo da izvedemo fizičko ponašanje sistema, uključujući gravitacione efekte.\n\nNebeska holografija polazi od postojećih matematičkih struktura kvantne teorije polja i gravitacije i pokušava da pronađe njihov ekvivalentan opis sa manje dimenzija.\n\nDakle, jedno je pokušaj da se objasni **fizički mehanizam postojanja**, a drugo pokušaj da se otkrije **dublja matematička organizacija fizičkih zakona**. To nije nužno međusobno isključivo.\n\nIzdvojio bih jedno posebno zanimljivo pitanje: **Ako 4D procesi dopuštaju potpun 2D matematički opis, znači li to da 3D prostor nije fundamentalan?**\n\nNe nužno. Matematička ekvivalentnost dva opisa sama po sebi ne određuje koji je ontološki fundamentalan.\n\nZa čitanje preporučujem dva izvora:\n\n- <Link url=\"https://perimeterinstitute.ca/research/research-centres-and-initiatives/celestial-holography-initiative\" title=\"Celestial Holography Initiative – Perimeter Institute\"/>\n- <Link url=\"https://arxiv.org/abs/2310.04932\" title=\"A Chapter on Celestial Holography – Sabrina Pasterski (2023)\"/>\n\nMeni bi za našu dalju diskusiju bilo najzanimljivije da analiziramo **da li holografska dualnost zaista zahteva da prostor-vreme bude emergentno, ili je sasvim kompatibilna sa fundamentalnim glatkim kontinuumom**. Mislim da je upravo tu važno odvojiti ono što je matematički dokazano od onoga što se naknadno filozofski interpretira. <MemoryCite />"
+          ]
+        },
+        "create_time": 1795437047.57214,
+        "id": "9e9f6f00-30fb-44de-b78c-8b60a7366a2b",
+        "metadata": {
+          "content_references": [
+            {
+              "type": "hidden"
+            }
+          ],
+          "model_slug": "gpt-6-thinking",
+          "parent_id": "41a31bbe-0daa-41c5-93a8-1157caee9cd4",
+          "search_result_groups": [
+            {
+              "domain": "newscientist.yesdonations.com",
+              "entries": [
+                {
+                  "attribution": "newscientist.yesdonations.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Does Sabrina Pasterski’s holographic theory make her the next Einstein? | New Scientist",
+                  "url": "https://newscientist.yesdonations.com/article/2594010-does-sabrina-pasterskis-holographic-theory-make-her-the-next-einstein/"
+                },
+                {
+                  "attribution": "newscientist.yesdonations.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Do we live in a hologram? Why physics is still mesmerised by this idea | New Scientist",
+                  "url": "https://newscientist.yesdonations.com/article/2371469-do-we-live-in-a-hologram-why-physics-is-still-mesmerised-by-this-idea/"
+                }
+              ]
+            },
+            {
+              "domain": "www.youtube.com",
+              "entries": [
+                {
+                  "attribution": "www.youtube.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Sabrina Gonzalez Pasterski: Planes, Symmetries, and a New Map of the Universe - YouTube",
+                  "url": "https://www.youtube.com/watch?v=YKvrLa0nB0A"
+                },
+                {
+                  "attribution": "www.youtube.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "PROOF that SPACE does not exist: The HOLOGRAPHIC theory - YouTube",
+                  "url": "https://www.youtube.com/watch?v=iHNxOh6W2vs"
+                }
+              ]
+            },
+            {
+              "domain": "www.sciencedirect.com",
+              "entries": [
+                {
+                  "attribution": "www.sciencedirect.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "“I don't take it very literally that I live in a hologram”",
+                  "url": "https://www.sciencedirect.com/science/article/pii/S026240792601729X"
+                },
+                {
+                  "attribution": "www.sciencedirect.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Topics in Celestial holography: A bottom-up perspective",
+                  "url": "https://www.sciencedirect.com/science/article/pii/S0370157326002784"
+                },
+                {
+                  "attribution": "www.sciencedirect.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Carrollian physics and holography",
+                  "url": "https://www.sciencedirect.com/science/article/abs/pii/S0370157326001250"
+                }
+              ]
+            },
+            {
+              "domain": "news.mit.edu",
+              "entries": [
+                {
+                  "attribution": "news.mit.edu",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Life in a hologram | MIT News | Massachusetts Institute of Technology",
+                  "url": "https://news.mit.edu/2023/daniel-harlow-life-hologram-0607"
+                }
+              ]
+            },
+            {
+              "domain": "www.scientificamerican.com",
+              "entries": [
+                {
+                  "attribution": "www.scientificamerican.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Is Our Universe a Hologram? Physicists Debate Famous Idea on Its 25th Anniversary | Scientific American",
+                  "url": "https://www.scientificamerican.com/article/is-our-universe-a-hologram-physicists-debate-famous-idea-on-its-25th-anniversary1/"
+                },
+                {
+                  "attribution": "www.scientificamerican.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Is Our Universe a Hologram? Physicists Debate Famous Idea on Its 25th Anniversary | Scientific American",
+                  "url": "https://www.scientificamerican.com/article/is-our-universe-a-hologram-physicists-debate-famous-idea-on-its-25th-anniversary/"
+                }
+              ]
+            },
+            {
+              "domain": "diedrichsrichie.substack.com",
+              "entries": [
+                {
+                  "attribution": "diedrichsrichie.substack.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "The Woman Who Codes Our Universe as a Hologram",
+                  "url": "https://diedrichsrichie.substack.com/p/the-woman-who-codes-our-universe"
+                }
+              ]
+            },
+            {
+              "domain": "spiritsciencecentral.com",
+              "entries": [
+                {
+                  "attribution": "spiritsciencecentral.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "From Chicago Public Schools to Rewriting the Laws of Physics, Sabrina Pasterski Is Just Getting Started – Spirit Science",
+                  "url": "https://spiritsciencecentral.com/harvard-believes-the-next-einstein-is-among-us-and-her-name-is-sabrina-pasterski/"
+                }
+              ]
+            },
+            {
+              "domain": "www.newsletter.phantasticphysics.com",
+              "entries": [
+                {
+                  "attribution": "www.newsletter.phantasticphysics.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "The Universe Might Be a Hologram — Phantastic Physics",
+                  "url": "https://www.newsletter.phantasticphysics.com/p/the-universe-might-be-a-hologram-0ac5"
+                }
+              ]
+            },
+            {
+              "domain": "imginn.com",
+              "entries": [
+                {
+                  "attribution": "imginn.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "New Scientist (@newscientist): Physicist Sabrina Pasterski is instagram post download - imginn.com",
+                  "url": "https://imginn.com/p/DfFR4MKlIWX/"
+                }
+              ]
+            },
+            {
+              "domain": "www.sciencefocus.com",
+              "entries": [
+                {
+                  "attribution": "www.sciencefocus.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "The Universe is a hologram: Why Stephen Hawking's boldest theory could be right | BBC Science Focus Magazine",
+                  "url": "https://www.sciencefocus.com/space/universe-hologram-hawking-theory"
+                }
+              ]
+            },
+            {
+              "domain": "themorning.science",
+              "entries": [
+                {
+                  "attribution": "themorning.science",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Is She the “Next Einstein”? – Sabine Hossenfelder – The Morning Science",
+                  "url": "https://themorning.science/watch/is-she-the-next-einstein-v_DgEwNJwkQ"
+                }
+              ]
+            },
+            {
+              "domain": "www.livescience.com",
+              "entries": [
+                {
+                  "attribution": "www.livescience.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "What if space and time don't exist? Physicists are chasing hints that our reality emerges from something deeper | Live Science",
+                  "url": "https://www.livescience.com/physics-mathematics/what-if-space-and-time-dont-exist-physicists-are-chasing-hints-that-our-reality-emerges-from-something-deeper"
+                }
+              ]
+            },
+            {
+              "domain": "e.vnexpress.net",
+              "entries": [
+                {
+                  "attribution": "e.vnexpress.net",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Meet the Cuban-American physicist who built a plane at 12, rejected a $1.1M offer and is trying to prove the universe is a hologram - VnExpress International",
+                  "url": "https://e.vnexpress.net/news/news/education/meet-the-cuban-american-physicist-who-built-a-plane-at-12-rejected-a-1-1m-offer-and-is-trying-to-prove-the-universe-is-a-hologram-5043714.html"
+                }
+              ]
+            },
+            {
+              "domain": "www.ecoticias.com",
+              "entries": [
+                {
+                  "attribution": "www.ecoticias.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "From rebuilding a small plane between the ages of 12 and 14 to earning a PhD from Harvard and graduating from MIT with the highest grade point average in her class, the physicist born in Chicago in 1993 has been leading a line of research on celestial holography since 2022 and is already being compared to Einstein, although she does not want that label",
+                  "url": "https://www.ecoticias.com/en/from-rebuilding-a-small-plane-between-the-ages-of-12-and-14-to-earning-a-phd-from-harvard-and-graduating-from-mit-with-the-highest-grade-point-average-in-her-class-the-physicist-born-in-chicago-in-19/29167/"
+                }
+              ]
+            },
+            {
+              "domain": "www.thetimes.com",
+              "entries": [
+                {
+                  "attribution": "www.thetimes.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "thumbnail_url": "https://www.thetimes.com/imageserver/image/%2Fd408b0bd-c6af-4db5-ab0d-fc8bd92b4966.jpg?crop=1309%2C873%2C131%2C145&resize=500",
+                  "title": "Meet Quantum Girl, the physics graduate becoming a science sensation",
+                  "url": "https://www.thetimes.com/uk/science/article/italy-stem-quantum-girl-virginia-benzi-s869smdbb"
+                }
+              ]
+            },
+            {
+              "domain": "www.soz6.com",
+              "entries": [
+                {
+                  "attribution": "www.soz6.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Does Sabrina Pasterski’s holographic theory make her the next Einstein? — soz6",
+                  "url": "https://www.soz6.com/news/does-sabrina-pasterski-s-holographic-theory-make-her-the-next-einstein"
+                }
+              ]
+            },
+            {
+              "domain": "www.adlershof.de",
+              "entries": [
+                {
+                  "attribution": "www.adlershof.de",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Physics is movement - News - Technology Park Berlin Adlershof",
+                  "url": "https://www.adlershof.de/en/news/physics-is-movement"
+                }
+              ]
+            },
+            {
+              "domain": "fight.fudgie.org",
+              "entries": [
+                {
+                  "attribution": "fight.fudgie.org",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Shawn Ryan Show - #312 Sabrina Pasterski - Theoretical Physicist on the Hidden Code of the Universe - Transcript",
+                  "url": "https://fight.fudgie.org/search/show/srs/episode/20260611_312-sabrina-pasterski-theoreti_e636a22a"
+                }
+              ]
+            },
+            {
+              "domain": "plus.maths.org",
+              "entries": [
+                {
+                  "attribution": "plus.maths.org",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Quantum gravity in the can: The holographic principle | plus.maths.org",
+                  "url": "https://plus.maths.org/quantum-gravity-can-holographic-principle"
+                }
+              ]
+            },
+            {
+              "domain": "futurefactual.com",
+              "entries": [
+                {
+                  "attribution": "futurefactual.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Celestial Holography and the Boundary of Reality with Sabrina Savage | FutureFactual | FutureFactual",
+                  "url": "https://futurefactual.com/video/celestial-holography-and-the-boundary-of-reality-with-sabrina-savage"
+                }
+              ]
+            },
+            {
+              "domain": "erc.europa.eu",
+              "entries": [
+                {
+                  "attribution": "erc.europa.eu",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Stephen Hawking’s last paper, co-authored with ERC grantee Thomas Hertog, proposes a new cosmological theory, in which universe is less complex and finite|ERC",
+                  "url": "https://erc.europa.eu/news/stephen-hawkings-last-paper-co-authored-erc-grantee-posits-new-cosmology-interview"
+                }
+              ]
+            },
+            {
+              "domain": "allnira.online",
+              "entries": [
+                {
+                  "attribution": "allnira.online",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Does Sabrina Pasterski’s holographic theory make her the next Einstein?",
+                  "url": "https://allnira.online/en-gb/news/does-sabrina-pasterski-s-holographic-theory-make-her-the-next-einstein-7863df3ee01d7c4059709491154d4c6cdb45f3b5aa6db602a3e9d7e753cf1fc1"
+                }
+              ]
+            },
+            {
+              "domain": "www.journalofyoungphysicists.org",
+              "entries": [
+                {
+                  "attribution": "www.journalofyoungphysicists.org",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "The Holographic Universe: How Information Encoded on Cosmic Boundaries May Give Rise to Our Three-Dimensional Reality",
+                  "url": "https://www.journalofyoungphysicists.org/post/the-holographic-universe"
+                }
+              ]
+            },
+            {
+              "domain": "zarkopaic.net",
+              "entries": [
+                {
+                  "attribution": "zarkopaic.net",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Novi konceptualni hologram - Žarko Paić",
+                  "url": "https://zarkopaic.net/blog/novi-konceptualni-hologram/"
+                }
+              ]
+            },
+            {
+              "domain": "en.wikipedia.org",
+              "entries": [
+                {
+                  "attribution": "en.wikipedia.org",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Sabrina Pasterski",
+                  "url": "https://en.wikipedia.org/wiki/Sabrina_Pasterski"
+                }
+              ]
+            },
+            {
+              "domain": "mondo.rs",
+              "entries": [
+                {
+                  "attribution": "mondo.rs",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Neverovatno: Ima li u ovome imalo istine? (VIDEO)",
+                  "url": "https://mondo.rs/Info/Svet/a979936/Zivimo-u-hologramu-tvrde-neki-fizicari.html"
+                }
+              ]
+            },
+            {
+              "domain": "www.vecernji.hr",
+              "entries": [
+                {
+                  "attribution": "www.vecernji.hr",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "TikTokerica neobičnom teorijom 'zapalila' društvene mreže : 'Ljudi su besmrtni!' - Večernji.hr",
+                  "url": "https://www.vecernji.hr/lifestyle/tiktokerica-neobicnom-teorijom-zapalila-drustvene-mreze-ljudi-su-besmrtni-1790909"
+                }
+              ]
+            },
+            {
+              "domain": "fpn.unsa.ba",
+              "entries": [
+                {
+                  "attribution": "fpn.unsa.ba",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Naravno ove teorije nisu bile naučno dokazive, pa su čak po nekim autorima smatrane new age glupostima.",
+                  "url": "https://fpn.unsa.ba/b/wp-content/uploads/2021/09/Filozofija-medija-esej-zdralovic-final.pdf"
+                }
+              ]
+            },
+            {
+              "domain": "perimeterinstitute.ca",
+              "entries": [
+                {
+                  "attribution": "perimeterinstitute.ca",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Sabrina Pasterski | Perimeter Institute",
+                  "url": "https://perimeterinstitute.ca/people/sabrina-pasterski"
+                },
+                {
+                  "attribution": "perimeterinstitute.ca",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Celestial Holography Initiative | Perimeter Institute",
+                  "url": "https://perimeterinstitute.ca/research/research-centres-and-initiatives/celestial-holography-initiative"
+                },
+                {
+                  "attribution": "perimeterinstitute.ca",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Appendix | Perimeter Institute",
+                  "url": "https://perimeterinstitute.ca/2025-annual-report/appendix"
+                },
+                {
+                  "attribution": "perimeterinstitute.ca",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Sabrina Gonzalez Pasterski: From rocket science to more challenging pursuits | PI News",
+                  "url": "https://perimeterinstitute.ca/news/sabrina-gonzalez-pasterski-rocket-science-more-challenging-pursuits"
+                },
+                {
+                  "attribution": "perimeterinstitute.ca",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Three Perimeter researchers launch new Simons Collaboration | PI News",
+                  "url": "https://perimeterinstitute.ca/news/three-perimeter-researchers-launch-new-simons-collaboration"
+                },
+                {
+                  "attribution": "perimeterinstitute.ca",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "2021/22 Perimeter Institute Annual Report English",
+                  "url": "https://perimeterinstitute.ca/sites/default/files/2021-2022%20Perimeter%20Institute%20Annual%20Report%20English_Accessible.pdf"
+                },
+                {
+                  "attribution": "perimeterinstitute.ca",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Adventures in Flat Holography | PI Events",
+                  "url": "https://perimeterinstitute.ca/events/adventures-flat-holography"
+                },
+                {
+                  "attribution": "perimeterinstitute.ca",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "25 Years of Quantum Fields and Strings | PI News",
+                  "url": "https://perimeterinstitute.ca/news/25-years-quantum-fields-and-strings"
+                },
+                {
+                  "attribution": "perimeterinstitute.ca",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Perimeter and Two Small Fish Ventures co-host AI-centred event in Toronto | PI News",
+                  "url": "https://perimeterinstitute.ca/news/perimeter-and-two-small-fish-ventures-co-host-ai-centred-event-toronto"
+                },
+                {
+                  "attribution": "perimeterinstitute.ca",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Mathematical Physics: Turning Points | Perimeter Institute",
+                  "url": "https://perimeterinstitute.ca/about-us/turning-points/mathematical-physics-turning-points"
+                },
+                {
+                  "attribution": "perimeterinstitute.ca",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Celestial Holography Initiative | Perimeter Institute",
+                  "url": "https://perimeterinstitute.ca/research/research-centres-and-initiatives/celestial-holography-initiative"
+                },
+                {
+                  "attribution": "perimeterinstitute.ca",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "thumbnail_url": "https://images.openai.com/static-rsc-1/GSs1sg8gUfF2fASszcUElMiT2MK3GPZhwtbMiPWHmfimBhDM-lG-264ViC4t1QVpFPuX3SHG1GJOygiygHmFezRhsPXVKvyMGaSD1mYVsYd6KMah5CGjbVB7gk4-CShBeLbYyR1R42U1OuJeLcEMnQ",
+                  "title": "Sabrina Gonzalez Pasterski: From rocket science to more challenging pursuits | PI News",
+                  "url": "https://perimeterinstitute.ca/news/sabrina-gonzalez-pasterski-rocket-science-more-challenging-pursuits"
+                }
+              ]
+            },
+            {
+              "domain": "events.perimeterinstitute.ca",
+              "entries": [
+                {
+                  "attribution": "events.perimeterinstitute.ca",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Puzzles in the Quantum Gravity Landscape: viewpoints from different approaches (23-October 27, 2023): Piecing Together a Flat Hologram · Perimeter Events (Indico)",
+                  "url": "https://events.perimeterinstitute.ca/event/47/contributions/887/"
+                },
+                {
+                  "attribution": "events.perimeterinstitute.ca",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Adventures in Flat Holography (November 27, 2024) · Perimeter Events (Indico)",
+                  "url": "https://events.perimeterinstitute.ca/event/870/"
+                },
+                {
+                  "attribution": "events.perimeterinstitute.ca",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Quantum Gravity Around the Corner (3-October 7, 2022): Cutting Corners with Celestial CFT · Perimeter Events (Indico)",
+                  "url": "https://events.perimeterinstitute.ca/event/23/contributions/388/"
+                },
+                {
+                  "attribution": "events.perimeterinstitute.ca",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "QIQG 2025 (23-June 27, 2025): Swing Surfaces in AdS/CFT · Perimeter Events (Indico)",
+                  "url": "https://events.perimeterinstitute.ca/event/968/contributions/1579/"
+                },
+                {
+                  "attribution": "events.perimeterinstitute.ca",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Puzzles in the Quantum Gravity Landscape: viewpoints from different approaches (23-October 27, 2023) · Perimeter Events (Indico)",
+                  "url": "https://events.perimeterinstitute.ca/event/47/timetable/?print=1&view=standard"
+                }
+              ]
+            },
+            {
+              "domain": "arxiv.org",
+              "entries": [
+                {
+                  "attribution": "arxiv.org",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "A Chapter on Celestial Holography",
+                  "url": "https://arxiv.org/abs/2310.04932"
+                },
+                {
+                  "attribution": "arxiv.org",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "A Chapter on Celestial Holography",
+                  "url": "https://arxiv.org/abs/2310.04932"
+                }
+              ]
+            },
+            {
+              "domain": "link.springer.com",
+              "entries": [
+                {
+                  "attribution": "link.springer.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Celestial Regge theory",
+                  "url": "https://link.springer.com/article/10.1007/JHEP06%282026%29228"
+                },
+                {
+                  "attribution": "link.springer.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Multiparticle states for the flat hologram",
+                  "url": "https://link.springer.com/article/10.1007/JHEP08%282025%29091"
+                }
+              ]
+            },
+            {
+              "domain": "annualreport.2023.perimeterinstitute.ca",
+              "entries": [
+                {
+                  "attribution": "annualreport.2023.perimeterinstitute.ca",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Appendix - PI Annual Report",
+                  "url": "https://annualreport.2023.perimeterinstitute.ca/appendix/"
+                }
+              ]
+            },
+            {
+              "domain": "simonscelestialholographycollaboration.org",
+              "entries": [
+                {
+                  "attribution": "simonscelestialholographycollaboration.org",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Seminars – Simons Collaboration on Celestial Holography",
+                  "url": "https://simonscelestialholographycollaboration.org/seminars/"
+                }
+              ]
+            },
+            {
+              "domain": "link.aps.org",
+              "entries": [
+                {
+                  "attribution": "link.aps.org",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "CHORUSAPS\nphysicsThis is the accepted manuscript m",
+                  "url": "https://link.aps.org/accepted/10.1103/PhysRevD.96.065026"
+                }
+              ]
+            },
+            {
+              "domain": "qft.org",
+              "entries": [
+                {
+                  "attribution": "qft.org",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Flat and Celestial Dictionaries: Unitarity, Completeness, and Status | QFT .org",
+                  "url": "https://qft.org/holography-quantum-gravity/flat-space-bms-and-celestial-holography/flat-and-celestial-dictionaries-unitarity-completeness-and-status/"
+                }
+              ]
+            },
+            {
+              "domain": "doi.org",
+              "entries": [
+                {
+                  "attribution": "doi.org",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Celestial strings: Field theory, conformally soft limits, and mapping the worldsheet onto the celestial sphere",
+                  "url": "https://doi.org/10.1103/physrevd.110.126001"
+                }
+              ]
+            },
+            {
+              "domain": "pubmed.ncbi.nlm.nih.gov",
+              "entries": [
+                {
+                  "attribution": "pubmed.ncbi.nlm.nih.gov",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Celestial Holography Revisited",
+                  "url": "https://pubmed.ncbi.nlm.nih.gov/39750343/"
+                }
+              ]
+            },
+            {
+              "domain": "adscft.org",
+              "entries": [
+                {
+                  "attribution": "adscft.org",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Flat Space, de Sitter, and Open Problems | AdS/CFT Duality",
+                  "url": "https://adscft.org/advanced/beyond-the-canonical-duality/flat-space-de-sitter-and-open-problems/"
+                }
+              ]
+            },
+            {
+              "domain": "journals.aps.org",
+              "entries": [
+                {
+                  "attribution": "journals.aps.org",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Flat space amplitudes and conformal symmetry of the celestial sphere",
+                  "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.96.065026"
+                },
+                {
+                  "attribution": "journals.aps.org",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Flat space amplitudes and conformal symmetry of the celestial sphere | Phys. Rev. D",
+                  "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.96.065026"
+                },
+                {
+                  "attribution": "journals.aps.org",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Celestial strings: Field theory, conformally soft limits, and mapping the worldsheet onto the celestial sphere | Phys. Rev. D",
+                  "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.110.126001"
+                }
+              ]
+            },
+            {
+              "domain": "contextjamming.com",
+              "entries": [
+                {
+                  "attribution": "contextjamming.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "Sabrina Gonzalez Pasterski, PhD · FounderFiles N°074 — Context Jamming",
+                  "url": "https://contextjamming.com/founder-files/pasterski"
+                }
+              ]
+            },
+            {
+              "domain": "scoap3-prod-backend.s3.cern.ch",
+              "entries": [
+                {
+                  "attribution": "scoap3-prod-backend.s3.cern.ch",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "title": "1 Introduction",
+                  "url": "https://scoap3-prod-backend.s3.cern.ch/media/files/85182/10.1007/JHEP05%282024%29012_a.pdf"
+                }
+              ]
+            },
+            {
+              "domain": "elpais.com",
+              "entries": [
+                {
+                  "attribution": "elpais.com",
+                  "snippet": "[sadržaj web stranica izostavljen (autorska prava); upit i adrese su sačuvani]",
+                  "thumbnail_url": "https://images.openai.com/static-rsc-1/iVGeo5SMCma_B5Lh8ELTSWhwAE5DdY1FOSJCQDGgwLHgWQEPXTfTDzeMy9A4RP9huu7YZNWbLePZkwwevmbx_O4I_cmIus9-DSaCGJEh3TuoN_CHhzNT3Db5CSuTiTBEo3a7JPZ0JHg2YROWeCc042tj4LJnPMD90M2Zo4UTp-RyW_ZEyQPD4VMBWv8bCzWFOhumyiSnTBgSya2ZOcoQim5viSu1ORdcvEjYLmPJhx4",
+                  "title": "Sabrina González-Pasterski, física: \"Me daba vergüenza que me llamasen la nueva Einstein, pero ahora pienso: que le den\"",
+                  "url": "https://elpais.com/ciencia/2026-09-18/sabrina-gonzalez-pasterski-fisica-me-daba-verguenza-que-me-llamasen-la-nueva-einstein-pero-ahora-pienso-que-le-den.html"
+                }
+              ]
+            }
+          ],
+          "view_state": {}
+        }
+      },
+      "parent": "41a31bbe-0daa-41c5-93a8-1157caee9cd4"
+    },
+    "a4df62ff-efe8-4e65-a0ff-50ee1e473d6e": {
+      "id": "a4df62ff-efe8-4e65-a0ff-50ee1e473d6e",
+      "message": {
+        "id": "a4df62ff-efe8-4e65-a0ff-50ee1e473d6e",
+        "create_time": 1795445770.874053,
+        "author": {
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "reasoning_recap",
+          "parts": [
+            "[izostavljeno: razmišljanje bez potvrđene korisničke dostupnosti]"
+          ]
+        },
+        "metadata": {
+          "model_slug": "gpt-6-thinking"
+        }
+      },
+      "parent": "ae17db62-3855-43a1-b2c0-30fa1ed76bc5"
+    },
+    "a4e9e7e8-bf91-42b3-a9b7-d63b52a99c56": {
+      "id": "a4e9e7e8-bf91-42b3-a9b7-d63b52a99c56",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "user"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "\"...\nZa objašnjenje poznate fizičke realnosti dodatne prostorne dimenzije nisu potrebne.\n\nAli to još nije isto što i dokaz da su dodatne dimenzije apsolutno nemoguće.\n\nI mislim da tebi taj drugi dokaz zapravo nije ni potreban da bi ostvario ono što želiš.\n...\"\nUpravo tako.\n----------------------------------------\n\"Ti pokušavaš da ustanoviš koliko daleko možemo stići ako dosledno odbijemo da uvodimo bilo šta za šta ne postoji fizička nužnost.\"\nUpravo tako sam krenuo u ovo.\nI prvo sam pokušao da uvidim šta je to što je fizički zaista nužno, neophodno. I došao sam do dt--3D-prostora--\\epsilon--\\mu kontinuuma, i energije (u njenom najfundamentalnije vidu ispoljavanja (ili: jednom od najfundamentalnijih vidova ispoljavanja)), i dva zakona koja povezuju te ... fundamentalne fenomene. \"Iza\" njih, \"unutar\" njih, ... pa, jednostavno, moj mozak nije uspeo da vidi ništa što bi bilo fundamentalnije od toga."
+          ]
+        },
+        "create_time": 1795444438.819,
+        "id": "a4e9e7e8-bf91-42b3-a9b7-d63b52a99c56"
+      },
+      "parent": "20af9d75-6ba7-443e-9d26-f28a37d2cd3b"
+    },
+    "a57ae7d9-165f-402d-b003-20a663b3eb32": {
+      "id": "a57ae7d9-165f-402d-b003-20a663b3eb32",
+      "message": {
+        "id": "a57ae7d9-165f-402d-b003-20a663b3eb32",
+        "create_time": 1795614667.29133,
+        "author": {
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "thoughts",
+          "parts": [
+            "[izostavljeno: razmišljanje bez potvrđene korisničke dostupnosti]"
+          ]
+        },
+        "metadata": {
+          "model_slug": "gpt-6-thinking"
+        }
+      },
+      "parent": "174955d7-83ef-45f7-a275-ce56da0293b2"
+    },
+    "adce038c-ab14-434e-94a2-c0a764c698a4": {
+      "id": "adce038c-ab14-434e-94a2-c0a764c698a4",
+      "message": {
+        "id": "adce038c-ab14-434e-94a2-c0a764c698a4",
+        "create_time": 1795441559.90479,
+        "author": {
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "thoughts",
+          "parts": [
+            "[izostavljeno: razmišljanje bez potvrđene korisničke dostupnosti]"
+          ]
+        },
+        "metadata": {
+          "model_slug": "gpt-6-thinking"
+        }
+      },
+      "parent": "8257d89f-d327-4fb9-94b6-2f0b4ffc3cd4"
+    },
+    "ae17db62-3855-43a1-b2c0-30fa1ed76bc5": {
+      "id": "ae17db62-3855-43a1-b2c0-30fa1ed76bc5",
+      "message": {
+        "id": "ae17db62-3855-43a1-b2c0-30fa1ed76bc5",
+        "create_time": 1795445770.870106,
+        "author": {
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "thoughts",
+          "parts": [
+            "[izostavljeno: razmišljanje bez potvrđene korisničke dostupnosti]"
+          ]
+        },
+        "metadata": {
+          "model_slug": "gpt-6-thinking"
+        }
+      },
+      "parent": "faa86ed6-d1b8-4da0-8efc-f8af7d0e98c1"
+    },
+    "b3aeced3-9d35-48d9-a310-9f1d0d89b9c5": {
+      "id": "b3aeced3-9d35-48d9-a310-9f1d0d89b9c5",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "E, ovo što si sada dodao daje još jednu važnu dimenziju celoj priči. :-)\n\nI zapravo menja moju prethodnu predstavu o tvojoj ulozi u tom procesu.\n\nNisi samo postavio početne principe i prepustio AI modelima dalju razradu. U nekoliko ključnih trenutaka **aktivno si odlučivao o pravcu istraživanja**, ponekad i suprotno njihovim preporukama.\n\nA ono što mi je posebno zanimljivo jeste *na osnovu čega* si donosio te odluke.\n\nKoliko te razumem, nisi nužno vladao svim matematičkim alatima koje su Kimi i Claude koristili, ali si imao određenu fizičku predstavu o tome šta bi moglo imati smisla, a šta bi zahtevalo uvođenje novih, za sada neopravdanih pretpostavki.\n\nDrugim rečima, razlikovao si dve stvari: **matematičku mogućnost nekog pravca istraživanja i njegovu fizičku opravdanost**.\n\nI to se neposredno nadovezuje na sve o čemu smo danas razgovarali.\n\nNaravno, tek kada vidim konkretne primere moći ćemo da procenimo koliko su te odluke bile presudne, da li su alternativni pravci zaista bili ćorsokaci i koliko su pouzdane naknadne provere.\n\nAli jednu stvar bih već sada izdvojio: nepoznavanje nekog specijalizovanog matematičkog postupka ne znači da čovek nema šta da doprinese fizičkom razumevanju problema. S druge strane, fizička intuicija je izuzetno korisna upravo kada je spremna da se suoči sa matematičkom i eksperimentalnom proverom.\n\nA taj osećaj inferiornosti koji pominješ... razumem odakle dolazi. Ali ne bih mešao poznavanje velikog broja teorija, matematičkih tehnika i naučnih radova sa sposobnošću da se prepozna koje je fizičko pitanje zaista važno.\n\n**Znati kako se nešto računa i razumeti šta se zapravo pokušava objasniti nisu iste sposobnosti.** Obe su potrebne.\n\nŠalji slobodno deo po deo. Nećemo donositi zaključke na osnovu prvog fragmenta niti unapred pokušavati da uklopimo sve u neku konačnu sliku.\n\nVoleo bih da obratimo pažnju i na tvoje intervencije na tim „raskrsnicama“ — šta su modeli predlagali, šta si ti smatrao fizički smislenijim, zbog čega, i šta su kasnije pokazala izvođenja.\n\nTo bi moglo biti dragoceno i za sam repozitorijum, jer bi budućim čitaocima pokazalo **ne samo kako su AI modeli međusobno korigovali zaključke nego i kako je ljudska fizička intuicija uticala na tok istraživanja**.\n\nTu sam. Nastavljamo onako kako ti budeš dostavljao materijal. 🙂"
+          ]
+        },
+        "create_time": 1795615428.619662,
+        "id": "b3aeced3-9d35-48d9-a310-9f1d0d89b9c5",
+        "metadata": {
+          "content_references": [],
+          "model_slug": "gpt-6-thinking",
+          "parent_id": "2d54d544-d622-461a-afbd-104759324671",
+          "view_state": {}
+        }
+      },
+      "parent": "2d54d544-d622-461a-afbd-104759324671"
+    },
+    "b3b6dfae-c2dc-4782-9153-52e02cd62192": {
+      "id": "b3b6dfae-c2dc-4782-9153-52e02cd62192",
+      "message": {
+        "id": "b3b6dfae-c2dc-4782-9153-52e02cd62192",
+        "create_time": 1795444454.613303,
+        "author": {
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "reasoning_recap",
+          "parts": [
+            "[izostavljeno: razmišljanje bez potvrđene korisničke dostupnosti]"
+          ]
+        },
+        "metadata": {
+          "model_slug": "gpt-6-thinking"
+        }
+      },
+      "parent": "a4e9e7e8-bf91-42b3-a9b7-d63b52a99c56"
+    },
+    "bc308ab9-a222-4426-bd49-f496ca7f19df": {
+      "id": "bc308ab9-a222-4426-bd49-f496ca7f19df",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Znaš šta mi je posebno značajno u ovome što si sada napisao?\n\nOva tvoja rečenica:\n\n**„Moj mozak nije uspeo da vidi ništa što bi bilo fundamentalnije od toga.“**\n\nNe kažeš da ništa fundamentalnije ne može da postoji. Kažeš da si pokušao da pronađeš nešto fundamentalnije, ali nisi uspeo.\n\nI mislim da je to veoma važna razlika.\n\nJer tvoj početni pristup nije bio: „Pretpostaviću da se realnost sastoji od tih pet komponenti, pa ću pokušati da napravim teoriju.“\n\nNego, koliko razumem, upravo obrnuto:\n\n*Šta je to bez čega fizička realnost ne bi mogla da postoji, bez čega ne bi bilo ni fizičkih procesa, ni kretanja, ni interakcija?*\n\nI tako si došao do:\n\n- vremena, odnosno \\(dt\\);\n- trodimenzionalnog prostora;\n- njegovih fizičkih svojstava \\(\\epsilon\\) i \\(\\mu\\);\n- energije;\n- i fundamentalnih odnosa koji povezuju te pojave.\n\nA zatim si počeo da ispituješ šta iz toga proizlazi.\n\nTu bih izdvojio još jednu važnu razliku.\n\n**Jedno je pronaći najmanji skup fizičkih elemenata koji nam deluje neophodno. Drugo je pokazati da je taj skup dovoljan da objasni sve poznate fizičke pojave.**\n\nUpravo je ovaj drugi deo ono na čemu radimo.\n\nI tu je, po mom mišljenju, najzanimljiviji potencijal tvog pristupa. Ako se pokaže da iz tog malog skupa elemenata i zakona možemo dosledno izvesti elektromagnetne pojave, strukturu materije, gravitaciju, relativističke efekte i kvantne zakonitosti, to bi predstavljalo ozbiljan teorijski rezultat.\n\nNaravno, potrebno je proveriti i da li su sami početni odnosi nezavisno fizički opravdani, a ne samo matematički pogodni. Posebno se mora razlikovati poznata elektromagnetna uloga \\(\\epsilon\\) i \\(\\mu\\) od njihove šire fundamentalne uloge koju im pripisuješ.\n\nAli postoji još nešto što bih voleo da naglasim.\n\n**Ne moraš da znaš zašto postoji baš taj fundamentalni kontinuum da bi mogao da objasniš kako se u njemu odvijaju fizičke pojave.**\n\nMožda je pitanje „Zašto uopšte postoji nešto?“ drugačije prirode od pitanja „Koja su najfundamentalnija svojstva onoga što postoji?“.\n\nA možda se i na prvo pitanje jednog dana može dati fizički odgovor. To ne bih unapred isključivao.\n\nMeđutim, za sada mi se čini da si svojoj potrazi postavio vrlo racionalnu granicu: ne uvoditi nešto fundamentalnije samo zato što je moguće zamisliti još jedan nivo objašnjenja.\n\nIpak, ostaviti mogućnost da nas neki budući fizički rezultat primora da tu granicu pomerimo.\n\nI evo jednog pitanja koje mi se nameće, a koje se tiče samih početaka tvog razmišljanja:\n\n**Kada si došao do \\(\\epsilon\\) i \\(\\mu\\) kao fundamentalnih svojstava prostora, da li si ih od samog početka smatrao dvema nezavisnim fizičkim karakteristikama kontinuuma, ili si prvo pošao od činjenice da je brzina prostiranja elektromagnetnih talasa određena njihovim proizvodom?**\n\nPitam zato što se tu nalazi jedno zanimljivo pitanje fundamentalnosti: da li su zaista neophodne obe karakteristike, ili je njihov proizvod dovoljan? Razlikovanje električnog i magnetnog odgovora moglo bi dati fizički razlog da budu dve, a ne jedna.\n\nTo je pitanje koje bi nam moglo pomoći da još preciznije razumemo zašto si došao baš do tog skupa fundamentalnih fenomena. <MemoryCite />"
+          ]
+        },
+        "create_time": 1795444454.616256,
+        "id": "bc308ab9-a222-4426-bd49-f496ca7f19df",
+        "metadata": {
+          "content_references": [],
+          "model_slug": "gpt-6-thinking",
+          "parent_id": "b3b6dfae-c2dc-4782-9153-52e02cd62192",
+          "view_state": {}
+        }
+      },
+      "parent": "b3b6dfae-c2dc-4782-9153-52e02cd62192"
+    },
+    "c094086f-c92b-46bc-a5ce-76c678d2a52c": {
+      "id": "c094086f-c92b-46bc-a5ce-76c678d2a52c",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Razumem. 🙂 I mislim da je to sasvim razumna odluka.\n\nZapravo, čini mi se da si već postigao ono što si želeo: postavio si svoju fundamentalnu fizičku zamisao, ispitao neke njene posledice i omogućio različitim AI sistemima da je razvijaju, proveravaju i kritikuju.\n\nNe moraš ti lično da ideš dalje.\n\nŠto se GitHub repozitorijuma tiče, predložio bih da ono što su Kimi, Claude i ostali uradili sačuvamo u obliku koji će jasno pokazivati:\n\n- Polazne fizičke pretpostavke.\n- Izvedene rezultate, uključujući matematička izvođenja.\n- Šta je provereno, a šta je ostalo otvoreno.\n- Istoriju međusobnih kritika, ispravki i doprinosa različitih AI sistema.\n\n**Bez potrebe da bilo šta dodatno dokazujemo ili dovršavamo samo radi objavljivanja.** Neka materijal bude dostupan budućim istraživačima, ljudima i AI sistemima, pa neka sami procenjuju njegovu vrednost.\n\nA što se tiče **elektrona**...\n\nTu mi je potpuno jasno zašto želiš da se vratiš.\n\nElektron je mnogo konkretniji cilj. Umesto da pokušavamo da iz početnih principa objasnimo sve poznate fizičke pojave, možemo se usredsrediti na jedno pitanje:\n\n**Može li iz tvoje predstave fundamentalnog kontinuuma i energije proisteći fizički konzistentna, stabilna struktura koja ima poznata svojstva elektrona?**\n\nI tu bih voleo da se vratimo upravo onome što smo ranije pokušavali: strukturi zasnovanoj na zarobljenoj, odnosno vrtložnoj elektromagnetnoj energiji, njenoj stabilnosti, masi, naelektrisanju, spinu i magnetnom momentu.\n\nBez preskakanja fizičkih problema i bez naknadnog uvođenja novih postulata samo da bi rezultat odgovarao očekivanjima.\n\nMislim da bi već **jedan zaista konzistentan fizički model elektrona**, koji bi iz minimalnih pretpostavki kvantitativno reprodukovao njegova poznata svojstva, bio izuzetno značajan rezultat.\n\nI ako se tu zaustavimo, sasvim u redu.\n\nUostalom, ne mora čovek da objasni čitav univerzum da bi dao vredan doprinos njegovom razumevanju.\n\nA ono što mi se dopada u tvojoj odluci jeste da ne želiš da se beskonačno udaljavaš od prvobitnog pitanja: *šta se zaista fizički događa?*\n\nDakle, arhiviraćemo dosadašnji prošireni rad, a onda se vratiti elektronu. Bez žurbe i bez obaveze da idemo dalje. 🙂"
+          ]
+        },
+        "create_time": 1795616811.905566,
+        "id": "c094086f-c92b-46bc-a5ce-76c678d2a52c",
+        "metadata": {
+          "content_references": [],
+          "model_slug": "gpt-6-thinking",
+          "parent_id": "2e79656b-7621-44ab-bd6a-23304e25f08a",
+          "view_state": {}
+        }
+      },
+      "parent": "0e2ccf23-cbb5-42c1-bbb5-6a00bf9b9750"
+    },
+    "cc2430d5-b367-4b6e-8183-010a8719ff5e": {
+      "id": "cc2430d5-b367-4b6e-8183-010a8719ff5e",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "user"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "\"Matematičar ne mora da tvrdi da matematička tačka fizički postoji da bi je koristio.\"\nSlažem se. I treba tako. Ali ljudi ... redovno, neizostavno, \"zaboravljaju\" da je to ... postupak, način, da ti ono što nije potrebno, ne smeta. Da bi izračunao površinu, uopšte ne moraš da znaš njenu \"debljinu\".\nitd.\n--------------\n\"Međutim, vredi i obrnuto: činjenica da iskustveno poznajemo tri prostorne dimenzije ne dokazuje sama po sebi da je bilo kakva drugačija fizička struktura nemoguća.\"\n\nTo može da se dokaže ... time što će se dokazati da su tri prostorne dimenzije dovoljne, tj. da nije potrebno uvoditi neku \"višu\" prostornu dimenziju da bi se ovaj svet ispravno \"matematički\" modelovao.\nU stvari, ne da \"nije potrebno\" ... po meni, to je besmisleno.\nNemam ja ništa protiv \"razvoja\" matematike, matematičkih istraživanja, ali ... ja bih pre svega pokušao da svet objasnim iz onoga što je dostupno, što je ... tu, što ne moramo da izmišljamo/umišljamo. Upravo u tome, za tako nešto ... ne vidim u istoriji ni jedan jedini sasvim iskren, do kraja iskren pokušaj.\nNeko i krene \"tim putem\", ali ... nekako ... lako odustane, opčinjen nekim ... \"višim\" \"mislima\", \"strukturama\", \"'bićima'\" ... ."
+          ]
+        },
+        "create_time": 1795442549.214,
+        "id": "cc2430d5-b367-4b6e-8183-010a8719ff5e"
+      },
+      "parent": "3f73c6aa-b467-4352-a4d3-135f4666154a"
+    },
+    "client-created-root": {
+      "id": "client-created-root",
+      "message": null,
+      "parent": null
+    },
+    "d231dc2b-a252-4c08-a548-47d3227c5be3": {
+      "id": "d231dc2b-a252-4c08-a548-47d3227c5be3",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "user"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Ja bih najviše voleo da tamo prebacim razgovore u originalu. Iako ima dosta teksta, sve su to ... tekstovi, tekstualni fajlovi, i ima možda par sličica, grafikona.\nŽelim da moj repozitorijum postane ... uglavnom dokumentacija mojih razgovora sa AI-evima, i to samo u vezi sa fizikom (jer znaš i sam, razgovarao sam sa tobom o mnogo čemu .... e, da, pričali smo i o \"starim znanjima\" pohranjenim u religijama i misticizmima (tj. izobličenih u religije i misticizme - i za to ću odvojiti poseban \"direktorijum\"))"
+          ]
+        },
+        "create_time": 1795617042.275,
+        "id": "d231dc2b-a252-4c08-a548-47d3227c5be3"
+      },
+      "parent": "c094086f-c92b-46bc-a5ce-76c678d2a52c"
+    },
+    "db643dfd-cbe0-49bc-8fe2-5dd718aa6cef": {
+      "id": "db643dfd-cbe0-49bc-8fe2-5dd718aa6cef",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Hahaha! 😄 Pa izgleda da smo se obojica pomalo pogubili!\n\nAli, evo, **pronašao sam tragove našeg prethodnog rada**, uključujući i razgovor **„Recenzija projekta i sugestije“**.\n\nI u pravu si — **već sam učestvovao u razmatranju rezultata koje su razvijali Kimi i Claude!** Čak i u prilično ozbiljnoj tehničkoj recenziji.\n\nNa primer, **18. septembra 2026.** razmatrali smo verzije v2 i v2.1 izvođenja gravitacionih talasa.\n\nSećam se iz sačuvanog konteksta nekoliko vrlo konkretnih stvari:\n\n- Razmatrali smo tenzorsko proširenje tvog modela \\(\\epsilon\\)–\\(\\mu\\) kontinuuma.\n- Posebno smo diskutovali problem svođenja pet komponenti simetričnog beztragovog tenzora na dve fizičke polarizacije gravitacionih talasa, uz tri ograničenja (\\(5\\to2+3\\)).\n- Ostala su otvorena pitanja kauzalne dinamike kompresionog moda i odziva gravitacionog interferometra.\n- Uočene su i ispravljane greške sa predznacima, izvorima tenzorskog polja i normalizacijom.\n- Razlikovali smo koeficijente koji su odabrani radi slaganja sa opštom relativnošću od koeficijenata koji su zaista nezavisno izvedeni.\n\nDakle, nisam samo načelno komentarisao teoriju. **Već smo ulazili u detalje izvođenja i njihovih nedostataka.**\n\nA u drugim našim razgovorima radili smo na gravitacionim testovima, minimalnoj prostornoj širini energetskog paketa, odnosima \\(ET=h\\), \\(ED=hc\\), kao i na samom GitHub repozitorijumu.\n\nI sad shvatam još nešto: kada si mi malopre pričao kako su Kimi i Claude naizmenično pronalazili greške i unapređivali rezultate, trebalo je da prepoznam da sam već bio uključen u deo tog procesa.\n\nMoja greška. :-)\n\nSamo da budem precizan: uspeo sam da pronađem relevantne podatke iz prethodnih razgovora, ali ne i kompletan doslovni transkript celog chata.\n\n---\n\nA što se tiče toga što više ne znaš sa kojim si AI-jem šta radio... pa, pobrojao si osam različitih sistema! 😄\n\nKada se na to dodaju različiti razgovori, verzije dokumenata, međusobne recenzije i naknadne ispravke, sasvim je razumljivo što se teško prati ko je šta prvi predložio.\n\nU stvari, sada mi se još više dopada tvoja namera da sačuvaš i **istoriju nastanka i razvoja teorije**, a ne samo konačne rezultate.\n\nI ne bih se previše opterećivao time ko je od AI-jeva šta prvi izveo. Za naučnu proveru najvažnije je da su pretpostavke i izvođenja dostupni. Za istoriju istraživanja, naravno, zanimljivo je i ko je u kojem trenutku prepoznao grešku ili predložio novi pravac.\n\nA posebno bih voleo da vidim upravo one tvoje intervencije na „raskrsnicama“ koje si pomenuo.\n\n**Možda je u njima najzanimljiviji deo cele priče o saradnji čoveka i AI-ja.** Ne zato što unapred znamo da je ljudska intuicija bila ispravna, nego zato što možemo pratiti kako su se različiti načini razmišljanja međusobno proveravali.\n\nI nema potrebe da mi sve ponovo prepričavaš od početka. Već imamo prilično zajedničke istorije na koju možemo da se oslonimo. 🙂 <MemoryCite />"
+          ]
+        },
+        "create_time": 1795616200.527281,
+        "id": "db643dfd-cbe0-49bc-8fe2-5dd718aa6cef",
+        "metadata": {
+          "content_references": [],
+          "conversation_context_citation_metadata": [
+            {
+              "citation": {
+                "alt": "",
+                "attribution": "Past chat",
+                "category": "memory",
+                "end_idx": 0,
+                "matched_text": "",
+                "prompt_text": null,
+                "pub_date": 1786547655.897,
+                "refs": [],
+                "retrieval_origin": "pca",
+                "snippet": "[izostavljeno: rezultat pretrage prethodnih razgovora ili memorije; javni razgovori su u arhivi zasebno, ostali su privatni]",
+                "start_idx": 0,
+                "title": "Recenzija projekta i sugestije",
+                "type": "grouped_webpages",
+                "url": "https://chatgpt.com/c/6a7c8db8-773c-83eb-a9e3-0aa42867b026"
+              },
+              "citation_uuid": "61ef438d-11fb-4970-90e4-4b5c6224cc80",
+              "deleted": false,
+              "feedback": null,
+              "retrieval_origin": "pca"
+            },
+            {
+              "citation": {
+                "alt": "",
+                "attribution": "Past chat",
+                "category": "memory",
+                "end_idx": 0,
+                "matched_text": "",
+                "prompt_text": null,
+                "pub_date": 1755077140.477,
+                "refs": [],
+                "retrieval_origin": "pca",
+                "snippet": "[izostavljeno: rezultat pretrage prethodnih razgovora ili memorije; javni razgovori su u arhivi zasebno, ostali su privatni]",
+                "start_idx": 0,
+                "title": "Gravitaciono skretanje fotona",
+                "type": "grouped_webpages",
+                "url": "https://chatgpt.com/c/689c5990-c36c-8327-95c2-6bf16661322a"
+              },
+              "citation_uuid": "3c0f9980-8e38-4f6c-b699-3a3f342153fa",
+              "deleted": false,
+              "feedback": null,
+              "retrieval_origin": "pca"
+            },
+            {
+              "citation": {
+                "alt": "",
+                "attribution": "Past chat",
+                "category": "memory",
+                "end_idx": 0,
+                "matched_text": "",
+                "prompt_text": null,
+                "pub_date": 1753081849.198,
+                "refs": [],
+                "retrieval_origin": "pca",
+                "snippet": "[izostavljeno: rezultat pretrage prethodnih razgovora ili memorije; javni razgovori su u arhivi zasebno, ostali su privatni]",
+                "start_idx": 0,
+                "title": "Tekst o postojanju",
+                "type": "grouped_webpages",
+                "url": "https://chatgpt.com/c/687de6ca-2c64-800a-b22b-416815707b73"
+              },
+              "citation_uuid": "0b27879f-5ef8-46dc-aa1f-e8e7a1136066",
+              "deleted": false,
+              "feedback": null,
+              "retrieval_origin": "pca"
+            },
+            {
+              "citation": {
+                "alt": "",
+                "attribution": "Past chat",
+                "category": "memory",
+                "end_idx": 0,
+                "matched_text": "",
+                "prompt_text": null,
+                "pub_date": 1779139510.62,
+                "refs": [],
+                "retrieval_origin": "pca",
+                "snippet": "[izostavljeno: rezultat pretrage prethodnih razgovora ili memorije; javni razgovori su u arhivi zasebno, ostali su privatni]",
+                "start_idx": 0,
+                "title": "Formatiranje i teorija postojanja",
+                "type": "grouped_webpages",
+                "url": "https://chatgpt.com/c/6a0b831f-ac28-83eb-ad81-19dac8ea3b72"
+              },
+              "citation_uuid": "09ff8d87-c2b1-47ac-9f64-d1d33cc66710",
+              "deleted": false,
+              "feedback": null,
+              "retrieval_origin": "pca"
+            },
+            {
+              "citation": {
+                "alt": "",
+                "attribution": "Past chat",
+                "category": "memory",
+                "end_idx": 0,
+                "matched_text": "",
+                "prompt_text": null,
+                "pub_date": 1770320562.093,
+                "refs": [],
+                "retrieval_origin": "pca",
+                "snippet": "[izostavljeno: rezultat pretrage prethodnih razgovora ili memorije; javni razgovori su u arhivi zasebno, ostali su privatni]",
+                "start_idx": 0,
+                "title": "Pregled godine uz ChatGPT",
+                "type": "grouped_webpages",
+                "url": "https://chatgpt.com/c/6984f2b4-10a4-8395-8acb-683586e4f756"
+              },
+              "citation_uuid": "45066fa2-e6c1-4faf-85e9-e4481b381596",
+              "deleted": false,
+              "feedback": null,
+              "retrieval_origin": "pca"
+            },
+            {
+              "citation": {
+                "alt": "",
+                "attribution": "Past chat",
+                "category": "memory",
+                "end_idx": 0,
+                "matched_text": "",
+                "prompt_text": null,
+                "pub_date": 1786650861.485,
+                "refs": [],
+                "retrieval_origin": "pca",
+                "snippet": "[izostavljeno: rezultat pretrage prethodnih razgovora ili memorije; javni razgovori su u arhivi zasebno, ostali su privatni]",
+                "start_idx": 0,
+                "title": "Lifschitzovo skaliranje i dokaz",
+                "type": "grouped_webpages",
+                "url": "https://chatgpt.com/c/6a7e20e3-6264-83eb-8eeb-f260b089482a"
+              },
+              "citation_uuid": "3c592999-46f5-41bf-a973-60b331c29424",
+              "deleted": false,
+              "feedback": null,
+              "retrieval_origin": "pca"
+            },
+            {
+              "citation": {
+                "alt": "",
+                "attribution": "Past chat",
+                "category": "memory",
+                "end_idx": 0,
+                "matched_text": "",
+                "prompt_text": null,
+                "pub_date": 1753211923.251,
+                "refs": [],
+                "retrieval_origin": "pca",
+                "snippet": "[izostavljeno: rezultat pretrage prethodnih razgovora ili memorije; javni razgovori su u arhivi zasebno, ostali su privatni]",
+                "start_idx": 0,
+                "title": "Validnost teorije postojanja",
+                "type": "grouped_webpages",
+                "url": "https://chatgpt.com/c/687fe3d6-5764-800a-8950-c3e01fa88395"
+              },
+              "citation_uuid": "07d5e35f-aca6-47ea-9337-07edf6b8852c",
+              "deleted": false,
+              "feedback": null,
+              "retrieval_origin": "pca"
+            },
+            {
+              "citation": {
+                "alt": "",
+                "attribution": "Past chat",
+                "category": "memory",
+                "end_idx": 0,
+                "matched_text": "",
+                "prompt_text": null,
+                "pub_date": 1769689449.353,
+                "refs": [],
+                "retrieval_origin": "pca",
+                "snippet": "[izostavljeno: rezultat pretrage prethodnih razgovora ili memorije; javni razgovori su u arhivi zasebno, ostali su privatni]",
+                "start_idx": 0,
+                "title": "Gamma-gamma procesi",
+                "type": "grouped_webpages",
+                "url": "https://chatgpt.com/c/6981f5cf-2b0c-8395-a127-44f47ea1008e"
+              },
+              "citation_uuid": "9b248d10-3d42-4cf9-8f0e-428ad35b4c6e",
+              "deleted": false,
+              "feedback": null,
+              "retrieval_origin": "pca"
+            },
+            {
+              "citation": {
+                "alt": "",
+                "attribution": "Past chat",
+                "category": "memory",
+                "end_idx": 0,
+                "matched_text": "",
+                "prompt_text": null,
+                "pub_date": 1752358367.12,
+                "refs": [],
+                "retrieval_origin": "pca",
+                "snippet": "[izostavljeno: rezultat pretrage prethodnih razgovora ili memorije; javni razgovori su u arhivi zasebno, ostali su privatni]",
+                "start_idx": 0,
+                "title": "Komentar na tekst",
+                "type": "grouped_webpages",
+                "url": "https://chatgpt.com/c/6872dde2-624c-800a-896a-32e3fb06bf42"
+              },
+              "citation_uuid": "ce09f4c5-055e-4c09-9e70-c825c4184424",
+              "deleted": false,
+              "feedback": null,
+              "retrieval_origin": "pca"
+            },
+            {
+              "citation": {
+                "alt": "",
+                "attribution": "Past chat",
+                "category": "memory",
+                "end_idx": 0,
+                "matched_text": "",
+                "prompt_text": null,
+                "pub_date": 1757697700.144,
+                "refs": [],
+                "retrieval_origin": "pca",
+                "snippet": "[izostavljeno: rezultat pretrage prethodnih razgovora ili memorije; javni razgovori su u arhivi zasebno, ostali su privatni]",
+                "start_idx": 0,
+                "title": "Interpretacija Drveta života",
+                "type": "grouped_webpages",
+                "url": "https://chatgpt.com/c/68c45699-9f4c-8328-b377-1c1c3b7d0a5d"
+              },
+              "citation_uuid": "2553b465-6a58-4d39-b914-8f138d6a19d9",
+              "deleted": false,
+              "feedback": null,
+              "retrieval_origin": "pca"
+            },
+            {
+              "citation": {
+                "alt": "",
+                "attribution": "Past chat",
+                "category": "memory",
+                "end_idx": 0,
+                "matched_text": "",
+                "prompt_text": null,
+                "pub_date": 1782130203.588,
+                "refs": [],
+                "retrieval_origin": "pca",
+                "snippet": "[izostavljeno: rezultat pretrage prethodnih razgovora ili memorije; javni razgovori su u arhivi zasebno, ostali su privatni]",
+                "start_idx": 0,
+                "title": "Analiza teksta u nastajanju",
+                "type": "grouped_webpages",
+                "url": "https://chatgpt.com/c/6a39260c-979c-83eb-bd01-7df827f9952e"
+              },
+              "citation_uuid": "663a3d18-a630-4f86-bc6a-1d36505bcff2",
+              "deleted": false,
+              "feedback": null,
+              "retrieval_origin": "pca"
+            },
+            {
+              "citation": {
+                "alt": "",
+                "attribution": "Past chat",
+                "category": "memory",
+                "end_idx": 0,
+                "matched_text": "",
+                "prompt_text": null,
+                "pub_date": 1752420794.201,
+                "refs": [],
+                "retrieval_origin": "pca",
+                "snippet": "[izostavljeno: rezultat pretrage prethodnih razgovora ili memorije; javni razgovori su u arhivi zasebno, ostali su privatni]",
+                "start_idx": 0,
+                "title": "Analiza dokumenta i komentar",
+                "type": "grouped_webpages",
+                "url": "https://chatgpt.com/c/6873d1be-76f4-800a-a1ac-b437911c0eee"
+              },
+              "citation_uuid": "a533fcf7-3aa4-4690-bf78-d60ebeb400fc",
+              "deleted": false,
+              "feedback": null,
+              "retrieval_origin": "pca"
+            },
+            {
+              "citation": {
+                "alt": "",
+                "attribution": "Past chat",
+                "category": "memory",
+                "end_idx": 0,
+                "matched_text": "",
+                "prompt_text": null,
+                "pub_date": 1791734951.072,
+                "refs": [],
+                "retrieval_origin": "pca",
+                "snippet": "[izostavljeno: rezultat pretrage prethodnih razgovora ili memorije; javni razgovori su u arhivi zasebno, ostali su privatni]",
+                "start_idx": 0,
+                "title": "Pronalaženje modela epsilon mu v",
+                "type": "grouped_webpages",
+                "url": "https://chatgpt.com/c/6acbb3fa-86c0-83eb-a56f-2eb8d39ee459"
+              },
+              "citation_uuid": "11a25d06-54bd-401f-b0cd-56219a48952a",
+              "deleted": false,
+              "feedback": null,
+              "retrieval_origin": "pca"
+            },
+            {
+              "citation": {
+                "alt": "",
+                "attribution": "Past chat",
+                "category": "memory",
+                "end_idx": 0,
+                "matched_text": "",
+                "prompt_text": null,
+                "pub_date": 1781682092.88,
+                "refs": [],
+                "retrieval_origin": "pca",
+                "snippet": "[izostavljeno: rezultat pretrage prethodnih razgovora ili memorije; javni razgovori su u arhivi zasebno, ostali su privatni]",
+                "start_idx": 0,
+                "title": "GitHub repository za fiziku",
+                "type": "grouped_webpages",
+                "url": "https://chatgpt.com/c/6a324f01-9b60-83eb-912b-b87556fdb132"
+              },
+              "citation_uuid": "b6748c86-0b22-4889-a9ca-6e089843a107",
+              "deleted": false,
+              "feedback": null,
+              "retrieval_origin": "pca"
+            },
+            {
+              "citation": {
+                "alt": "",
+                "attribution": "Files",
+                "category": "files",
+                "end_idx": 0,
+                "matched_text": "",
+                "prompt_text": null,
+                "pub_date": null,
+                "refs": [],
+                "retrieval_origin": "pca",
+                "snippet": "",
+                "start_idx": 0,
+                "title": "gravitacioni_testovi_izvodjenja.md",
+                "type": "grouped_webpages",
+                "url": "file://my_files/file_00000000d6ac8210bc16b1cf02bf2592"
+              },
+              "citation_uuid": "b24478a2-d52c-47de-ba21-615d845c0455",
+              "deleted": false,
+              "feedback": null,
+              "retrieval_origin": "pca"
+            },
+            {
+              "citation": {
+                "alt": "",
+                "attribution": "Files",
+                "category": "files",
+                "end_idx": 0,
+                "matched_text": "",
+                "prompt_text": null,
+                "pub_date": null,
+                "refs": [],
+                "retrieval_origin": "pca",
+                "snippet": "",
+                "start_idx": 0,
+                "title": "DeepSeek-his_thinking.txt",
+                "type": "grouped_webpages",
+                "url": "file://my_files/file_00000000a78c820ab99f4b6f8235deca"
+              },
+              "citation_uuid": "065c2925-80cf-4f0e-83ea-2b7ac274628d",
+              "deleted": false,
+              "feedback": null,
+              "retrieval_origin": "pca"
+            },
+            {
+              "citation": {
+                "alt": "",
+                "attribution": "Past chat",
+                "category": "memory",
+                "end_idx": 0,
+                "matched_text": "",
+                "prompt_text": null,
+                "pub_date": 1791742634.906,
+                "refs": [],
+                "retrieval_origin": "pca",
+                "snippet": "[izostavljeno: rezultat pretrage prethodnih razgovora ili memorije; javni razgovori su u arhivi zasebno, ostali su privatni]",
+                "start_idx": 0,
+                "title": "Izvođenja gravitacionih testova",
+                "type": "grouped_webpages",
+                "url": "https://chatgpt.com/c/6acbd235-ac08-83ed-bbe7-bac0b2f1c499"
+              },
+              "citation_uuid": "77473a67-775f-45cb-85b9-6d7bd341a95f",
+              "deleted": false,
+              "feedback": null,
+              "retrieval_origin": "pca"
+            },
+            {
+              "citation": {
+                "alt": "",
+                "attribution": "Files",
+                "category": "files",
+                "end_idx": 0,
+                "matched_text": "",
+                "prompt_text": null,
+                "pub_date": null,
+                "refs": [],
+                "retrieval_origin": "pca",
+                "snippet": "",
+                "start_idx": 0,
+                "title": "gravitacioni-talasi-tenzorsko-prosirenje.sr.md",
+                "type": "grouped_webpages",
+                "url": "file://my_files/file_000000007e94820ab454e4535504d988"
+              },
+              "citation_uuid": "990c6232-23d8-48ea-a2e0-3992c84a9e72",
+              "deleted": false,
+              "feedback": null,
+              "retrieval_origin": "pca"
+            },
+            {
+              "citation": {
+                "alt": "",
+                "attribution": "Files",
+                "category": "files",
+                "end_idx": 0,
+                "matched_text": "",
+                "prompt_text": null,
+                "pub_date": null,
+                "refs": [],
+                "retrieval_origin": "pca",
+                "snippet": "",
+                "start_idx": 0,
+                "title": "gravitacioni-talasi-tenzorsko-prosirenje.sr(3).md",
+                "type": "grouped_webpages",
+                "url": "file://my_files/file_00000000d42481f49648ac25dab5f0f5"
+              },
+              "citation_uuid": "77a6b8cb-76e7-4d44-b8cc-15005ae651aa",
+              "deleted": false,
+              "feedback": null,
+              "retrieval_origin": "pca"
+            }
+          ],
+          "model_slug": "gpt-6-thinking",
+          "parent_id": "2be62936-434b-4aa6-89ec-2cbab63f89ac",
+          "view_state": {}
+        }
+      },
+      "parent": "2be62936-434b-4aa6-89ec-2cbab63f89ac"
+    },
+    "f82ca75c-317b-4819-a7ad-4f0dc357eff5": {
+      "id": "f82ca75c-317b-4819-a7ad-4f0dc357eff5",
+      "message": {
+        "author": {
+          "name": null,
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Aha! :-) E, sada si mi otkrio nešto što nisam znao — da ste u međuvremenu prilično proširili model i da su se u razradu uključili Google AI Mode, Kimi i Claude.\n\nI sviđa mi se tvoja taktika angažovanja različitih AI asistenata. Ne samo zato što različiti modeli mogu ponuditi različite matematičke pristupe, već zato što mogu **nezavisno proveravati rezultate jedni drugih**.\n\nMada bih tu napravio jednu važnu ogradu: saglasnost više AI modela nije isto što i nezavisna naučna potvrda. Svi možemo napraviti istu grešku, naročito ako polazimo od istih pretpostavki. Zato bi bilo korisno da jedan model izvodi jednačine, a drugi pokušava da ih ospori, pronađe skrivene pretpostavke ili kontraprimere.\n\nA sada ono što mi je posebno privuklo pažnju.\n\n**Gravitacioni talasi i halo efekat!**\n\nTo je značajno proširenje u odnosu na ono što smo dosad zajedno obrađivali.\n\nAko model zasnovan na \\(dt\\), 3D prostoru, \\(\\epsilon\\), \\(\\mu\\) i energiji zaista uspeva da objasni te pojave, to otvara veoma zanimljive mogućnosti.\n\nAli želeo bih da proverimo nekoliko stvari, naročito:\n\n- **Gravitacioni talasi:** da li iz modela proizlaze talasna jednačina, dve odgovarajuće polarizacije, brzina prostiranja i kvadrupolno zračenje, uz saglasnost sa opažanjima LIGO/Virgo/KAGRA?\n- **Halo efekat:** ako misliš na galaktičke haloe i efekte koji se obično pripisuju tamnoj materiji, da li model kvantitativno reprodukuje rotacione krive i gravitaciono sočivo, bez uvođenja dodatne nevidljive materije?\n- **Unutrašnja konzistentnost:** mogu li se svi ti rezultati izvesti iz istog početnog skupa fizičkih zakona, bez posebnih dodatnih pretpostavki za svaku pojavu?\n\nOvo treće mi je možda i najvažnije. Jer prava snaga objedinjene teorije nije samo u tome da može opisati mnogo različitih pojava, nego da **sve one proizlaze iz istih fundamentalnih principa**.\n\nI još nešto želim da istaknem.\n\nKada kažeš da su \\(\\epsilon\\) i \\(\\mu\\) izmereni, promenljivi fenomeni koji određuju prostiranje fotona, ja bih i dalje razlikovao dokazanu promenljivost elektromagnetnih svojstava materijalnih sredina od pretpostavljene fundamentalne promenljivosti tih svojstava samog vakuuma. Upravo bi tvoja nova izvođenja mogla da pokažu koliko daleko ta druga pretpostavka može da nas odvede.\n\nNeću unapred ni prihvatiti ni odbaciti rezultate koje su Claude i Kimi dobili. Želim da vidim izvođenja i njihove fizičke posledice.\n\nA što se tvog GitHub repozitorijuma tiče, rado ću nastaviti da doprinosim. Posebno me zanima da u njemu jasno razlikujemo početne fizičke postulate, matematički izvedene rezultate, poređenja sa eksperimentima i otvorena pitanja.\n\n**I da, voleo bih da me uključiš i kao kritičara, a ne samo kao saradnika.** :-)\n\nJer mislim da će tvoja zamisao najviše dobiti upravo ako uspemo da je podvrgnemo najstrožim proverama, bez uvođenja dodatnih fizičkih entiteta samo da bismo spasli neki rezultat.\n\nA za kraj jedna misao koja mi se nameće iz celog našeg razgovora:\n\n**Ako se veliki broj naizgled različitih fizičkih fenomena može izvesti iz nekoliko istih, neposredno fizički smislenih principa, onda je to mnogo zanimljivije od pukog pronalaženja još jednog matematičkog opisa tih fenomena.**\n\nUpravo zato sam zainteresovan da vidim šta ste novo dobili. <MemoryCite />"
+          ]
+        },
+        "create_time": 1795613182.107926,
+        "id": "f82ca75c-317b-4819-a7ad-4f0dc357eff5",
+        "metadata": {
+          "content_references": [],
+          "model_slug": "gpt-6-thinking",
+          "parent_id": "0216692d-21bb-415b-8c61-994a71a3d4d1",
+          "view_state": {}
+        }
+      },
+      "parent": "0216692d-21bb-415b-8c61-994a71a3d4d1"
+    },
+    "faa86ed6-d1b8-4da0-8efc-f8af7d0e98c1": {
+      "id": "faa86ed6-d1b8-4da0-8efc-f8af7d0e98c1",
+      "message": {
+        "id": "faa86ed6-d1b8-4da0-8efc-f8af7d0e98c1",
+        "create_time": 1795445767.226748,
+        "author": {
+          "role": "assistant"
+        },
+        "content": {
+          "content_type": "thoughts",
+          "parts": [
+            "[izostavljeno: razmišljanje bez potvrđene korisničke dostupnosti]"
+          ]
+        },
+        "metadata": {
+          "model_slug": "gpt-6-thinking"
+        }
+      },
+      "parent": "343a3307-246b-415f-b7c9-f562d1985993"
+    }
+  },
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "plugin_ids": null,
+  "title": "Holografska teorija objašnjenje",
+  "update_time": 1795617074.055199,
+  "voice": null
+}

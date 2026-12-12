@@ -1,0 +1,1152 @@
+[
+ {
+  "title": "Ako \"epsilon\" (električna permit",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-02-06T11:48:46.220Z",
+  "updated_utc": "2025-03-14T19:55:02.160Z",
+  "conversation_uuid": "08f79210-9725-4b50-a5db-3017e451975c",
+  "messages": 22,
+  "message_records": 22,
+  "branch_messages_omitted": 25,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-V3",
+   "DeepSeek-R1"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje; razgovor je trajao do 2025-03-14",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 5,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "en",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-02-06_ako-epsilon-elektricna-permit.md",
+  "file_json": "deepseek/raw/2025-02-06_ako-epsilon-elektricna-permit.json",
+  "tags": []
+ },
+ {
+  "title": "Zdravo DeepSeek,naš razgovor je",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-02-17T10:43:58.473Z",
+  "updated_utc": "2025-06-05T21:35:30.020Z",
+  "conversation_uuid": "d3d23048-afe4-45a0-a1f2-aa62b6afe8b5",
+  "messages": 116,
+  "message_records": 116,
+  "branch_messages_omitted": 60,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-V3",
+   "DeepSeek-R1"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje; razgovor je trajao do 2025-06-05",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 16,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "en",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-02-17_zdravo-deepseek-nas-razgovor-je.md",
+  "file_json": "deepseek/raw/2025-02-17_zdravo-deepseek-nas-razgovor-je.json",
+  "tags": []
+ },
+ {
+  "title": "Quantum Mechanics Derivation of E=hν",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-03-15T17:45:57.274Z",
+  "updated_utc": "2025-03-15T17:47:19.451Z",
+  "conversation_uuid": "9b702490-cce8-4424-964a-b83b4a979b06",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "en",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-03-15_quantum-mechanics-derivation-of-e-h.md",
+  "file_json": "deepseek/raw/2025-03-15_quantum-mechanics-derivation-of-e-h.json",
+  "tags": []
+ },
+ {
+  "title": "Deriving Elliptical Orbit from Lagrangian Mechanics",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-03-30T08:27:37.981Z",
+  "updated_utc": "2025-03-30T08:47:28.488Z",
+  "conversation_uuid": "81b14174-354b-4ac7-b619-9622e4565ffc",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "mathematics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "en",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-03-30_deriving-elliptical-orbit-from-lagrangian-mechanics.md",
+  "file_json": "deepseek/raw/2025-03-30_deriving-elliptical-orbit-from-lagrangian-mechanics.json",
+  "tags": []
+ },
+ {
+  "title": "Derivation of Perihelion Precession Formula",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-03-30T11:44:10.387Z",
+  "updated_utc": "2025-03-30T11:47:34.563Z",
+  "conversation_uuid": "9f969bc8-c3f0-4cb9-a900-0859896a1ed5",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "mathematics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "en",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-03-30_derivation-of-perihelion-precession-formula.md",
+  "file_json": "deepseek/raw/2025-03-30_derivation-of-perihelion-precession-formula.json",
+  "tags": []
+ },
+ {
+  "title": "Droplet Collision and Scalar Field Perturbation",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-03-30T13:14:00.126Z",
+  "updated_utc": "2025-03-30T16:43:34.624Z",
+  "conversation_uuid": "d4e735bf-e8b9-495d-8e8d-65b501de3dd3",
+  "messages": 20,
+  "message_records": 20,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 10,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "en",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-03-30_droplet-collision-and-scalar-field-perturbation.md",
+  "file_json": "deepseek/raw/2025-03-30_droplet-collision-and-scalar-field-perturbation.json",
+  "tags": []
+ },
+ {
+  "title": "Prema zvaničnoj nauci, 70.000 godina evolucije.",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-04-07T22:25:03.097Z",
+  "updated_utc": "2025-04-07T23:49:22.802Z",
+  "conversation_uuid": "8e6893e4-7c73-40a0-920f-9a0ea011cf12",
+  "messages": 12,
+  "message_records": 12,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "ancient-knowledge"
+  ],
+  "thinking_blocks": 6,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-04-07_prema-zvanicnoj-nauci-70-000-godina-evolucije.md",
+  "file_json": "deepseek/raw/2025-04-07_prema-zvanicnoj-nauci-70-000-godina-evolucije.json",
+  "tags": []
+ },
+ {
+  "title": "Derivation of Lagrangian from Action Principle",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-04-19T16:31:44.510Z",
+  "updated_utc": "2025-07-27T13:17:11.688Z",
+  "conversation_uuid": "2903b54a-32b2-468f-a83c-d5f39baf9cfc",
+  "messages": 8,
+  "message_records": 8,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1",
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje; razgovor je trajao do 2025-07-27",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "mathematics"
+  ],
+  "thinking_blocks": 4,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "en",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-04-19_derivation-of-lagrangian-from-action-principle.md",
+  "file_json": "deepseek/raw/2025-04-19_derivation-of-lagrangian-from-action-principle.json",
+  "tags": []
+ },
+ {
+  "title": "Scientists Infer Photon Scattering via Statistics",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-05-11T13:07:48.926Z",
+  "updated_utc": "2025-05-11T13:09:18.294Z",
+  "conversation_uuid": "07cc8c08-9e45-4111-af3c-a0fcf9dff074",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "en",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-05-11_scientists-infer-photon-scattering-via-statistics.md",
+  "file_json": "deepseek/raw/2025-05-11_scientists-infer-photon-scattering-via-statistics.json",
+  "tags": []
+ },
+ {
+  "title": "Derivative of ln(x) Explained Simply",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-05-25T23:50:13.167Z",
+  "updated_utc": "2025-05-25T23:51:44.983Z",
+  "conversation_uuid": "a4ea4216-615e-45cf-a641-16bc0da38245",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "mathematics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "en",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-05-25_derivative-of-ln-x-explained-simply.md",
+  "file_json": "deepseek/raw/2025-05-25_derivative-of-ln-x-explained-simply.json",
+  "tags": []
+ },
+ {
+  "title": "Sve što se dešava sada i vreme",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-05-29T22:07:58.563Z",
+  "updated_utc": "2025-06-05T21:43:10.921Z",
+  "conversation_uuid": "5a186501-619e-4e01-ad09-09228ed2b086",
+  "messages": 22,
+  "message_records": 22,
+  "branch_messages_omitted": 2,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje; razgovor je trajao do 2025-06-05",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 11,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-05-29_sve-sto-se-desava-sada-i-vreme.md",
+  "file_json": "deepseek/raw/2025-05-29_sve-sto-se-desava-sada-i-vreme.json",
+  "tags": []
+ },
+ {
+  "title": "Harmonijski oscilator i zakoni prirode",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-06-12T16:53:57.837Z",
+  "updated_utc": "2025-06-12T16:54:40.795Z",
+  "conversation_uuid": "d887a763-a9cb-4bb5-b3c3-04ed5bbf81d4",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-06-12_harmonijski-oscilator-i-zakoni-prirode.md",
+  "file_json": "deepseek/raw/2025-06-12_harmonijski-oscilator-i-zakoni-prirode.json",
+  "tags": []
+ },
+ {
+  "title": "Duboko filozofsko i fizikalno razmatranje",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-06-14T23:01:12.961Z",
+  "updated_utc": "2025-06-14T23:02:37.795Z",
+  "conversation_uuid": "5eee0c29-46cf-47d8-9b8b-8904d286325c",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-06-14_duboko-filozofsko-i-fizikalno-razmatranje.md",
+  "file_json": "deepseek/raw/2025-06-14_duboko-filozofsko-i-fizikalno-razmatranje.json",
+  "tags": []
+ },
+ {
+  "title": "Filozofsko-naučna spekulacija o vremenu i prostoru",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-06-16T23:52:33.236Z",
+  "updated_utc": "2025-06-24T21:01:46.185Z",
+  "conversation_uuid": "290f07be-14c3-4315-862c-91c0eda18fe7",
+  "messages": 6,
+  "message_records": 6,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 3,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-06-16_filozofsko-naucna-spekulacija-o-vremenu-i-prostoru.md",
+  "file_json": "deepseek/raw/2025-06-16_filozofsko-naucna-spekulacija-o-vremenu-i-prostoru.json",
+  "tags": []
+ },
+ {
+  "title": "Filozofsko-fizikalni model vremena i prostora",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-06-25T22:21:08.963Z",
+  "updated_utc": "2025-06-25T22:23:14.009Z",
+  "conversation_uuid": "fa6cd763-e822-4af8-98d2-8cc3e40ec7e9",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-06-25_filozofsko-fizikalni-model-vremena-i-prostora.md",
+  "file_json": "deepseek/raw/2025-06-25_filozofsko-fizikalni-model-vremena-i-prostora.json",
+  "tags": []
+ },
+ {
+  "title": "Analiza i kritika teorije svega (TOE)",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-06-30T14:21:35.647Z",
+  "updated_utc": "2025-06-30T14:24:12.369Z",
+  "conversation_uuid": "817247ae-de0c-4888-a34f-4c65921f6f61",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-06-30_analiza-i-kritika-teorije-svega-toe.md",
+  "file_json": "deepseek/raw/2025-06-30_analiza-i-kritika-teorije-svega-toe.json",
+  "tags": []
+ },
+ {
+  "title": "Filozofski i naučni pristup osnovama stvarnosti",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-01T22:47:42.703Z",
+  "updated_utc": "2025-07-01T23:40:33.024Z",
+  "conversation_uuid": "2c341e28-eaf6-4197-bf91-627ee833f606",
+  "messages": 4,
+  "message_records": 4,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 2,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-07-01_filozofski-i-naucni-pristup-osnovama-stvarnosti.md",
+  "file_json": "deepseek/raw/2025-07-01_filozofski-i-naucni-pristup-osnovama-stvarnosti.json",
+  "tags": []
+ },
+ {
+  "title": "Analiza fundamentalnih osnova postojanja",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-02T21:28:13.613Z",
+  "updated_utc": "2025-07-02T21:30:11.003Z",
+  "conversation_uuid": "3166debf-105d-4be0-85eb-56cf3f7d99e3",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-07-02_analiza-fundamentalnih-osnova-postojanja.md",
+  "file_json": "deepseek/raw/2025-07-02_analiza-fundamentalnih-osnova-postojanja.json",
+  "tags": []
+ },
+ {
+  "title": "Filozofski model fundamentalnih osnova postojanja",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-04T20:58:25.013Z",
+  "updated_utc": "2025-07-04T21:00:06.382Z",
+  "conversation_uuid": "ddc14b91-4e54-4966-8c89-b196b70fc9cb",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-07-04_filozofski-model-fundamentalnih-osnova-postojanja.md",
+  "file_json": "deepseek/raw/2025-07-04_filozofski-model-fundamentalnih-osnova-postojanja.json",
+  "tags": []
+ },
+ {
+  "title": "Deca i nauka: kritika i ispravak paradigmi",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-06T11:51:40.580Z",
+  "updated_utc": "2025-07-06T11:53:21.665Z",
+  "conversation_uuid": "6cb197ed-5af6-4fdb-ab8e-7e12f918508e",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-07-06_deca-i-nauka-kritika-i-ispravak-paradigmi.md",
+  "file_json": "deepseek/raw/2025-07-06_deca-i-nauka-kritika-i-ispravak-paradigmi.json",
+  "tags": []
+ },
+ {
+  "title": "Dečje poimanje vremena i kritika nauke",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-10T22:00:13.574Z",
+  "updated_utc": "2025-07-10T22:24:44.543Z",
+  "conversation_uuid": "5cb4ebc1-bbc2-4ff6-84f8-f05579cfba4a",
+  "messages": 4,
+  "message_records": 4,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 2,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-07-10_decje-poimanje-vremena-i-kritika-nauke.md",
+  "file_json": "deepseek/raw/2025-07-10_decje-poimanje-vremena-i-kritika-nauke.json",
+  "tags": []
+ },
+ {
+  "title": "Analiza i komentar naučnog rada",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-12T20:54:25.520Z",
+  "updated_utc": "2025-08-23T16:19:00.413Z",
+  "conversation_uuid": "5f96afec-4283-4bdd-a82b-143c81c4144c",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje; razgovor je trajao do 2025-08-23",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-07-12_analiza-i-komentar-naucnog-rada.md",
+  "file_json": "deepseek/raw/2025-07-12_analiza-i-komentar-naucnog-rada.json",
+  "tags": []
+ },
+ {
+  "title": "Razvoj teorije fundamentalne realnosti",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-12T22:40:08.331Z",
+  "updated_utc": "2025-07-12T22:42:01.475Z",
+  "conversation_uuid": "6bb6b4e1-54b7-4325-b6cc-581577befc7e",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-07-12_razvoj-teorije-fundamentalne-realnosti.md",
+  "file_json": "deepseek/raw/2025-07-12_razvoj-teorije-fundamentalne-realnosti.json",
+  "tags": []
+ },
+ {
+  "title": "Analiza fundamentalnih fenomena postojanja",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-13T15:26:04.423Z",
+  "updated_utc": "2025-07-13T15:27:00.919Z",
+  "conversation_uuid": "2ca91575-79c5-43b0-b9f5-08419142d1a3",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-V3-0324"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-07-13_analiza-fundamentalnih-fenomena-postojanja.md",
+  "file_json": "deepseek/raw/2025-07-13_analiza-fundamentalnih-fenomena-postojanja.json",
+  "tags": []
+ },
+ {
+  "title": "Analiza fundamentalnih fenomena postojanja",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-20T19:19:27.772Z",
+  "updated_utc": "2025-07-20T19:20:54.326Z",
+  "conversation_uuid": "be2cb2ab-c3c3-45ec-af2d-82f25a342aa1",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-V3-0324"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-07-20_analiza-fundamentalnih-fenomena-postojanja.md",
+  "file_json": "deepseek/raw/2025-07-20_analiza-fundamentalnih-fenomena-postojanja.json",
+  "tags": []
+ },
+ {
+  "title": "Analiza fundamentalnih fenomena i modela",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-20T19:25:48.893Z",
+  "updated_utc": "2025-07-20T19:28:41.234Z",
+  "conversation_uuid": "ab2df502-816a-4b96-b3f9-4930b9c9df3e",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-07-20_analiza-fundamentalnih-fenomena-i-modela.md",
+  "file_json": "deepseek/raw/2025-07-20_analiza-fundamentalnih-fenomena-i-modela.json",
+  "tags": []
+ },
+ {
+  "title": "Resetovanje i prosvetljenje kroz detinjstvo",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-20T19:37:51.923Z",
+  "updated_utc": "2026-09-21T23:26:44.905Z",
+  "conversation_uuid": "730d1d35-b073-4a7d-ac19-a000f2be1543",
+  "messages": 46,
+  "message_records": 46,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528",
+   "DeepSeek-V4, Pro ili Flash (sa razmišljanjem)"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje; razgovor je trajao do 2026-09-21",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "ancient-knowledge"
+  ],
+  "thinking_blocks": 23,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [
+   {
+    "file": "deepseek/assets/2025-07-20_resetovanje-i-prosvetljenje-kroz-detinjstvo_01.png",
+    "title": "comparison1.png",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "deepseek/assets/2025-07-20_resetovanje-i-prosvetljenje-kroz-detinjstvo_02.png",
+    "title": "comparison2.png",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "deepseek/assets/2025-07-20_resetovanje-i-prosvetljenje-kroz-detinjstvo_03.png",
+    "title": "galaksije.png",
+    "provenance": "author-uploaded"
+   }
+  ],
+  "file_md": "deepseek/conversations/2025-07-20_resetovanje-i-prosvetljenje-kroz-detinjstvo.md",
+  "file_json": "deepseek/raw/2025-07-20_resetovanje-i-prosvetljenje-kroz-detinjstvo.json",
+  "tags": []
+ },
+ {
+  "title": "Izvođenje Maxwellove valne jednadžbe",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-26T01:25:53.851Z",
+  "updated_utc": "2025-07-27T12:32:02.642Z",
+  "conversation_uuid": "ae4cbabe-7507-460d-9c59-d3f994ea536f",
+  "messages": 8,
+  "message_records": 8,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 4,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-07-26_izvodjenje-maxwellove-valne-jednadzbe.md",
+  "file_json": "deepseek/raw/2025-07-26_izvodjenje-maxwellove-valne-jednadzbe.json",
+  "tags": []
+ },
+ {
+  "title": "Miliki i neodređenost: razgovor o zakonu",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-08-23T16:33:18.404Z",
+  "updated_utc": "2025-08-23T16:34:44.415Z",
+  "conversation_uuid": "061d9d34-68d5-418f-9174-156f5a1161c7",
+  "messages": 4,
+  "message_records": 4,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-V3.1 (sa razmišljanjem)"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 2,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-08-23_miliki-i-neodredjenost-razgovor-o-zakonu.md",
+  "file_json": "deepseek/raw/2025-08-23_miliki-i-neodredjenost-razgovor-o-zakonu.json",
+  "tags": []
+ },
+ {
+  "title": "Ponovno spajanje i diskusija o fizici",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-10-26T08:52:08.797Z",
+  "updated_utc": "2026-02-15T18:12:33.345Z",
+  "conversation_uuid": "6ccec8d5-1ce6-44f5-8a6a-8262b6270709",
+  "messages": 150,
+  "message_records": 150,
+  "branch_messages_omitted": 5,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-V3.2-Exp (sa razmišljanjem)",
+   "DeepSeek-V3.2-Exp (bez razmišljanja)",
+   "DeepSeek-V3.2 (sa razmišljanjem)"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje; razgovor je trajao do 2026-02-15",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 65,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-10-26_ponovno-spajanje-i-diskusija-o-fizici.md",
+  "file_json": "deepseek/raw/2025-10-26_ponovno-spajanje-i-diskusija-o-fizici.json",
+  "tags": []
+ },
+ {
+  "title": "QED model naelektrisanja i singularitet",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2026-01-22T10:00:01.476Z",
+  "updated_utc": "2026-01-22T10:01:02.969Z",
+  "conversation_uuid": "2d5b6f45-0fae-4341-83da-4ddfea47b02e",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-V3.2 (sa razmišljanjem)"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2026-01-22_qed-model-naelektrisanja-i-singularitet.md",
+  "file_json": "deepseek/raw/2026-01-22_qed-model-naelektrisanja-i-singularitet.json",
+  "tags": []
+ },
+ {
+  "title": "Personal definition of time",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2026-06-04T08:42:16.763Z",
+  "updated_utc": "2026-06-14T22:54:51.156Z",
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "messages": 140,
+  "message_records": 140,
+  "branch_messages_omitted": 14,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-V4, Pro ili Flash (sa razmišljanjem)",
+   "DeepSeek-V4, Pro ili Flash (bez razmišljanja)"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 64,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2026-06-04_personal-definition-of-time.md",
+  "file_json": "deepseek/raw/2026-06-04_personal-definition-of-time.json",
+  "tags": []
+ },
+ {
+  "title": "Preliminarna analiza projekta",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2026-08-03T13:53:28.210Z",
+  "updated_utc": "2026-08-05T21:08:12.358Z",
+  "conversation_uuid": "a00dc424-5246-4df2-8643-8448d9b388ec",
+  "messages": 12,
+  "message_records": 12,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-V4, Pro ili Flash (sa razmišljanjem)"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 24,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2026-08-03_preliminarna-analiza-projekta.md",
+  "file_json": "deepseek/raw/2026-08-03_preliminarna-analiza-projekta.json",
+  "tags": []
+ }
+]

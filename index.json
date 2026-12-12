@@ -1,0 +1,3888 @@
+[
+ {
+  "title": "Brzina svetlosti u materiji",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2023-02-25T20:19:58.635832Z",
+  "updated_utc": "2023-02-25T20:19:58.635832Z",
+  "conversation_uuid": "77a508e6-5848-41ed-86ce-b90c03d0547c",
+  "messages": 12,
+  "message_records": 12,
+  "model": "text-davinci-002-render-sha",
+  "models": [
+   "text-davinci-002-render-sha"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 1,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2023-02-25_brzina-svetlosti-u-materiji.md",
+  "file_json": "chatgpt/raw/2023-02-25_brzina-svetlosti-u-materiji.json",
+  "tags": []
+ },
+ {
+  "title": "Perm. and Permeab. of Space",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2023-04-02T00:56:01.904793Z",
+  "updated_utc": "2023-10-15T14:54:43.035989Z",
+  "conversation_uuid": "5b56e44a-bc6a-41a4-b94d-b47bb1ceaa40",
+  "messages": 108,
+  "message_records": 108,
+  "model": "text-davinci-002-render-sha",
+  "models": [
+   "text-davinci-002-render-sha"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 3,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "en",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2023-04-02_perm-and-permeab-of-space.md",
+  "file_json": "chatgpt/raw/2023-04-02_perm-and-permeab-of-space.json",
+  "tags": []
+ },
+ {
+  "title": "Space: Cosmic Vastness & Exploration",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2023-11-24T13:04:52.380698Z",
+  "updated_utc": "2023-11-24T13:16:59.457411Z",
+  "conversation_uuid": "4d01903a-be23-4a88-a1f4-b022d2d0a3d9",
+  "messages": 12,
+  "message_records": 12,
+  "model": "text-davinci-002-render-sha",
+  "models": [
+   "text-davinci-002-render-sha"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "en",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2023-11-24_space-cosmic-vastness-exploration.md",
+  "file_json": "chatgpt/raw/2023-11-24_space-cosmic-vastness-exploration.json",
+  "tags": []
+ },
+ {
+  "title": "Energy to Heat Water",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2024-11-10T13:24:37.423487Z",
+  "updated_utc": "2024-11-10T13:24:46.761521Z",
+  "conversation_uuid": "6730b415-3f64-800a-be31-404806fecd01",
+  "messages": 2,
+  "message_records": 2,
+  "model": "gpt-4o",
+  "models": [
+   "gpt-4o"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "en",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2024-11-10_energy-to-heat-water.md",
+  "file_json": "chatgpt/raw/2024-11-10_energy-to-heat-water.json",
+  "tags": []
+ },
+ {
+  "title": "Why Liquids Form Spheres",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2024-11-15T22:57:21.378016Z",
+  "updated_utc": "2026-07-21T11:14:16.474102Z",
+  "conversation_uuid": "6737d1d1-22a0-800a-aa3d-3c2faeda4f02",
+  "messages": 2,
+  "message_records": 2,
+  "model": "gpt-4o",
+  "models": [
+   "gpt-4o"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "en",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2024-11-15_why-liquids-form-spheres.md",
+  "file_json": "chatgpt/raw/2024-11-15_why-liquids-form-spheres.json",
+  "tags": []
+ },
+ {
+  "title": "Ako \"epsilon\" (električna permit",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-02-06T11:48:46.220Z",
+  "updated_utc": "2025-03-14T19:55:02.160Z",
+  "conversation_uuid": "08f79210-9725-4b50-a5db-3017e451975c",
+  "messages": 22,
+  "message_records": 22,
+  "branch_messages_omitted": 25,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-V3",
+   "DeepSeek-R1"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje; razgovor je trajao do 2025-03-14",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 5,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "en",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-02-06_ako-epsilon-elektricna-permit.md",
+  "file_json": "deepseek/raw/2025-02-06_ako-epsilon-elektricna-permit.json",
+  "tags": []
+ },
+ {
+  "title": "Foton-foton sudar i efekti",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2025-02-06T11:52:19.675068Z",
+  "updated_utc": "2025-02-06T14:19:48.542958Z",
+  "conversation_uuid": "67a4a273-79f8-800a-94d8-a0bc326bc1f2",
+  "messages": 8,
+  "message_records": 8,
+  "model": "gpt-4o",
+  "models": [
+   "gpt-4o"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2025-02-06_foton-foton-sudar-i-efekti.md",
+  "file_json": "chatgpt/raw/2025-02-06_foton-foton-sudar-i-efekti.json",
+  "tags": []
+ },
+ {
+  "title": "Zdravo DeepSeek,naš razgovor je",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-02-17T10:43:58.473Z",
+  "updated_utc": "2025-06-05T21:35:30.020Z",
+  "conversation_uuid": "d3d23048-afe4-45a0-a1f2-aa62b6afe8b5",
+  "messages": 116,
+  "message_records": 116,
+  "branch_messages_omitted": 60,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-V3",
+   "DeepSeek-R1"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje; razgovor je trajao do 2025-06-05",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 16,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "en",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-02-17_zdravo-deepseek-nas-razgovor-je.md",
+  "file_json": "deepseek/raw/2025-02-17_zdravo-deepseek-nas-razgovor-je.json",
+  "tags": []
+ },
+ {
+  "title": "Quantum Mechanics Derivation of E=hν",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-03-15T17:45:57.274Z",
+  "updated_utc": "2025-03-15T17:47:19.451Z",
+  "conversation_uuid": "9b702490-cce8-4424-964a-b83b4a979b06",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "en",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-03-15_quantum-mechanics-derivation-of-e-h.md",
+  "file_json": "deepseek/raw/2025-03-15_quantum-mechanics-derivation-of-e-h.json",
+  "tags": []
+ },
+ {
+  "title": "Deriving Elliptical Orbit from Lagrangian Mechanics",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-03-30T08:27:37.981Z",
+  "updated_utc": "2025-03-30T08:47:28.488Z",
+  "conversation_uuid": "81b14174-354b-4ac7-b619-9622e4565ffc",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "mathematics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "en",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-03-30_deriving-elliptical-orbit-from-lagrangian-mechanics.md",
+  "file_json": "deepseek/raw/2025-03-30_deriving-elliptical-orbit-from-lagrangian-mechanics.json",
+  "tags": []
+ },
+ {
+  "title": "Derivation of Perihelion Precession Formula",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-03-30T11:44:10.387Z",
+  "updated_utc": "2025-03-30T11:47:34.563Z",
+  "conversation_uuid": "9f969bc8-c3f0-4cb9-a900-0859896a1ed5",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "mathematics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "en",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-03-30_derivation-of-perihelion-precession-formula.md",
+  "file_json": "deepseek/raw/2025-03-30_derivation-of-perihelion-precession-formula.json",
+  "tags": []
+ },
+ {
+  "title": "Droplet Collision and Scalar Field Perturbation",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-03-30T13:14:00.126Z",
+  "updated_utc": "2025-03-30T16:43:34.624Z",
+  "conversation_uuid": "d4e735bf-e8b9-495d-8e8d-65b501de3dd3",
+  "messages": 20,
+  "message_records": 20,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 10,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "en",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-03-30_droplet-collision-and-scalar-field-perturbation.md",
+  "file_json": "deepseek/raw/2025-03-30_droplet-collision-and-scalar-field-perturbation.json",
+  "tags": []
+ },
+ {
+  "title": "Prema zvaničnoj nauci, 70.000 godina evolucije.",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-04-07T22:25:03.097Z",
+  "updated_utc": "2025-04-07T23:49:22.802Z",
+  "conversation_uuid": "8e6893e4-7c73-40a0-920f-9a0ea011cf12",
+  "messages": 12,
+  "message_records": 12,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "ancient-knowledge"
+  ],
+  "thinking_blocks": 6,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-04-07_prema-zvanicnoj-nauci-70-000-godina-evolucije.md",
+  "file_json": "deepseek/raw/2025-04-07_prema-zvanicnoj-nauci-70-000-godina-evolucije.json",
+  "tags": []
+ },
+ {
+  "title": "Derivation of Lagrangian from Action Principle",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-04-19T16:31:44.510Z",
+  "updated_utc": "2025-07-27T13:17:11.688Z",
+  "conversation_uuid": "2903b54a-32b2-468f-a83c-d5f39baf9cfc",
+  "messages": 8,
+  "message_records": 8,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1",
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje; razgovor je trajao do 2025-07-27",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "mathematics"
+  ],
+  "thinking_blocks": 4,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "en",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-04-19_derivation-of-lagrangian-from-action-principle.md",
+  "file_json": "deepseek/raw/2025-04-19_derivation-of-lagrangian-from-action-principle.json",
+  "tags": []
+ },
+ {
+  "title": "Scientists Infer Photon Scattering via Statistics",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-05-11T13:07:48.926Z",
+  "updated_utc": "2025-05-11T13:09:18.294Z",
+  "conversation_uuid": "07cc8c08-9e45-4111-af3c-a0fcf9dff074",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "en",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-05-11_scientists-infer-photon-scattering-via-statistics.md",
+  "file_json": "deepseek/raw/2025-05-11_scientists-infer-photon-scattering-via-statistics.json",
+  "tags": []
+ },
+ {
+  "title": "Derivative of ln(x) Explained Simply",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-05-25T23:50:13.167Z",
+  "updated_utc": "2025-05-25T23:51:44.983Z",
+  "conversation_uuid": "a4ea4216-615e-45cf-a641-16bc0da38245",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "mathematics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "en",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-05-25_derivative-of-ln-x-explained-simply.md",
+  "file_json": "deepseek/raw/2025-05-25_derivative-of-ln-x-explained-simply.json",
+  "tags": []
+ },
+ {
+  "title": "Sve što se dešava sada i vreme",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-05-29T22:07:58.563Z",
+  "updated_utc": "2025-06-05T21:43:10.921Z",
+  "conversation_uuid": "5a186501-619e-4e01-ad09-09228ed2b086",
+  "messages": 22,
+  "message_records": 22,
+  "branch_messages_omitted": 2,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje; razgovor je trajao do 2025-06-05",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 11,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-05-29_sve-sto-se-desava-sada-i-vreme.md",
+  "file_json": "deepseek/raw/2025-05-29_sve-sto-se-desava-sada-i-vreme.json",
+  "tags": []
+ },
+ {
+  "title": "Explore thought experiments",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-06-09T13:44:51.095271Z",
+  "updated_utc": "2025-06-12T17:25:45.140734Z",
+  "conversation_uuid": "f7ac9e6c-4040-4dde-8b74-b747a8cbb9d2",
+  "messages": 22,
+  "message_records": 22,
+  "branch_messages_omitted": 6,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-06-09_explore-thought-experiments.md",
+  "file_json": "claude/raw/2025-06-09_explore-thought-experiments.json",
+  "tags": []
+ },
+ {
+  "title": "Harmonijski oscilator i zakoni prirode",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-06-12T16:53:57.837Z",
+  "updated_utc": "2025-06-12T16:54:40.795Z",
+  "conversation_uuid": "d887a763-a9cb-4bb5-b3c3-04ed5bbf81d4",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-06-12_harmonijski-oscilator-i-zakoni-prirode.md",
+  "file_json": "deepseek/raw/2025-06-12_harmonijski-oscilator-i-zakoni-prirode.json",
+  "tags": []
+ },
+ {
+  "title": "Philosophical Timing of Events",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-06-12T17:49:50.911440Z",
+  "updated_utc": "2025-06-14T20:33:25.827828Z",
+  "conversation_uuid": "03673739-9285-4b8c-ac30-d68bd313fe92",
+  "messages": 32,
+  "message_records": 32,
+  "branch_messages_omitted": 1,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-06-12_philosophical-timing-of-events.md",
+  "file_json": "claude/raw/2025-06-12_philosophical-timing-of-events.json",
+  "tags": []
+ },
+ {
+  "title": "Resuming Interrupted Conversation",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-06-14T20:37:08.138271Z",
+  "updated_utc": "2025-06-14T22:38:05.158924Z",
+  "conversation_uuid": "d904dc90-e685-4730-a086-cf33b70ed711",
+  "messages": 24,
+  "message_records": 24,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-06-14_resuming-interrupted-conversation.md",
+  "file_json": "claude/raw/2025-06-14_resuming-interrupted-conversation.json",
+  "tags": []
+ },
+ {
+  "title": "Duboko filozofsko i fizikalno razmatranje",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-06-14T23:01:12.961Z",
+  "updated_utc": "2025-06-14T23:02:37.795Z",
+  "conversation_uuid": "5eee0c29-46cf-47d8-9b8b-8904d286325c",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-06-14_duboko-filozofsko-i-fizikalno-razmatranje.md",
+  "file_json": "deepseek/raw/2025-06-14_duboko-filozofsko-i-fizikalno-razmatranje.json",
+  "tags": []
+ },
+ {
+  "title": "Theory of Everything Analysis Request",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-06-14T23:32:24.548750Z",
+  "updated_utc": "2025-06-14T23:32:55.889476Z",
+  "conversation_uuid": "07c6472b-becc-48ef-93a1-56355b7f7833",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-06-14_theory-of-everything-analysis-request.md",
+  "file_json": "claude/raw/2025-06-14_theory-of-everything-analysis-request.json",
+  "tags": []
+ },
+ {
+  "title": "Komentar na dokument",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2025-06-16T23:37:28.697020Z",
+  "updated_utc": "2026-02-12T12:39:50.434855Z",
+  "conversation_uuid": "6850aab8-5610-800a-a043-5d99cbdf4f11",
+  "messages": 8,
+  "message_records": 8,
+  "model": "gpt-4o",
+  "models": [
+   "gpt-4o"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2025-06-16_komentar-na-dokument.md",
+  "file_json": "chatgpt/raw/2025-06-16_komentar-na-dokument.json",
+  "tags": []
+ },
+ {
+  "title": "Filozofsko-naučna spekulacija o vremenu i prostoru",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-06-16T23:52:33.236Z",
+  "updated_utc": "2025-06-24T21:01:46.185Z",
+  "conversation_uuid": "290f07be-14c3-4315-862c-91c0eda18fe7",
+  "messages": 6,
+  "message_records": 6,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 3,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-06-16_filozofsko-naucna-spekulacija-o-vremenu-i-prostoru.md",
+  "file_json": "deepseek/raw/2025-06-16_filozofsko-naucna-spekulacija-o-vremenu-i-prostoru.json",
+  "tags": []
+ },
+ {
+  "title": "Physics Manuscript Review",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-06-16T23:53:05.309162Z",
+  "updated_utc": "2025-06-16T23:53:33.032553Z",
+  "conversation_uuid": "cde09a56-9bb0-4562-8be6-7283c2de45e2",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-06-16_physics-manuscript-review.md",
+  "file_json": "claude/raw/2025-06-16_physics-manuscript-review.json",
+  "tags": []
+ },
+ {
+  "title": "Filozofsko-fizikalni model vremena i prostora",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-06-25T22:21:08.963Z",
+  "updated_utc": "2025-06-25T22:23:14.009Z",
+  "conversation_uuid": "fa6cd763-e822-4af8-98d2-8cc3e40ec7e9",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-06-25_filozofsko-fizikalni-model-vremena-i-prostora.md",
+  "file_json": "deepseek/raw/2025-06-25_filozofsko-fizikalni-model-vremena-i-prostora.json",
+  "tags": []
+ },
+ {
+  "title": "Analiza filozofskog eseja",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2025-06-25T22:22:04.085693Z",
+  "updated_utc": "2025-06-25T22:40:07.772401Z",
+  "conversation_uuid": "685c768b-a9c0-800a-ae69-a1c7b6036570",
+  "messages": 2,
+  "message_records": 4,
+  "model": "o4-mini",
+  "models": [
+   "o4-mini"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 2,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2025-06-25_analiza-filozofskog-eseja.md",
+  "file_json": "chatgpt/raw/2025-06-25_analiza-filozofskog-eseja.json",
+  "tags": []
+ },
+ {
+  "title": "Komentar na dokument",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2025-06-30T14:20:53.028572Z",
+  "updated_utc": "2025-06-30T21:40:09.508225Z",
+  "conversation_uuid": "68629d44-d80c-800a-b5c5-d887e4cc08c6",
+  "messages": 6,
+  "message_records": 6,
+  "model": "gpt-4o",
+  "models": [
+   "gpt-4o"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2025-06-30_komentar-na-dokument.md",
+  "file_json": "chatgpt/raw/2025-06-30_komentar-na-dokument.json",
+  "tags": []
+ },
+ {
+  "title": "Analiza i kritika teorije svega (TOE)",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-06-30T14:21:35.647Z",
+  "updated_utc": "2025-06-30T14:24:12.369Z",
+  "conversation_uuid": "817247ae-de0c-4888-a34f-4c65921f6f61",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-06-30_analiza-i-kritika-teorije-svega-toe.md",
+  "file_json": "deepseek/raw/2025-06-30_analiza-i-kritika-teorije-svega-toe.json",
+  "tags": []
+ },
+ {
+  "title": "Filozofski i naučni pristup osnovama stvarnosti",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-01T22:47:42.703Z",
+  "updated_utc": "2025-07-01T23:40:33.024Z",
+  "conversation_uuid": "2c341e28-eaf6-4197-bf91-627ee833f606",
+  "messages": 4,
+  "message_records": 4,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 2,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-07-01_filozofski-i-naucni-pristup-osnovama-stvarnosti.md",
+  "file_json": "deepseek/raw/2025-07-01_filozofski-i-naucni-pristup-osnovama-stvarnosti.json",
+  "tags": []
+ },
+ {
+  "title": "Komentar na tekst",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2025-07-01T22:59:44.143509Z",
+  "updated_utc": "2025-07-01T23:21:22.386057Z",
+  "conversation_uuid": "6864685f-df0c-800a-8a2e-0112cae0c57b",
+  "messages": 4,
+  "message_records": 4,
+  "model": "gpt-4o",
+  "models": [
+   "gpt-4o"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2025-07-01_komentar-na-tekst.md",
+  "file_json": "chatgpt/raw/2025-07-01_komentar-na-tekst.json",
+  "tags": []
+ },
+ {
+  "title": "Analiza filozofskih osnova",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2025-07-02T21:27:56.235903Z",
+  "updated_utc": "2026-02-12T12:37:14.608428Z",
+  "conversation_uuid": "6865a45b-fdd0-800a-a2cf-862119197757",
+  "messages": 2,
+  "message_records": 2,
+  "model": "gpt-4o",
+  "models": [
+   "gpt-4o"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2025-07-02_analiza-filozofskih-osnova.md",
+  "file_json": "chatgpt/raw/2025-07-02_analiza-filozofskih-osnova.json",
+  "tags": []
+ },
+ {
+  "title": "Analiza fundamentalnih osnova postojanja",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-02T21:28:13.613Z",
+  "updated_utc": "2025-07-02T21:30:11.003Z",
+  "conversation_uuid": "3166debf-105d-4be0-85eb-56cf3f7d99e3",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-07-02_analiza-fundamentalnih-osnova-postojanja.md",
+  "file_json": "deepseek/raw/2025-07-02_analiza-fundamentalnih-osnova-postojanja.json",
+  "tags": []
+ },
+ {
+  "title": "Filozofski model fundamentalnih osnova postojanja",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-04T20:58:25.013Z",
+  "updated_utc": "2025-07-04T21:00:06.382Z",
+  "conversation_uuid": "ddc14b91-4e54-4966-8c89-b196b70fc9cb",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-07-04_filozofski-model-fundamentalnih-osnova-postojanja.md",
+  "file_json": "deepseek/raw/2025-07-04_filozofski-model-fundamentalnih-osnova-postojanja.json",
+  "tags": []
+ },
+ {
+  "title": "Tekst za pregled",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-07-04T21:37:43.909778Z",
+  "updated_utc": "2025-07-04T21:38:10.674484Z",
+  "conversation_uuid": "c8ebc184-da9d-496e-bbcd-5884fedb0e0d",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-07-04_tekst-za-pregled.md",
+  "file_json": "claude/raw/2025-07-04_tekst-za-pregled.json",
+  "tags": []
+ },
+ {
+  "title": "Deca i nauka: kritika i ispravak paradigmi",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-06T11:51:40.580Z",
+  "updated_utc": "2025-07-06T11:53:21.665Z",
+  "conversation_uuid": "6cb197ed-5af6-4fdb-ab8e-7e12f918508e",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-07-06_deca-i-nauka-kritika-i-ispravak-paradigmi.md",
+  "file_json": "deepseek/raw/2025-07-06_deca-i-nauka-kritika-i-ispravak-paradigmi.json",
+  "tags": []
+ },
+ {
+  "title": "Philosophical Perspectives on Understanding",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-07-10T21:59:22.853600Z",
+  "updated_utc": "2025-07-10T22:00:01.204495Z",
+  "conversation_uuid": "c1452118-d3dd-464c-846a-8495c28205a7",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-07-10_philosophical-perspectives-on-understanding.md",
+  "file_json": "claude/raw/2025-07-10_philosophical-perspectives-on-understanding.json",
+  "tags": []
+ },
+ {
+  "title": "Dečje poimanje vremena i kritika nauke",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-10T22:00:13.574Z",
+  "updated_utc": "2025-07-10T22:24:44.543Z",
+  "conversation_uuid": "5cb4ebc1-bbc2-4ff6-84f8-f05579cfba4a",
+  "messages": 4,
+  "message_records": 4,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 2,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-07-10_decje-poimanje-vremena-i-kritika-nauke.md",
+  "file_json": "deepseek/raw/2025-07-10_decje-poimanje-vremena-i-kritika-nauke.json",
+  "tags": []
+ },
+ {
+  "title": "Analiza i komentar naučnog rada",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-12T20:54:25.520Z",
+  "updated_utc": "2025-08-23T16:19:00.413Z",
+  "conversation_uuid": "5f96afec-4283-4bdd-a82b-143c81c4144c",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje; razgovor je trajao do 2025-08-23",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-07-12_analiza-i-komentar-naucnog-rada.md",
+  "file_json": "deepseek/raw/2025-07-12_analiza-i-komentar-naucnog-rada.json",
+  "tags": []
+ },
+ {
+  "title": "Komentar na tekst",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2025-07-12T22:12:50.520424Z",
+  "updated_utc": "2026-02-14T17:26:26.092111Z",
+  "conversation_uuid": "6872dde2-624c-800a-896a-32e3fb06bf42",
+  "messages": 6,
+  "message_records": 6,
+  "model": "gpt-4o",
+  "models": [
+   "gpt-4o"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2025-07-12_komentar-na-tekst.md",
+  "file_json": "chatgpt/raw/2025-07-12_komentar-na-tekst.json",
+  "tags": []
+ },
+ {
+  "title": "Razvoj teorije fundamentalne realnosti",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-12T22:40:08.331Z",
+  "updated_utc": "2025-07-12T22:42:01.475Z",
+  "conversation_uuid": "6bb6b4e1-54b7-4325-b6cc-581577befc7e",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-07-12_razvoj-teorije-fundamentalne-realnosti.md",
+  "file_json": "deepseek/raw/2025-07-12_razvoj-teorije-fundamentalne-realnosti.json",
+  "tags": []
+ },
+ {
+  "title": "Analiza fundamentalnih fenomena postojanja",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-13T15:26:04.423Z",
+  "updated_utc": "2025-07-13T15:27:00.919Z",
+  "conversation_uuid": "2ca91575-79c5-43b0-b9f5-08419142d1a3",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-V3-0324"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-07-13_analiza-fundamentalnih-fenomena-postojanja.md",
+  "file_json": "deepseek/raw/2025-07-13_analiza-fundamentalnih-fenomena-postojanja.json",
+  "tags": []
+ },
+ {
+  "title": "Analiza dokumenta i komentar",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2025-07-13T15:33:18.733933Z",
+  "updated_utc": "2025-07-13T15:37:01.864766Z",
+  "conversation_uuid": "6873d1be-76f4-800a-a1ac-b437911c0eee",
+  "messages": 2,
+  "message_records": 2,
+  "model": "gpt-4o",
+  "models": [
+   "gpt-4o"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2025-07-13_analiza-dokumenta-i-komentar.md",
+  "file_json": "chatgpt/raw/2025-07-13_analiza-dokumenta-i-komentar.json",
+  "tags": []
+ },
+ {
+  "title": "Higgs Boson Detection Details",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2025-07-13T16:19:59.582388Z",
+  "updated_utc": "2025-07-13T16:51:34.290771Z",
+  "conversation_uuid": "6873dcaf-6b5c-800a-825d-2301adfdc170",
+  "messages": 10,
+  "message_records": 10,
+  "model": "gpt-4o",
+  "models": [
+   "gpt-4o"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "en",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2025-07-13_higgs-boson-detection-details.md",
+  "file_json": "chatgpt/raw/2025-07-13_higgs-boson-detection-details.json",
+  "tags": []
+ },
+ {
+  "title": "Analiza fundamentalnih fenomena postojanja",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-20T19:19:27.772Z",
+  "updated_utc": "2025-07-20T19:20:54.326Z",
+  "conversation_uuid": "be2cb2ab-c3c3-45ec-af2d-82f25a342aa1",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-V3-0324"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-07-20_analiza-fundamentalnih-fenomena-postojanja.md",
+  "file_json": "deepseek/raw/2025-07-20_analiza-fundamentalnih-fenomena-postojanja.json",
+  "tags": []
+ },
+ {
+  "title": "Analiza fundamentalnih fenomena i modela",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-20T19:25:48.893Z",
+  "updated_utc": "2025-07-20T19:28:41.234Z",
+  "conversation_uuid": "ab2df502-816a-4b96-b3f9-4930b9c9df3e",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-07-20_analiza-fundamentalnih-fenomena-i-modela.md",
+  "file_json": "deepseek/raw/2025-07-20_analiza-fundamentalnih-fenomena-i-modela.json",
+  "tags": []
+ },
+ {
+  "title": "Resetovanje i prosvetljenje kroz detinjstvo",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-20T19:37:51.923Z",
+  "updated_utc": "2026-09-21T23:26:44.905Z",
+  "conversation_uuid": "730d1d35-b073-4a7d-ac19-a000f2be1543",
+  "messages": 46,
+  "message_records": 46,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528",
+   "DeepSeek-V4, Pro ili Flash (sa razmišljanjem)"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje; razgovor je trajao do 2026-09-21",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "ancient-knowledge"
+  ],
+  "thinking_blocks": 23,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [
+   {
+    "file": "deepseek/assets/2025-07-20_resetovanje-i-prosvetljenje-kroz-detinjstvo_01.png",
+    "title": "comparison1.png",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "deepseek/assets/2025-07-20_resetovanje-i-prosvetljenje-kroz-detinjstvo_02.png",
+    "title": "comparison2.png",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "deepseek/assets/2025-07-20_resetovanje-i-prosvetljenje-kroz-detinjstvo_03.png",
+    "title": "galaksije.png",
+    "provenance": "author-uploaded"
+   }
+  ],
+  "file_md": "deepseek/conversations/2025-07-20_resetovanje-i-prosvetljenje-kroz-detinjstvo.md",
+  "file_json": "deepseek/raw/2025-07-20_resetovanje-i-prosvetljenje-kroz-detinjstvo.json",
+  "tags": []
+ },
+ {
+  "title": "Tekst o postojanju",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2025-07-21T07:05:46.527364Z",
+  "updated_utc": "2026-10-11T17:14:10.104696Z",
+  "conversation_uuid": "687de6ca-2c64-800a-b22b-416815707b73",
+  "messages": 46,
+  "message_records": 46,
+  "model": "gpt-4o",
+  "models": [
+   "gpt-4o"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics",
+   "ancient-knowledge"
+  ],
+  "branch_messages_omitted": 2,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2025-07-21_tekst-o-postojanju.md",
+  "file_json": "chatgpt/raw/2025-07-21_tekst-o-postojanju.json",
+  "tags": []
+ },
+ {
+  "title": "Five Fundamental Phenomena Theory",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-07-22T09:20:41.909941Z",
+  "updated_utc": "2025-07-22T09:29:26.021900Z",
+  "conversation_uuid": "c86eded6-46f4-4fb7-8279-7de3c134608a",
+  "messages": 22,
+  "message_records": 22,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-07-22_five-fundamental-phenomena-theory.md",
+  "file_json": "claude/raw/2025-07-22_five-fundamental-phenomena-theory.json",
+  "tags": []
+ },
+ {
+  "title": "Hajde da razmotrimo kretanje s...",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-07-22T09:38:51.869596Z",
+  "updated_utc": "2025-07-22T09:50:51.518125Z",
+  "conversation_uuid": "ab4226af-b50c-4dc1-b2b1-0807f074c6d1",
+  "messages": 20,
+  "message_records": 20,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-07-22_hajde-da-razmotrimo-kretanje-s.md",
+  "file_json": "claude/raw/2025-07-22_hajde-da-razmotrimo-kretanje-s.json",
+  "tags": []
+ },
+ {
+  "title": "Light Deflection in Gravitational Field",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-07-22T09:56:23.307159Z",
+  "updated_utc": "2025-07-26T01:07:25.069338Z",
+  "conversation_uuid": "5428c004-eae0-4933-86ad-92fc4861f258",
+  "messages": 12,
+  "message_records": 12,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-07-22_light-deflection-in-gravitational-field.md",
+  "file_json": "claude/raw/2025-07-22_light-deflection-in-gravitational-field.json",
+  "tags": []
+ },
+ {
+  "title": "Challenging Physics Paradigms",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-07-22T19:16:16.640038Z",
+  "updated_utc": "2025-07-22T19:30:08.696541Z",
+  "conversation_uuid": "2659bb29-831e-45c6-9fa7-4375fc4f81bc",
+  "messages": 4,
+  "message_records": 4,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-07-22_challenging-physics-paradigms.md",
+  "file_json": "claude/raw/2025-07-22_challenging-physics-paradigms.json",
+  "tags": []
+ },
+ {
+  "title": "Validnost teorije postojanja",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2025-07-22T19:17:42.567799Z",
+  "updated_utc": "2025-09-21T18:46:25.086237Z",
+  "conversation_uuid": "687fe3d6-5764-800a-8950-c3e01fa88395",
+  "messages": 2,
+  "message_records": 2,
+  "model": "gpt-4o",
+  "models": [
+   "gpt-4o"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2025-07-22_validnost-teorije-postojanja.md",
+  "file_json": "chatgpt/raw/2025-07-22_validnost-teorije-postojanja.json",
+  "tags": []
+ },
+ {
+  "title": "Izvođenje Maxwellove valne jednadžbe",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-07-26T01:25:53.851Z",
+  "updated_utc": "2025-07-27T12:32:02.642Z",
+  "conversation_uuid": "ae4cbabe-7507-460d-9c59-d3f994ea536f",
+  "messages": 8,
+  "message_records": 8,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-R1-0528"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 4,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-07-26_izvodjenje-maxwellove-valne-jednadzbe.md",
+  "file_json": "deepseek/raw/2025-07-26_izvodjenje-maxwellove-valne-jednadzbe.json",
+  "tags": []
+ },
+ {
+  "title": "Gravitaciono skretanje fotona",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2025-08-13T09:25:44.437078Z",
+  "updated_utc": "2026-07-21T18:25:38.139565Z",
+  "conversation_uuid": "689c5990-c36c-8327-95c2-6bf16661322a",
+  "messages": 234,
+  "message_records": 270,
+  "model": "multiple",
+  "models": [
+   "gpt-5-thinking",
+   "gpt-5"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 1,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 36,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2025-08-13_gravitaciono-skretanje-fotona.md",
+  "file_json": "chatgpt/raw/2025-08-13_gravitaciono-skretanje-fotona.json",
+  "tags": []
+ },
+ {
+  "title": "Miliki i neodređenost: razgovor o zakonu",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-08-23T16:33:18.404Z",
+  "updated_utc": "2025-08-23T16:34:44.415Z",
+  "conversation_uuid": "061d9d34-68d5-418f-9174-156f5a1161c7",
+  "messages": 4,
+  "message_records": 4,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-V3.1 (sa razmišljanjem)"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 2,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-08-23_miliki-i-neodredjenost-razgovor-o-zakonu.md",
+  "file_json": "deepseek/raw/2025-08-23_miliki-i-neodredjenost-razgovor-o-zakonu.json",
+  "tags": []
+ },
+ {
+  "title": "Analiza anihilacije fotona",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2025-08-30T13:39:24.262929Z",
+  "updated_utc": "2025-10-24T11:16:50.127573Z",
+  "conversation_uuid": "68b2fe40-f868-8330-ba0f-d88abfc25991",
+  "messages": 53,
+  "message_records": 82,
+  "model": "multiple",
+  "models": [
+   "gpt-5",
+   "gpt-5-thinking"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 3,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 29,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2025-08-30_analiza-anihilacije-fotona.md",
+  "file_json": "chatgpt/raw/2025-08-30_analiza-anihilacije-fotona.json",
+  "tags": []
+ },
+ {
+  "title": "Interpretacija Drveta života",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2025-09-12T17:21:46.956467Z",
+  "updated_utc": "2026-04-02T20:01:07.868878Z",
+  "conversation_uuid": "68c45699-9f4c-8328-b377-1c1c3b7d0a5d",
+  "messages": 67,
+  "message_records": 152,
+  "model": "gpt-5-thinking",
+  "models": [
+   "gpt-5-thinking"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics",
+   "ancient-knowledge"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 85,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2025-09-12_interpretacija-drveta-zivota.md",
+  "file_json": "chatgpt/raw/2025-09-12_interpretacija-drveta-zivota.json",
+  "tags": []
+ },
+ {
+  "title": "Jevrejski pogled na paradokse",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2025-09-14T16:09:43.640132Z",
+  "updated_utc": "2025-09-15T15:51:41.881653Z",
+  "conversation_uuid": "68c6e891-52ac-8320-adb1-0712adf24d4a",
+  "messages": 18,
+  "message_records": 45,
+  "model": "gpt-5-thinking",
+  "models": [
+   "gpt-5-thinking"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "ancient-knowledge",
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 27,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2025-09-14_jevrejski-pogled-na-paradokse.md",
+  "file_json": "chatgpt/raw/2025-09-14_jevrejski-pogled-na-paradokse.json",
+  "tags": []
+ },
+ {
+  "title": "Juxtaposition šeme prikaz",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2025-09-14T17:42:11.017124Z",
+  "updated_utc": "2025-09-14T18:12:31.739181Z",
+  "conversation_uuid": "68c6fdeb-0670-8333-b564-6d5369818bba",
+  "messages": 8,
+  "message_records": 20,
+  "model": "gpt-5-thinking",
+  "models": [
+   "gpt-5-thinking"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 12,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2025-09-14_juxtaposition-seme-prikaz.md",
+  "file_json": "chatgpt/raw/2025-09-14_juxtaposition-seme-prikaz.json",
+  "tags": []
+ },
+ {
+  "title": "Time perception in young children",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-09-21T13:26:43.611957Z",
+  "updated_utc": "2026-05-27T15:21:14.689180Z",
+  "conversation_uuid": "22e7b371-7dde-47e3-b27e-bea8802ee973",
+  "messages": 162,
+  "message_records": 162,
+  "branch_messages_omitted": 4,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.1",
+   "Claude Sonnet 4"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži; razgovor je trajao do 2026-05-27, pa se model mogao menjati tokom razgovora",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-09-21_time-perception-in-young-children.md",
+  "file_json": "claude/raw/2025-09-21_time-perception-in-young-children.json",
+  "tags": []
+ },
+ {
+  "title": "Proizvod konstanti",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2025-10-14T18:59:45.128850Z",
+  "updated_utc": "2025-10-14T19:02:47.455139Z",
+  "conversation_uuid": "68ee9d72-e49c-832c-9f92-e90e0cbaed78",
+  "messages": 4,
+  "message_records": 4,
+  "model": "gpt-5",
+  "models": [
+   "gpt-5"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2025-10-14_proizvod-konstanti.md",
+  "file_json": "chatgpt/raw/2025-10-14_proizvod-konstanti.json",
+  "tags": []
+ },
+ {
+  "title": "Izvođenje konstanti iz matematike",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2025-10-22T10:57:31.764843Z",
+  "updated_utc": "2025-10-22T12:11:01.942471Z",
+  "conversation_uuid": "68f8b7d8-4444-8333-9115-4d58b52ea203",
+  "messages": 10,
+  "message_records": 15,
+  "model": "multiple",
+  "models": [
+   "gpt-5",
+   "gpt-5-thinking"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 5,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2025-10-22_izvodjenje-konstanti-iz-matematike.md",
+  "file_json": "chatgpt/raw/2025-10-22_izvodjenje-konstanti-iz-matematike.json",
+  "tags": []
+ },
+ {
+  "title": "Crveni pomak u CMB",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2025-10-22T12:18:16.717354Z",
+  "updated_utc": "2025-10-22T12:34:01.764967Z",
+  "conversation_uuid": "68f8cb31-e830-8327-ade4-eb08c0ba6a45",
+  "messages": 8,
+  "message_records": 11,
+  "model": "multiple",
+  "models": [
+   "gpt-5",
+   "gpt-5-thinking"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 3,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2025-10-22_crveni-pomak-u-cmb.md",
+  "file_json": "chatgpt/raw/2025-10-22_crveni-pomak-u-cmb.json",
+  "tags": []
+ },
+ {
+  "title": "Proton vs elektron dijametar",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2025-10-22T13:28:16.697265Z",
+  "updated_utc": "2025-10-22T13:31:16.423386Z",
+  "conversation_uuid": "68f8dbe2-cdd4-8328-961c-336b63fde32b",
+  "messages": 4,
+  "message_records": 4,
+  "model": "gpt-5",
+  "models": [
+   "gpt-5"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2025-10-22_proton-vs-elektron-dijametar.md",
+  "file_json": "chatgpt/raw/2025-10-22_proton-vs-elektron-dijametar.json",
+  "tags": []
+ },
+ {
+  "title": "Conversation recap request",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2025-10-24T12:49:10.592197Z",
+  "updated_utc": "2026-02-24T13:48:39.933778Z",
+  "conversation_uuid": "e354dee0-bdc7-45c9-8049-5f83e025883b",
+  "messages": 52,
+  "message_records": 52,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.1",
+   "Claude Sonnet 4.5"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži; razgovor je trajao do 2026-02-24, pa se model mogao menjati tokom razgovora",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2025-10-24_conversation-recap-request.md",
+  "file_json": "claude/raw/2025-10-24_conversation-recap-request.json",
+  "tags": []
+ },
+ {
+  "title": "Ponovno spajanje i diskusija o fizici",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2025-10-26T08:52:08.797Z",
+  "updated_utc": "2026-02-15T18:12:33.345Z",
+  "conversation_uuid": "6ccec8d5-1ce6-44f5-8a6a-8262b6270709",
+  "messages": 150,
+  "message_records": 150,
+  "branch_messages_omitted": 5,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-V3.2-Exp (sa razmišljanjem)",
+   "DeepSeek-V3.2-Exp (bez razmišljanja)",
+   "DeepSeek-V3.2 (sa razmišljanjem)"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje; razgovor je trajao do 2026-02-15",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 65,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2025-10-26_ponovno-spajanje-i-diskusija-o-fizici.md",
+  "file_json": "deepseek/raw/2025-10-26_ponovno-spajanje-i-diskusija-o-fizici.json",
+  "tags": []
+ },
+ {
+  "title": "Precesija Merkurove orbite",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2026-01-18T02:06:02.345138Z",
+  "updated_utc": "2026-04-26T22:01:03.926867Z",
+  "conversation_uuid": "696c4009-43ec-8326-9055-83f7c83fcad7",
+  "messages": 2,
+  "message_records": 2,
+  "model": "gpt-5-2",
+  "models": [
+   "gpt-5-2"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "en",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2026-01-18_precesija-merkurove-orbite.md",
+  "file_json": "chatgpt/raw/2026-01-18_precesija-merkurove-orbite.json",
+  "tags": []
+ },
+ {
+  "title": "QED model naelektrisanja i singularitet",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2026-01-22T10:00:01.476Z",
+  "updated_utc": "2026-01-22T10:01:02.969Z",
+  "conversation_uuid": "2d5b6f45-0fae-4341-83da-4ddfea47b02e",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-V3.2 (sa razmišljanjem)"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2026-01-22_qed-model-naelektrisanja-i-singularitet.md",
+  "file_json": "deepseek/raw/2026-01-22_qed-model-naelektrisanja-i-singularitet.json",
+  "tags": []
+ },
+ {
+  "title": "QED model naelektrisanja i singularitet",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-01-22T10:11:02.071830Z",
+  "updated_utc": "2026-07-08T12:26:25.319007Z",
+  "conversation_uuid": "234c93b8-2f2b-49b6-8093-d56f39c206e6",
+  "messages": 24,
+  "message_records": 24,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.5",
+   "Claude Sonnet 4.5"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži; razgovor je trajao do 2026-07-08, pa se model mogao menjati tokom razgovora",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-01-22_qed-model-naelektrisanja-i-singularitet.md",
+  "file_json": "claude/raw/2026-01-22_qed-model-naelektrisanja-i-singularitet.json",
+  "tags": []
+ },
+ {
+  "title": "Gamma-gamma procesi",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2026-01-29T12:24:14.162862Z",
+  "updated_utc": "2026-01-29T17:46:46.467324Z",
+  "conversation_uuid": "697b50f2-3ae4-832e-b9b4-2ab3edaf024a",
+  "messages": 34,
+  "message_records": 91,
+  "model": "multiple",
+  "models": [
+   "gpt-5-2",
+   "gpt-5-2-thinking"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 57,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2026-01-29_gamma-gamma-procesi.md",
+  "file_json": "chatgpt/raw/2026-01-29_gamma-gamma-procesi.json",
+  "tags": []
+ },
+ {
+  "title": "Gamma-gamma procesi",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2026-02-03T13:19:15.008197Z",
+  "updated_utc": "2026-02-04T22:02:00.929092Z",
+  "conversation_uuid": "6981f5cf-2b0c-8395-a127-44f47ea1008e",
+  "messages": 66,
+  "message_records": 131,
+  "model": "multiple",
+  "models": [
+   "gpt-5-2",
+   "gpt-5-2-thinking"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 1,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 65,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2026-02-03_gamma-gamma-procesi.md",
+  "file_json": "chatgpt/raw/2026-02-03_gamma-gamma-procesi.json",
+  "tags": []
+ },
+ {
+  "title": "Pregled godine uz ChatGPT",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2026-02-05T19:42:45.000995Z",
+  "updated_utc": "2026-02-15T19:08:35.976656Z",
+  "conversation_uuid": "6984f2b4-10a4-8395-8acb-683586e4f756",
+  "messages": 28,
+  "message_records": 28,
+  "model": "gpt-5-2",
+  "models": [
+   "gpt-5-2"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2026-02-05_pregled-godine-uz-chatgpt.md",
+  "file_json": "chatgpt/raw/2026-02-05_pregled-godine-uz-chatgpt.json",
+  "tags": []
+ },
+ {
+  "title": "Kevendiš i merenje gravitacione konstante",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-04-05T12:00:03.627931Z",
+  "updated_utc": "2026-04-13T11:44:16.086697Z",
+  "conversation_uuid": "873a6c85-5be8-46bc-a5b7-d5df7665c29d",
+  "messages": 74,
+  "message_records": 74,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.6",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-04-05_kevendis-i-merenje-gravitacione-konstante.md",
+  "file_json": "claude/raw/2026-04-05_kevendis-i-merenje-gravitacione-konstante.json",
+  "tags": []
+ },
+ {
+  "title": "Pristup kameri laptopa",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-04-06T16:31:22.893207Z",
+  "updated_utc": "2026-04-10T22:37:06.869339Z",
+  "conversation_uuid": "16a0eeee-4884-46c1-bc97-1ce2819ed14c",
+  "messages": 20,
+  "message_records": 20,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.6",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "ancient-knowledge"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-04-06_pristup-kameri-laptopa.md",
+  "file_json": "claude/raw/2026-04-06_pristup-kameri-laptopa.json",
+  "tags": []
+ },
+ {
+  "title": "Istorija merenja vremena kroz uređaje",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-04-11T11:41:06.119653Z",
+  "updated_utc": "2026-04-11T11:56:47.720021Z",
+  "conversation_uuid": "824bef66-ac88-441d-935e-ca6978b5ff46",
+  "messages": 4,
+  "message_records": 4,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.6",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "ancient-knowledge"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-04-11_istorija-merenja-vremena-kroz-uredjaje.md",
+  "file_json": "claude/raw/2026-04-11_istorija-merenja-vremena-kroz-uredjaje.json",
+  "tags": []
+ },
+ {
+  "title": "Definicija izvoda funkcije",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-04-14T13:35:59.158575Z",
+  "updated_utc": "2026-04-22T21:18:07.640863Z",
+  "conversation_uuid": "d720449f-3a64-4814-84d2-c7fa550ea04d",
+  "messages": 188,
+  "message_records": 188,
+  "branch_messages_omitted": 2,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.6",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "mathematics",
+   "ancient-knowledge"
+  ],
+  "thinking_blocks": 25,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-04-14_definicija-izvoda-funkcije.md",
+  "file_json": "claude/raw/2026-04-14_definicija-izvoda-funkcije.json",
+  "tags": []
+ },
+ {
+  "title": "Thompson-Lampardov kondenzator",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-04-16T09:44:17.917095Z",
+  "updated_utc": "2026-04-16T15:20:20.030315Z",
+  "conversation_uuid": "e54483b7-e979-4dfb-93af-5f03af9a162a",
+  "messages": 28,
+  "message_records": 28,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.7",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 21,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-04-16_thompson-lampardov-kondenzator.md",
+  "file_json": "claude/raw/2026-04-16_thompson-lampardov-kondenzator.json",
+  "tags": []
+ },
+ {
+  "title": "Zaglavljena chat sesija zbog velikog PDF-a",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-04-20T11:05:32.821468Z",
+  "updated_utc": "2026-04-20T13:34:48.567151Z",
+  "conversation_uuid": "b7d8f3f6-eb67-45fa-8080-97b34aaa16ca",
+  "messages": 16,
+  "message_records": 16,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.7",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 13,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-04-20_zaglavljena-chat-sesija-zbog-velikog-pdf-a.md",
+  "file_json": "claude/raw/2026-04-20_zaglavljena-chat-sesija-zbog-velikog-pdf-a.json",
+  "tags": []
+ },
+ {
+  "title": "Određivanje vrednosti μ",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-04-23T10:47:01.083747Z",
+  "updated_utc": "2026-04-24T10:13:07.460857Z",
+  "conversation_uuid": "9840e507-4367-4323-a69d-24d9a9586a8c",
+  "messages": 34,
+  "message_records": 34,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.7",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "ancient-knowledge"
+  ],
+  "thinking_blocks": 21,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-04-23_odredjivanje-vrednosti-mu.md",
+  "file_json": "claude/raw/2026-04-23_odredjivanje-vrednosti-mu.json",
+  "tags": []
+ },
+ {
+  "title": "Fokusirani chat za specifičnu temu",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-04-28T12:28:17.264168Z",
+  "updated_utc": "2026-06-18T16:36:50.039554Z",
+  "conversation_uuid": "c456b267-cf7e-42dd-8ffb-1e965dd9cac2",
+  "messages": 120,
+  "message_records": 120,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.7",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži; razgovor je trajao do 2026-06-18, pa se model mogao menjati tokom razgovora",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 31,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-04-28_fokusirani-chat-za-specificnu-temu.md",
+  "file_json": "claude/raw/2026-04-28_fokusirani-chat-za-specificnu-temu.json",
+  "tags": []
+ },
+ {
+  "title": "Osnovni fizički fenomeni postojanja",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-05-01T13:41:47.010934Z",
+  "updated_utc": "2026-05-01T13:42:16.770038Z",
+  "conversation_uuid": "2213ee4d-5f3a-447d-a378-977c7e8b086a",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.7",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 1,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-05-01_osnovni-fizicki-fenomeni-postojanja.md",
+  "file_json": "claude/raw/2026-05-01_osnovni-fizicki-fenomeni-postojanja.json",
+  "tags": []
+ },
+ {
+  "title": "Merenje dielektrične konstante piezo-elementima",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-05-04T07:21:21.538524Z",
+  "updated_utc": "2026-05-04T07:30:39.022469Z",
+  "conversation_uuid": "e4ec1b71-3032-4b0c-b974-f158957dbe42",
+  "messages": 4,
+  "message_records": 4,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.7",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 2,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-05-04_merenje-dielektricne-konstante-piezo-elementima.md",
+  "file_json": "claude/raw/2026-05-04_merenje-dielektricne-konstante-piezo-elementima.json",
+  "tags": []
+ },
+ {
+  "title": "Komentarisanje prethodnog teksta",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-05-08T13:37:03.105444Z",
+  "updated_utc": "2026-05-09T00:15:19.298843Z",
+  "conversation_uuid": "4112aa6c-1dc8-4ff7-aab3-47dbbc734d64",
+  "messages": 30,
+  "message_records": 30,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.7",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 15,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-05-08_komentarisanje-prethodnog-teksta.md",
+  "file_json": "claude/raw/2026-05-08_komentarisanje-prethodnog-teksta.json",
+  "tags": []
+ },
+ {
+  "title": "Formatiranje i teorija postojanja",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2026-05-18T21:25:11.442721Z",
+  "updated_utc": "2026-05-21T00:08:30.081195Z",
+  "conversation_uuid": "6a0b831f-ac28-83eb-ad81-19dac8ea3b72",
+  "messages": 18,
+  "message_records": 49,
+  "model": "gpt-5-5-thinking",
+  "models": [
+   "gpt-5-5-thinking"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 31,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [
+   {
+    "file": "chatgpt/assets/2026-05-18_formatiranje-i-teorija-postojanja_01.docx",
+    "title": "UvodZaMojuTeoriju_ispravljeno_v2.docx",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "chatgpt/assets/2026-05-18_formatiranje-i-teorija-postojanja_02.docx",
+    "title": "UvodZaMojuTeoriju.docx",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "chatgpt/assets/2026-05-18_formatiranje-i-teorija-postojanja_03.docx",
+    "title": "UvodZaMojuTeoriju_MAIN.docx",
+    "provenance": "author-uploaded"
+   }
+  ],
+  "file_md": "chatgpt/conversations/2026-05-18_formatiranje-i-teorija-postojanja.md",
+  "file_json": "chatgpt/raw/2026-05-18_formatiranje-i-teorija-postojanja.json",
+  "tags": []
+ },
+ {
+  "title": "Analiza dokumenta sa prekoračenjem limita",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-05-20T16:39:17.398172Z",
+  "updated_utc": "2026-05-20T17:04:08.389555Z",
+  "conversation_uuid": "839bd89a-c1fd-4abe-90f1-125f6631d016",
+  "messages": 4,
+  "message_records": 4,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.7",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 10,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-05-20_analiza-dokumenta-sa-prekoracenjem-limita.md",
+  "file_json": "claude/raw/2026-05-20_analiza-dokumenta-sa-prekoracenjem-limita.json",
+  "tags": []
+ },
+ {
+  "title": "Gausova raspodela i energija vrtologa",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-05-23T12:30:48.208227Z",
+  "updated_utc": "2026-05-23T20:57:57.705084Z",
+  "conversation_uuid": "91943b40-f1e0-410a-9486-44c8026c8fdc",
+  "messages": 48,
+  "message_records": 48,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.7",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "mathematics"
+  ],
+  "thinking_blocks": 16,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-05-23_gausova-raspodela-i-energija-vrtologa.md",
+  "file_json": "claude/raw/2026-05-23_gausova-raspodela-i-energija-vrtologa.json",
+  "tags": []
+ },
+ {
+  "title": "Brzina u gravitacionom polju",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2026-05-23T16:42:39.305815Z",
+  "updated_utc": "2026-05-23T16:43:10.067860Z",
+  "conversation_uuid": "6a11d88c-d9f4-83eb-a221-b9aaae644bc5",
+  "messages": 3,
+  "message_records": 5,
+  "model": "gpt-5-5-thinking",
+  "models": [
+   "gpt-5-5-thinking"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 2,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [
+   {
+    "file": "chatgpt/assets/2026-05-23_brzina-u-gravitacionom-polju_01.docx",
+    "title": "UvodZaMojuTeoriju_MAIN_precisceno.docx",
+    "provenance": "unknown"
+   }
+  ],
+  "file_md": "chatgpt/conversations/2026-05-23_brzina-u-gravitacionom-polju.md",
+  "file_json": "chatgpt/raw/2026-05-23_brzina-u-gravitacionom-polju.json",
+  "tags": []
+ },
+ {
+  "title": "Integral sa eksponencijalnom permitivnošću",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-05-30T16:20:25.361302Z",
+  "updated_utc": "2026-07-13T16:59:59.100115Z",
+  "conversation_uuid": "b96d6312-3e58-4873-8185-4117b80602f4",
+  "messages": 64,
+  "message_records": 64,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.8",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži; razgovor je trajao do 2026-07-13, pa se model mogao menjati tokom razgovora",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "mathematics"
+  ],
+  "thinking_blocks": 54,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-05-30_integral-sa-eksponencijalnom-permitivnoscu.md",
+  "file_json": "claude/raw/2026-05-30_integral-sa-eksponencijalnom-permitivnoscu.json",
+  "tags": []
+ },
+ {
+  "title": "Personal definition of time",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2026-06-04T08:42:16.763Z",
+  "updated_utc": "2026-06-14T22:54:51.156Z",
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "messages": 140,
+  "message_records": 140,
+  "branch_messages_omitted": 14,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-V4, Pro ili Flash (sa razmišljanjem)",
+   "DeepSeek-V4, Pro ili Flash (bez razmišljanja)"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 64,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2026-06-04_personal-definition-of-time.md",
+  "file_json": "deepseek/raw/2026-06-04_personal-definition-of-time.json",
+  "tags": []
+ },
+ {
+  "title": "Poreklo i značenje zakona ET = h",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-06-06T13:15:23.958414Z",
+  "updated_utc": "2026-06-06T13:23:15.027117Z",
+  "conversation_uuid": "f43ce103-3e50-4939-b9ed-180e7019044b",
+  "messages": 2,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.8",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 11,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-06-06_poreklo-i-znacenje-zakona-et-h.md",
+  "file_json": "claude/raw/2026-06-06_poreklo-i-znacenje-zakona-et-h.json",
+  "tags": []
+ },
+ {
+  "title": "Maglena komora i dagerotipija za dodatke",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-06-18T16:52:57.563320Z",
+  "updated_utc": "2026-06-18T18:04:44.972665Z",
+  "conversation_uuid": "f47abb6f-ae60-4590-ae80-2ce46e4a29a9",
+  "messages": 8,
+  "message_records": 8,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.8",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 16,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-06-18_maglena-komora-i-dagerotipija-za-dodatke.md",
+  "file_json": "claude/raw/2026-06-18_maglena-komora-i-dagerotipija-za-dodatke.json",
+  "tags": []
+ },
+ {
+  "title": "Beskonačna površ sa konačnom zapreminom",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-06-19T22:58:05.796655Z",
+  "updated_utc": "2026-06-20T00:10:31.033964Z",
+  "conversation_uuid": "3f542d44-2fab-43e1-8188-6b38d9ef6186",
+  "messages": 6,
+  "message_records": 6,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.8",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "mathematics"
+  ],
+  "thinking_blocks": 3,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-06-19_beskonacna-povrs-sa-konacnom-zapreminom.md",
+  "file_json": "claude/raw/2026-06-19_beskonacna-povrs-sa-konacnom-zapreminom.json",
+  "tags": []
+ },
+ {
+  "title": "Logičko-matematičko modelovanje sprege i interakcije",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-06-21T20:28:27.023840Z",
+  "updated_utc": "2026-06-29T11:57:26.079083Z",
+  "conversation_uuid": "5a77473b-7fb1-41f0-b6a8-dc0e7258442f",
+  "messages": 14,
+  "message_records": 14,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.8",
+   "Claude Sonnet 4.6"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "mathematics"
+  ],
+  "thinking_blocks": 5,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-06-21_logicko-matematicko-modelovanje-sprege-i-interakcije.md",
+  "file_json": "claude/raw/2026-06-21_logicko-matematicko-modelovanje-sprege-i-interakcije.json",
+  "tags": []
+ },
+ {
+  "title": "Analiza teksta u nastajanju",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2026-06-22T12:10:03.034411Z",
+  "updated_utc": "2026-06-22T22:15:01.213430Z",
+  "conversation_uuid": "6a39260c-979c-83eb-bd01-7df827f9952e",
+  "messages": 28,
+  "message_records": 59,
+  "model": "gpt-5-5-thinking",
+  "models": [
+   "gpt-5-5-thinking"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 3,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 31,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [
+   {
+    "file": "chatgpt/assets/2026-06-22_analiza-teksta-u-nastajanju_01.docx",
+    "title": "UvodZaMojuTeoriju_ispravljeno_v4.docx",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "chatgpt/assets/2026-06-22_analiza-teksta-u-nastajanju_02.png",
+    "title": "Snimak ekrana 2026-06-22 213855.png",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "chatgpt/assets/2026-06-22_analiza-teksta-u-nastajanju_03.png",
+    "title": "Snimak ekrana 2026-06-22 213855.png",
+    "provenance": "author-uploaded"
+   }
+  ],
+  "file_md": "chatgpt/conversations/2026-06-22_analiza-teksta-u-nastajanju.md",
+  "file_json": "chatgpt/raw/2026-06-22_analiza-teksta-u-nastajanju.json",
+  "tags": []
+ },
+ {
+  "title": "Plankov zakon zračenja",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2026-07-05T15:11:46.432556Z",
+  "updated_utc": "2026-07-05T15:12:09.240208Z",
+  "conversation_uuid": "6a4a7423-53ac-83eb-a970-423ed7014b51",
+  "messages": 3,
+  "message_records": 5,
+  "model": "gpt-5-5-thinking",
+  "models": [
+   "gpt-5-5-thinking"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 2,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [
+   {
+    "file": "chatgpt/assets/2026-07-05_plankov-zakon-zracenja_01.docx",
+    "title": "UvodZaMojuTeoriju_MAIN_precisceno.docx",
+    "provenance": "unknown"
+   }
+  ],
+  "file_md": "chatgpt/conversations/2026-07-05_plankov-zakon-zracenja.md",
+  "file_json": "chatgpt/raw/2026-07-05_plankov-zakon-zracenja.json",
+  "tags": []
+ },
+ {
+  "title": "Izvođenje zakona zračenja crnog tela",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-07-06T13:12:08.773970Z",
+  "updated_utc": "2026-07-10T16:15:08.554471Z",
+  "conversation_uuid": "24571fb3-f980-4b55-a48b-e543b7fa0fc3",
+  "messages": 146,
+  "message_records": 146,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.8",
+   "Claude Sonnet 5"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 41,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-07-06_izvodjenje-zakona-zracenja-crnog-tela.md",
+  "file_json": "claude/raw/2026-07-06_izvodjenje-zakona-zracenja-crnog-tela.json",
+  "tags": []
+ },
+ {
+  "title": "Vizuelizacija normalizovane raspodele sa parametrom K",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-07-08T14:58:14.495461Z",
+  "updated_utc": "2026-07-08T16:19:39.858601Z",
+  "conversation_uuid": "6825308a-0172-45fd-b3a7-6218951c8db3",
+  "messages": 12,
+  "message_records": 12,
+  "branch_messages_omitted": 2,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 4.8",
+   "Claude Sonnet 5"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "mathematics"
+  ],
+  "thinking_blocks": 8,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-07-08_vizuelizacija-normalizovane-raspodele-sa-parametrom-k.md",
+  "file_json": "claude/raw/2026-07-08_vizuelizacija-normalizovane-raspodele-sa-parametrom-k.json",
+  "tags": []
+ },
+ {
+  "title": "Preliminarna analiza projekta",
+  "assistant": "DeepSeek (DeepSeek)",
+  "created_utc": "2026-08-03T13:53:28.210Z",
+  "updated_utc": "2026-08-05T21:08:12.358Z",
+  "conversation_uuid": "a00dc424-5246-4df2-8643-8448d9b388ec",
+  "messages": 12,
+  "message_records": 12,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "DeepSeek-V4, Pro ili Flash (sa razmišljanjem)"
+  ],
+  "model_note": "izvoz ne beleži model, samo da li je razmišljanje (DeepThink) bilo uključeno; model je utvrđen po datumu poruke i tom podatku, iz zvaničnog DeepSeek dnevnika izdanja (API); za web aplikaciju pretpostavljeni su isti modeli, uz moguće kašnjenje",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 24,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "full",
+  "language": "sr",
+  "source": "DeepSeek data export, 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-08",
+  "model_evidence": [
+   "https://api-docs.deepseek.com/news/news250821",
+   "https://api-docs.deepseek.com/zh-cn/updates"
+  ],
+  "assets": [],
+  "file_md": "deepseek/conversations/2026-08-03_preliminarna-analiza-projekta.md",
+  "file_json": "deepseek/raw/2026-08-03_preliminarna-analiza-projekta.json",
+  "tags": []
+ },
+ {
+  "title": "Eksport razgovora na GitHub",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-08-05T21:43:07.552071Z",
+  "updated_utc": "2026-09-20T15:03:57.482361Z",
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "messages": 232,
+  "message_records": 232,
+  "branch_messages_omitted": 2,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 5",
+   "Claude Sonnet 5"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži; razgovor je trajao do 2026-09-20, pa se model mogao menjati tokom razgovora",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "ancient-knowledge"
+  ],
+  "thinking_blocks": 105,
+  "thinking_blocks_unreadable": 119,
+  "thinking_kind": "as-exported",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-08-05_eksport-razgovora-na-github.md",
+  "file_json": "claude/raw/2026-08-05_eksport-razgovora-na-github.json",
+  "tags": []
+ },
+ {
+  "title": "Pristup i čitanje GitHub fajla",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-08-08T23:58:07.771506Z",
+  "updated_utc": "2026-08-09T00:39:46.607498Z",
+  "conversation_uuid": "6afe60ec-d890-4836-839f-515f290effca",
+  "messages": 4,
+  "message_records": 4,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 5",
+   "Claude Sonnet 5"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics",
+   "mathematics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-08-08_pristup-i-citanje-github-fajla.md",
+  "file_json": "claude/raw/2026-08-08_pristup-i-citanje-github-fajla.json",
+  "tags": []
+ },
+ {
+  "title": "Lifschitz kontinuum i zakon energije-vremena",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-08-10T08:51:19.392358Z",
+  "updated_utc": "2026-08-10T14:02:41.644646Z",
+  "conversation_uuid": "0cf1aadb-b5f7-4031-9b71-022e4dd940da",
+  "messages": 16,
+  "message_records": 16,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 5",
+   "Claude Sonnet 5"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 5,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-08-10_lifschitz-kontinuum-i-zakon-energije-vremena.md",
+  "file_json": "claude/raw/2026-08-10_lifschitz-kontinuum-i-zakon-energije-vremena.json",
+  "tags": []
+ },
+ {
+  "title": "Recenzija projekta i sugestije",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2026-08-12T15:14:16.559699Z",
+  "updated_utc": "2026-09-30T08:39:09.891615Z",
+  "conversation_uuid": "6a7c8db8-773c-83eb-a9e3-0aa42867b026",
+  "messages": 167,
+  "message_records": 328,
+  "model": "gpt-5-6-thinking",
+  "models": [
+   "gpt-5-6-thinking"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 13,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 161,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [
+   {
+    "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_01.md",
+    "title": "main-concept.md",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_02.md",
+    "title": "readme.md",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_03.md",
+    "title": "roadmap.md",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_04.md",
+    "title": "main-concept(1).md",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_05.md",
+    "title": "readme(1).md",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_06.md",
+    "title": "roadmap(1).md",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_07.md",
+    "title": "gravitacioni-talasi-tenzorsko-prosirenje.sr.md",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_08.md",
+    "title": "gravitacioni-talasi-tenzorsko-prosirenje.sr(2).md",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_09.md",
+    "title": "gravitacioni-talasi-tenzorsko-prosirenje.sr(3).md",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_10.py",
+    "title": "brzina_na_obodu_galaksije.py",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_11.py",
+    "title": "deepseek_python_20260922_f37cb4.py",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_12.png",
+    "title": "1_cell.png",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "chatgpt/assets/2026-08-12_recenzija-projekta-i-sugestije_13.png",
+    "title": "1_cell.png",
+    "provenance": "author-uploaded"
+   }
+  ],
+  "file_md": "chatgpt/conversations/2026-08-12_recenzija-projekta-i-sugestije.md",
+  "file_json": "chatgpt/raw/2026-08-12_recenzija-projekta-i-sugestije.json",
+  "tags": []
+ },
+ {
+  "title": "Lifschitzovo skaliranje i dokaz",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2026-08-13T19:54:23.156654Z",
+  "updated_utc": "2026-08-17T12:27:26.793151Z",
+  "conversation_uuid": "6a7e20e3-6264-83eb-8eeb-f260b089482a",
+  "messages": 61,
+  "message_records": 107,
+  "model": "gpt-5-6-thinking",
+  "models": [
+   "gpt-5-6-thinking"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics",
+   "mathematics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 46,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [
+   {
+    "file": "chatgpt/assets/2026-08-13_lifschitzovo-skaliranje-i-dokaz_01.md",
+    "title": "main-concept-excerpt.md",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "chatgpt/assets/2026-08-13_lifschitzovo-skaliranje-i-dokaz_02.md",
+    "title": "main-concept-section-II.en(1).md",
+    "provenance": "author-uploaded"
+   }
+  ],
+  "file_md": "chatgpt/conversations/2026-08-13_lifschitzovo-skaliranje-i-dokaz.md",
+  "file_json": "chatgpt/raw/2026-08-13_lifschitzovo-skaliranje-i-dokaz.json",
+  "tags": []
+ },
+ {
+  "title": "Fizika i GoogleAI analiza",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2026-08-15T22:03:56.208532Z",
+  "updated_utc": "2026-08-15T23:21:34.746897Z",
+  "conversation_uuid": "6a80e249-eecc-83eb-97ce-acc2a0d03154",
+  "messages": 17,
+  "message_records": 36,
+  "model": "gpt-5-6-thinking",
+  "models": [
+   "gpt-5-6-thinking"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 19,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [
+   {
+    "file": "chatgpt/assets/2026-08-15_fizika-i-googleai-analiza_01.txt",
+    "title": "Налепљени текст.txt",
+    "provenance": "author-uploaded"
+   }
+  ],
+  "file_md": "chatgpt/conversations/2026-08-15_fizika-i-googleai-analiza.md",
+  "file_json": "chatgpt/raw/2026-08-15_fizika-i-googleai-analiza.json",
+  "tags": []
+ },
+ {
+  "title": "Pronalaženje modela epsilon mu v",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2026-10-11T16:06:20.170072Z",
+  "updated_utc": "2026-10-11T16:45:16.795104Z",
+  "conversation_uuid": "6acbb3fa-86c0-83eb-a56f-2eb8d39ee459",
+  "messages": 4,
+  "message_records": 8,
+  "model": "gpt-6-thinking",
+  "models": [
+   "gpt-6-thinking"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 4,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2026-10-11_pronalazenje-modela-epsilon-mu-v.md",
+  "file_json": "chatgpt/raw/2026-10-11_pronalazenje-modela-epsilon-mu-v.json",
+  "tags": []
+ },
+ {
+  "title": "Izrada Word fajla",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2026-10-11T17:22:15.767196Z",
+  "updated_utc": "2026-10-11T17:26:11.013607Z",
+  "conversation_uuid": "6acbc5c6-e908-83ed-b01f-2fba05306387",
+  "messages": 3,
+  "message_records": 5,
+  "model": "gpt-6-thinking",
+  "models": [
+   "gpt-6-thinking"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 2,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2026-10-11_izrada-word-fajla.md",
+  "file_json": "chatgpt/raw/2026-10-11_izrada-word-fajla.json",
+  "tags": []
+ },
+ {
+  "title": "Konverzija teksta u Word fajl",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-10-11T17:28:51.878671Z",
+  "updated_utc": "2026-10-12T14:12:21.928790Z",
+  "conversation_uuid": "b1652dc4-be55-485f-92cb-b044b9ca0c0e",
+  "messages": 36,
+  "message_records": 36,
+  "branch_messages_omitted": 2,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 5.5",
+   "Claude Sonnet 5.5"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 43,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [
+   {
+    "file": "claude/assets/2026-10-11_konverzija-teksta-u-word-fajl_01.html",
+    "title": "Soliton na granici",
+    "provenance": "assistant-generated"
+   },
+   {
+    "file": "claude/assets/2026-10-11_konverzija-teksta-u-word-fajl_02.html",
+    "title": "Kolica na granici",
+    "provenance": "assistant-generated"
+   }
+  ],
+  "file_md": "claude/conversations/2026-10-11_konverzija-teksta-u-word-fajl.md",
+  "file_json": "claude/raw/2026-10-11_konverzija-teksta-u-word-fajl.json",
+  "tags": []
+ },
+ {
+  "title": "Izvođenja gravitacionih testova",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2026-10-11T18:15:18.952993Z",
+  "updated_utc": "2026-10-11T18:19:52.198860Z",
+  "conversation_uuid": "6acbd235-ac08-83ed-bbe7-bac0b2f1c499",
+  "messages": 4,
+  "message_records": 6,
+  "model": "gpt-6-thinking",
+  "models": [
+   "gpt-6-thinking"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 2,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [],
+  "file_md": "chatgpt/conversations/2026-10-11_izvodjenja-gravitacionih-testova.md",
+  "file_json": "chatgpt/raw/2026-10-11_izvodjenja-gravitacionih-testova.json",
+  "tags": []
+ },
+ {
+  "title": "Snellov zakon i model fotona",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-10-26T14:40:15.602830Z",
+  "updated_utc": "2026-10-26T14:41:55.511236Z",
+  "conversation_uuid": "4f90bc74-fafa-4a98-beab-956ddf50bfb9",
+  "messages": 4,
+  "message_records": 4,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 5.5",
+   "Claude Sonnet 5.5"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 1,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [],
+  "file_md": "claude/conversations/2026-10-26_snellov-zakon-i-model-fotona.md",
+  "file_json": "claude/raw/2026-10-26_snellov-zakon-i-model-fotona.json",
+  "tags": []
+ },
+ {
+  "title": "Foton kao soliton i Snellov zakon",
+  "assistant": "Claude (Anthropic)",
+  "created_utc": "2026-10-26T18:18:54.970953Z",
+  "updated_utc": "2026-10-27T13:15:42.106147Z",
+  "conversation_uuid": "45eed39d-f139-4ede-baa9-ee1832d704ce",
+  "messages": 44,
+  "message_records": 44,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Claude Opus 5.5",
+   "Claude Sonnet 5.5"
+  ],
+  "model_note": "najnoviji Opus i Sonnet dostupni u Claude aplikaciji na dan početka razgovora; prema autoru, koristio je samo Sonnet i Opus (ne Fable); koji je od njih izabran, izvoz ne beleži",
+  "model_source": "date-inferred",
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 66,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Claude data export, 2026-11-30",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-02",
+  "model_evidence": [
+   "https://www.anthropic.com/system-cards",
+   "https://support.claude.com/en/articles/12138966-release-notes"
+  ],
+  "assets": [
+   {
+    "file": "claude/assets/2026-10-26_foton-kao-soliton-i-snellov-zakon_01.md",
+    "title": "Zakrivljenost putanje Energieelement-a u gradijentu indeksa",
+    "provenance": "assistant-generated"
+   },
+   {
+    "file": "claude/assets/2026-10-26_foton-kao-soliton-i-snellov-zakon_02.md",
+    "title": "Eksponencijalni profil iz zakrivljenosti i prag za nastanak para",
+    "provenance": "assistant-generated"
+   }
+  ],
+  "file_md": "claude/conversations/2026-10-26_foton-kao-soliton-i-snellov-zakon.md",
+  "file_json": "claude/raw/2026-10-26_foton-kao-soliton-i-snellov-zakon.json",
+  "tags": []
+ },
+ {
+  "title": "Holografska teorija objašnjenje",
+  "assistant": "ChatGPT (OpenAI)",
+  "created_utc": "2026-11-23T12:29:11.016465Z",
+  "updated_utc": "2026-11-25T14:31:14.055199Z",
+  "conversation_uuid": "6b043196-695c-83ed-bcde-0d70965569c7",
+  "messages": 23,
+  "message_records": 44,
+  "model": "gpt-6-thinking",
+  "models": [
+   "gpt-6-thinking"
+  ],
+  "model_source": "export",
+  "model_note": "Oznake zabeležene u izvozu.",
+  "topic": [
+   "physics"
+  ],
+  "branch_messages_omitted": 0,
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 21,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "ChatGPT data export, 2026-11-30",
+  "processed_by": "Codex (OpenAI)",
+  "assets": [
+   {
+    "file": "chatgpt/assets/2026-11-23_holografska-teorija-objasnjenje_01.md",
+    "title": "gravitacioni_testovi_izvodjenja.md",
+    "provenance": "assistant-generated"
+   }
+  ],
+  "file_md": "chatgpt/conversations/2026-11-23_holografska-teorija-objasnjenje.md",
+  "file_json": "chatgpt/raw/2026-11-23_holografska-teorija-objasnjenje.json",
+  "tags": []
+ }
+]

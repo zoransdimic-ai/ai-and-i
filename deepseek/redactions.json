@@ -1,0 +1,281 @@
+[
+ {
+  "conversation_index": 0,
+  "conversation_uuid": "08f79210-9725-4b50-a5db-3017e451975c",
+  "reason": "sporedne grane razgovora izostavljene (zadržana glavna grana)",
+  "messages": 25
+ },
+ {
+  "conversation_index": 1,
+  "conversation_uuid": "d3d23048-afe4-45a0-a1f2-aa62b6afe8b5",
+  "reason": "sporedne grane razgovora izostavljene (zadržana glavna grana)",
+  "messages": 60
+ },
+ {
+  "conversation_index": 11,
+  "conversation_uuid": "5a186501-619e-4e01-ad09-09228ed2b086",
+  "reason": "sporedne grane razgovora izostavljene (zadržana glavna grana)",
+  "messages": 2
+ },
+ {
+  "conversation_index": 22,
+  "message_index": 3,
+  "conversation_uuid": "5cb4ebc1-bbc2-4ff6-84f8-f05579cfba4a",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 7752
+ },
+ {
+  "conversation_index": 31,
+  "conversation_uuid": "6ccec8d5-1ce6-44f5-8a6a-8262b6270709",
+  "reason": "sporedne grane razgovora izostavljene (zadržana glavna grana)",
+  "messages": 5
+ },
+ {
+  "conversation_index": 31,
+  "message_index": 149,
+  "conversation_uuid": "6ccec8d5-1ce6-44f5-8a6a-8262b6270709",
+  "reason": "privatnost drugih osoba",
+  "replaced_chars": 78,
+  "approval": "individual",
+  "note": "Usmeno odobrenje autora potvrđeno 8.12.2026."
+ },
+ {
+  "conversation_index": 35,
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "reason": "sporedne grane razgovora izostavljene (zadržana glavna grana)",
+  "messages": 14
+ },
+ {
+  "conversation_index": 35,
+  "message_index": 63,
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 12876
+ },
+ {
+  "conversation_index": 35,
+  "message_index": 63,
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 244
+ },
+ {
+  "conversation_index": 35,
+  "message_index": 63,
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 199
+ },
+ {
+  "conversation_index": 35,
+  "message_index": 63,
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 203
+ },
+ {
+  "conversation_index": 35,
+  "message_index": 63,
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 138
+ },
+ {
+  "conversation_index": 35,
+  "message_index": 63,
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 245
+ },
+ {
+  "conversation_index": 35,
+  "message_index": 63,
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 157
+ },
+ {
+  "conversation_index": 35,
+  "message_index": 63,
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 327
+ },
+ {
+  "conversation_index": 35,
+  "message_index": 63,
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 282
+ },
+ {
+  "conversation_index": 35,
+  "message_index": 63,
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 139
+ },
+ {
+  "conversation_index": 35,
+  "message_index": 63,
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 148
+ },
+ {
+  "conversation_index": 35,
+  "message_index": 63,
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 274
+ },
+ {
+  "conversation_index": 35,
+  "message_index": 75,
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 12397
+ },
+ {
+  "conversation_index": 35,
+  "message_index": 75,
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 275
+ },
+ {
+  "conversation_index": 35,
+  "message_index": 75,
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 266
+ },
+ {
+  "conversation_index": 35,
+  "message_index": 75,
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 392
+ },
+ {
+  "conversation_index": 35,
+  "message_index": 75,
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 394
+ },
+ {
+  "conversation_index": 35,
+  "message_index": 75,
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 374
+ },
+ {
+  "conversation_index": 35,
+  "message_index": 75,
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 275
+ },
+ {
+  "conversation_index": 35,
+  "message_index": 75,
+  "conversation_uuid": "a5ff41bc-216c-4f04-9213-ef9f766e58fe",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 338
+ },
+ {
+  "conversation_index": 36,
+  "message_index": 1,
+  "conversation_uuid": "a00dc424-5246-4df2-8643-8448d9b388ec",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 125
+ },
+ {
+  "conversation_index": 36,
+  "message_index": 1,
+  "conversation_uuid": "a00dc424-5246-4df2-8643-8448d9b388ec",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 125
+ },
+ {
+  "conversation_index": 36,
+  "message_index": 1,
+  "conversation_uuid": "a00dc424-5246-4df2-8643-8448d9b388ec",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 125
+ },
+ {
+  "conversation_index": 36,
+  "message_index": 9,
+  "conversation_uuid": "a00dc424-5246-4df2-8643-8448d9b388ec",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 125
+ },
+ {
+  "conversation_index": 36,
+  "message_index": 9,
+  "conversation_uuid": "a00dc424-5246-4df2-8643-8448d9b388ec",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 125
+ },
+ {
+  "conversation_index": 36,
+  "message_index": 9,
+  "conversation_uuid": "a00dc424-5246-4df2-8643-8448d9b388ec",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 125
+ },
+ {
+  "conversation_index": 36,
+  "message_index": 9,
+  "conversation_uuid": "a00dc424-5246-4df2-8643-8448d9b388ec",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 125
+ },
+ {
+  "conversation_index": 36,
+  "message_index": 11,
+  "conversation_uuid": "a00dc424-5246-4df2-8643-8448d9b388ec",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 125
+ },
+ {
+  "conversation_index": 36,
+  "message_index": 11,
+  "conversation_uuid": "a00dc424-5246-4df2-8643-8448d9b388ec",
+  "reason": "web",
+  "approval": "category",
+  "removed_chars": 125
+ }
+]

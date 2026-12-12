@@ -1,0 +1,1141 @@
+[
+ {
+  "conversation_index": 0,
+  "conversation_uuid": "f7ac9e6c-4040-4dde-8b74-b747a8cbb9d2",
+  "reason": "sporedne grane razgovora izostavljene (zadržana glavna grana)",
+  "messages": 6
+ },
+ {
+  "conversation_index": 1,
+  "conversation_uuid": "03673739-9285-4b8c-ac30-d68bd313fe92",
+  "message_index": 32,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 10073
+ },
+ {
+  "conversation_index": 1,
+  "conversation_uuid": "03673739-9285-4b8c-ac30-d68bd313fe92",
+  "reason": "sporedne grane razgovora izostavljene (zadržana glavna grana)",
+  "messages": 1
+ },
+ {
+  "conversation_index": 2,
+  "conversation_uuid": "d904dc90-e685-4730-a086-cf33b70ed711",
+  "message_index": 23,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 8690
+ },
+ {
+  "conversation_index": 12,
+  "conversation_uuid": "c86eded6-46f4-4fb7-8279-7de3c134608a",
+  "message_index": 21,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 9354
+ },
+ {
+  "conversation_index": 14,
+  "conversation_uuid": "ab4226af-b50c-4dc1-b2b1-0807f074c6d1",
+  "message_index": 19,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 8849
+ },
+ {
+  "conversation_index": 17,
+  "conversation_uuid": "22e7b371-7dde-47e3-b27e-bea8802ee973",
+  "message_index": 135,
+  "reason": "privatnost drugih osoba",
+  "replaced_chars": 58
+ },
+ {
+  "conversation_index": 17,
+  "conversation_uuid": "22e7b371-7dde-47e3-b27e-bea8802ee973",
+  "message_index": 145,
+  "reason": "privatnost drugih osoba",
+  "replaced_chars": 369
+ },
+ {
+  "conversation_index": 17,
+  "conversation_uuid": "22e7b371-7dde-47e3-b27e-bea8802ee973",
+  "message_index": 146,
+  "reason": "privatnost drugih osoba",
+  "replaced_chars": 109
+ },
+ {
+  "conversation_index": 17,
+  "conversation_uuid": "22e7b371-7dde-47e3-b27e-bea8802ee973",
+  "message_index": 146,
+  "reason": "privatnost drugih osoba",
+  "replaced_chars": 151
+ },
+ {
+  "conversation_index": 17,
+  "conversation_uuid": "22e7b371-7dde-47e3-b27e-bea8802ee973",
+  "message_index": 146,
+  "reason": "privatnost drugih osoba",
+  "replaced_chars": 61
+ },
+ {
+  "conversation_index": 17,
+  "conversation_uuid": "22e7b371-7dde-47e3-b27e-bea8802ee973",
+  "reason": "sporedne grane razgovora izostavljene (zadržana glavna grana)",
+  "messages": 4
+ },
+ {
+  "conversation_index": 18,
+  "conversation_uuid": "e354dee0-bdc7-45c9-8049-5f83e025883b",
+  "message_index": 1,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 18,
+  "conversation_uuid": "e354dee0-bdc7-45c9-8049-5f83e025883b",
+  "message_index": 8,
+  "reason": "privatnost drugih osoba",
+  "replaced_chars": 78
+ },
+ {
+  "conversation_index": 18,
+  "conversation_uuid": "e354dee0-bdc7-45c9-8049-5f83e025883b",
+  "message_index": 9,
+  "reason": "privatnost drugih osoba",
+  "replaced_chars": 39
+ },
+ {
+  "conversation_index": 19,
+  "conversation_uuid": "234c93b8-2f2b-49b6-8093-d56f39c206e6",
+  "message_index": 5,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 19,
+  "conversation_uuid": "234c93b8-2f2b-49b6-8093-d56f39c206e6",
+  "message_index": 5,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 19,
+  "conversation_uuid": "234c93b8-2f2b-49b6-8093-d56f39c206e6",
+  "message_index": 11,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 19,
+  "conversation_uuid": "234c93b8-2f2b-49b6-8093-d56f39c206e6",
+  "message_index": 11,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 19,
+  "conversation_uuid": "234c93b8-2f2b-49b6-8093-d56f39c206e6",
+  "message_index": 15,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 19,
+  "conversation_uuid": "234c93b8-2f2b-49b6-8093-d56f39c206e6",
+  "message_index": 15,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 19,
+  "conversation_uuid": "234c93b8-2f2b-49b6-8093-d56f39c206e6",
+  "message_index": 16,
+  "reason": "privatnost drugih osoba",
+  "replaced_chars": 55
+ },
+ {
+  "conversation_index": 19,
+  "conversation_uuid": "234c93b8-2f2b-49b6-8093-d56f39c206e6",
+  "message_index": 17,
+  "reason": "privatnost drugih osoba",
+  "replaced_chars": 24
+ },
+ {
+  "conversation_index": 19,
+  "conversation_uuid": "234c93b8-2f2b-49b6-8093-d56f39c206e6",
+  "message_index": 19,
+  "reason": "privatnost drugih osoba",
+  "replaced_chars": 44
+ },
+ {
+  "conversation_index": 19,
+  "conversation_uuid": "234c93b8-2f2b-49b6-8093-d56f39c206e6",
+  "message_index": 19,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 19,
+  "conversation_uuid": "234c93b8-2f2b-49b6-8093-d56f39c206e6",
+  "message_index": 23,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 19,
+  "conversation_uuid": "234c93b8-2f2b-49b6-8093-d56f39c206e6",
+  "message_index": 23,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 21,
+  "conversation_uuid": "873a6c85-5be8-46bc-a5b7-d5df7665c29d",
+  "message_index": 37,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 21,
+  "conversation_uuid": "873a6c85-5be8-46bc-a5b7-d5df7665c29d",
+  "message_index": 65,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 40523
+ },
+ {
+  "conversation_index": 25,
+  "conversation_uuid": "d720449f-3a64-4814-84d2-c7fa550ea04d",
+  "message_index": 7,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 25,
+  "conversation_uuid": "d720449f-3a64-4814-84d2-c7fa550ea04d",
+  "message_index": 43,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 44755
+ },
+ {
+  "conversation_index": 25,
+  "conversation_uuid": "d720449f-3a64-4814-84d2-c7fa550ea04d",
+  "message_index": 47,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 206
+ },
+ {
+  "conversation_index": 25,
+  "conversation_uuid": "d720449f-3a64-4814-84d2-c7fa550ea04d",
+  "message_index": 47,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 10622
+ },
+ {
+  "conversation_index": 25,
+  "conversation_uuid": "d720449f-3a64-4814-84d2-c7fa550ea04d",
+  "message_index": 85,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 252
+ },
+ {
+  "conversation_index": 25,
+  "conversation_uuid": "d720449f-3a64-4814-84d2-c7fa550ea04d",
+  "message_index": 85,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 39055
+ },
+ {
+  "conversation_index": 25,
+  "conversation_uuid": "d720449f-3a64-4814-84d2-c7fa550ea04d",
+  "message_index": 91,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 40355
+ },
+ {
+  "conversation_index": 25,
+  "conversation_uuid": "d720449f-3a64-4814-84d2-c7fa550ea04d",
+  "message_index": 113,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 27344
+ },
+ {
+  "conversation_index": 25,
+  "conversation_uuid": "d720449f-3a64-4814-84d2-c7fa550ea04d",
+  "message_index": 116,
+  "reason": "privatnost drugih osoba",
+  "replaced_chars": 34
+ },
+ {
+  "conversation_index": 25,
+  "conversation_uuid": "d720449f-3a64-4814-84d2-c7fa550ea04d",
+  "message_index": 127,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 1261
+ },
+ {
+  "conversation_index": 25,
+  "conversation_uuid": "d720449f-3a64-4814-84d2-c7fa550ea04d",
+  "message_index": 131,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 8520
+ },
+ {
+  "conversation_index": 25,
+  "conversation_uuid": "d720449f-3a64-4814-84d2-c7fa550ea04d",
+  "message_index": 131,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 11747
+ },
+ {
+  "conversation_index": 25,
+  "conversation_uuid": "d720449f-3a64-4814-84d2-c7fa550ea04d",
+  "message_index": 147,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 5102
+ },
+ {
+  "conversation_index": 25,
+  "conversation_uuid": "d720449f-3a64-4814-84d2-c7fa550ea04d",
+  "message_index": 147,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 8149
+ },
+ {
+  "conversation_index": 25,
+  "conversation_uuid": "d720449f-3a64-4814-84d2-c7fa550ea04d",
+  "message_index": 189,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 13757
+ },
+ {
+  "conversation_index": 25,
+  "conversation_uuid": "d720449f-3a64-4814-84d2-c7fa550ea04d",
+  "reason": "sporedne grane razgovora izostavljene (zadržana glavna grana)",
+  "messages": 2
+ },
+ {
+  "conversation_index": 26,
+  "conversation_uuid": "e54483b7-e979-4dfb-93af-5f03af9a162a",
+  "message_index": 1,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 26,
+  "conversation_uuid": "e54483b7-e979-4dfb-93af-5f03af9a162a",
+  "message_index": 1,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 26,
+  "conversation_uuid": "e54483b7-e979-4dfb-93af-5f03af9a162a",
+  "message_index": 1,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 26,
+  "conversation_uuid": "e54483b7-e979-4dfb-93af-5f03af9a162a",
+  "message_index": 1,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 26,
+  "conversation_uuid": "e54483b7-e979-4dfb-93af-5f03af9a162a",
+  "message_index": 1,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 26,
+  "conversation_uuid": "e54483b7-e979-4dfb-93af-5f03af9a162a",
+  "message_index": 1,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 27,
+  "conversation_uuid": "b7d8f3f6-eb67-45fa-8080-97b34aaa16ca",
+  "message_index": 3,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 27,
+  "conversation_uuid": "b7d8f3f6-eb67-45fa-8080-97b34aaa16ca",
+  "message_index": 3,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 252
+ },
+ {
+  "conversation_index": 27,
+  "conversation_uuid": "b7d8f3f6-eb67-45fa-8080-97b34aaa16ca",
+  "message_index": 3,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 27,
+  "conversation_uuid": "b7d8f3f6-eb67-45fa-8080-97b34aaa16ca",
+  "message_index": 5,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 29,
+  "conversation_uuid": "9840e507-4367-4323-a69d-24d9a9586a8c",
+  "message_index": 31,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 35776
+ },
+ {
+  "conversation_index": 30,
+  "conversation_uuid": "c456b267-cf7e-42dd-8ffb-1e965dd9cac2",
+  "message_index": 1,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 30,
+  "conversation_uuid": "c456b267-cf7e-42dd-8ffb-1e965dd9cac2",
+  "message_index": 1,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 30,
+  "conversation_uuid": "c456b267-cf7e-42dd-8ffb-1e965dd9cac2",
+  "message_index": 11,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 30,
+  "conversation_uuid": "c456b267-cf7e-42dd-8ffb-1e965dd9cac2",
+  "message_index": 11,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 252
+ },
+ {
+  "conversation_index": 30,
+  "conversation_uuid": "c456b267-cf7e-42dd-8ffb-1e965dd9cac2",
+  "message_index": 11,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 35,
+  "conversation_uuid": "4112aa6c-1dc8-4ff7-aab3-47dbbc734d64",
+  "message_index": 1,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 39,
+  "conversation_uuid": "91943b40-f1e0-410a-9486-44c8026c8fdc",
+  "message_index": 1,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 39,
+  "conversation_uuid": "91943b40-f1e0-410a-9486-44c8026c8fdc",
+  "message_index": 1,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 39,
+  "conversation_uuid": "91943b40-f1e0-410a-9486-44c8026c8fdc",
+  "message_index": 3,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 39,
+  "conversation_uuid": "91943b40-f1e0-410a-9486-44c8026c8fdc",
+  "message_index": 3,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 39,
+  "conversation_uuid": "91943b40-f1e0-410a-9486-44c8026c8fdc",
+  "message_index": 3,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 39,
+  "conversation_uuid": "91943b40-f1e0-410a-9486-44c8026c8fdc",
+  "message_index": 7,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 39,
+  "conversation_uuid": "91943b40-f1e0-410a-9486-44c8026c8fdc",
+  "message_index": 7,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 39,
+  "conversation_uuid": "91943b40-f1e0-410a-9486-44c8026c8fdc",
+  "message_index": 13,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 39,
+  "conversation_uuid": "91943b40-f1e0-410a-9486-44c8026c8fdc",
+  "message_index": 15,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 39,
+  "conversation_uuid": "91943b40-f1e0-410a-9486-44c8026c8fdc",
+  "message_index": 15,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 39,
+  "conversation_uuid": "91943b40-f1e0-410a-9486-44c8026c8fdc",
+  "message_index": 15,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 40,
+  "conversation_uuid": "b96d6312-3e58-4873-8185-4117b80602f4",
+  "message_index": 14,
+  "reason": "privatnost drugih osoba",
+  "replaced_chars": 75
+ },
+ {
+  "conversation_index": 40,
+  "conversation_uuid": "b96d6312-3e58-4873-8185-4117b80602f4",
+  "message_index": 15,
+  "reason": "privatnost drugih osoba",
+  "replaced_chars": 69
+ },
+ {
+  "conversation_index": 41,
+  "conversation_uuid": "f43ce103-3e50-4939-b9ed-180e7019044b",
+  "message_index": 1,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 41,
+  "conversation_uuid": "f43ce103-3e50-4939-b9ed-180e7019044b",
+  "message_index": 1,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 43,
+  "conversation_uuid": "f47abb6f-ae60-4590-ae80-2ce46e4a29a9",
+  "message_index": 3,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 49,
+  "conversation_uuid": "24571fb3-f980-4b55-a48b-e543b7fa0fc3",
+  "message_index": 1,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 49,
+  "conversation_uuid": "24571fb3-f980-4b55-a48b-e543b7fa0fc3",
+  "message_index": 29,
+  "reason": "privatnost drugih osoba",
+  "replaced_chars": 34
+ },
+ {
+  "conversation_index": 49,
+  "conversation_uuid": "24571fb3-f980-4b55-a48b-e543b7fa0fc3",
+  "message_index": 34,
+  "reason": "privatnost drugih osoba",
+  "replaced_chars": 142
+ },
+ {
+  "conversation_index": 49,
+  "conversation_uuid": "24571fb3-f980-4b55-a48b-e543b7fa0fc3",
+  "message_index": 35,
+  "reason": "privatnost drugih osoba",
+  "replaced_chars": 79
+ },
+ {
+  "conversation_index": 49,
+  "conversation_uuid": "24571fb3-f980-4b55-a48b-e543b7fa0fc3",
+  "message_index": 57,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 17835
+ },
+ {
+  "conversation_index": 49,
+  "conversation_uuid": "24571fb3-f980-4b55-a48b-e543b7fa0fc3",
+  "message_index": 57,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 19377
+ },
+ {
+  "conversation_index": 50,
+  "conversation_uuid": "6825308a-0172-45fd-b3a7-6218951c8db3",
+  "reason": "sporedne grane razgovora izostavljene (zadržana glavna grana)",
+  "messages": 2
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "reason": "email autora",
+  "occurrences": 8
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 1,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 16245
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 6,
+  "reason": "podaci naloga u prilogu memories.json"
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 6,
+  "reason": "podaci naloga u prilogu users.json"
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 8,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 20727
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 8,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 20911
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 13,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 13,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 13,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 13,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 13,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 13,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 13,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 13,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 37,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 6260
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 37,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 27810
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 37,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 33609
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 54,
+  "reason": "privatnost drugih osoba",
+  "replaced_chars": 95
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 57,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 6144
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 57,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 22638
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 57,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 5803
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 57,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 1500
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 57,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 1656
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 77,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 16035
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 83,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 6144
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 85,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 6144
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 113,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 27685
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 113,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 22513
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 117,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 27685
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 117,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 22513
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 119,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 27685
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 152,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 154,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 156,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 166,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 172,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 175,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 190
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 175,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 15169
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 197,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 18040
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 204,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 204,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "message_index": 204,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "reason": "isti privatni pasus citiran na drugom mestu (npr. u izlazu alata)",
+  "occurrences": 1
+ },
+ {
+  "conversation_index": 52,
+  "conversation_uuid": "f1c9c6bf-0f01-4325-b6b6-a2d900627931",
+  "reason": "sporedne grane razgovora izostavljene (zadržana glavna grana)",
+  "messages": 2
+ },
+ {
+  "conversation_index": 53,
+  "conversation_uuid": "6afe60ec-d890-4836-839f-515f290effca",
+  "message_index": 1,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 6543
+ },
+ {
+  "conversation_index": 54,
+  "conversation_uuid": "0cf1aadb-b5f7-4031-9b71-022e4dd940da",
+  "message_index": 1,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 57,
+  "conversation_uuid": "b1652dc4-be55-485f-92cb-b044b9ca0c0e",
+  "message_index": 0,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 57,
+  "conversation_uuid": "b1652dc4-be55-485f-92cb-b044b9ca0c0e",
+  "message_index": 0,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 57,
+  "conversation_uuid": "b1652dc4-be55-485f-92cb-b044b9ca0c0e",
+  "message_index": 0,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 57,
+  "conversation_uuid": "b1652dc4-be55-485f-92cb-b044b9ca0c0e",
+  "message_index": 0,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 57,
+  "conversation_uuid": "b1652dc4-be55-485f-92cb-b044b9ca0c0e",
+  "message_index": 0,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 57,
+  "conversation_uuid": "b1652dc4-be55-485f-92cb-b044b9ca0c0e",
+  "message_index": 7,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 57,
+  "conversation_uuid": "b1652dc4-be55-485f-92cb-b044b9ca0c0e",
+  "message_index": 7,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 57,
+  "conversation_uuid": "b1652dc4-be55-485f-92cb-b044b9ca0c0e",
+  "message_index": 23,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 1234
+ },
+ {
+  "conversation_index": 57,
+  "conversation_uuid": "b1652dc4-be55-485f-92cb-b044b9ca0c0e",
+  "message_index": 23,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 1172
+ },
+ {
+  "conversation_index": 57,
+  "conversation_uuid": "b1652dc4-be55-485f-92cb-b044b9ca0c0e",
+  "message_index": 23,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 1732
+ },
+ {
+  "conversation_index": 57,
+  "conversation_uuid": "b1652dc4-be55-485f-92cb-b044b9ca0c0e",
+  "message_index": 23,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 2273
+ },
+ {
+  "conversation_index": 57,
+  "conversation_uuid": "b1652dc4-be55-485f-92cb-b044b9ca0c0e",
+  "message_index": 25,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 1225
+ },
+ {
+  "conversation_index": 57,
+  "conversation_uuid": "b1652dc4-be55-485f-92cb-b044b9ca0c0e",
+  "reason": "sporedne grane razgovora izostavljene (zadržana glavna grana)",
+  "messages": 2
+ },
+ {
+  "conversation_index": 60,
+  "conversation_uuid": "4f90bc74-fafa-4a98-beab-956ddf50bfb9",
+  "message_index": 0,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 60,
+  "conversation_uuid": "4f90bc74-fafa-4a98-beab-956ddf50bfb9",
+  "message_index": 0,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 60,
+  "conversation_uuid": "4f90bc74-fafa-4a98-beab-956ddf50bfb9",
+  "message_index": 0,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 60,
+  "conversation_uuid": "4f90bc74-fafa-4a98-beab-956ddf50bfb9",
+  "message_index": 0,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 60,
+  "conversation_uuid": "4f90bc74-fafa-4a98-beab-956ddf50bfb9",
+  "message_index": 0,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 60,
+  "conversation_uuid": "4f90bc74-fafa-4a98-beab-956ddf50bfb9",
+  "message_index": 1,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 60,
+  "conversation_uuid": "4f90bc74-fafa-4a98-beab-956ddf50bfb9",
+  "message_index": 1,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 60,
+  "conversation_uuid": "4f90bc74-fafa-4a98-beab-956ddf50bfb9",
+  "message_index": 1,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 61,
+  "conversation_uuid": "45eed39d-f139-4ede-baa9-ee1832d704ce",
+  "message_index": 0,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 61,
+  "conversation_uuid": "45eed39d-f139-4ede-baa9-ee1832d704ce",
+  "message_index": 0,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 61,
+  "conversation_uuid": "45eed39d-f139-4ede-baa9-ee1832d704ce",
+  "message_index": 0,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 61,
+  "conversation_uuid": "45eed39d-f139-4ede-baa9-ee1832d704ce",
+  "message_index": 0,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 61,
+  "conversation_uuid": "45eed39d-f139-4ede-baa9-ee1832d704ce",
+  "message_index": 0,
+  "reason": "sistemski blok memorije"
+ },
+ {
+  "conversation_index": 61,
+  "conversation_uuid": "45eed39d-f139-4ede-baa9-ee1832d704ce",
+  "message_index": 1,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 61,
+  "conversation_uuid": "45eed39d-f139-4ede-baa9-ee1832d704ce",
+  "message_index": 1,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 31090
+ },
+ {
+  "conversation_index": 61,
+  "conversation_uuid": "45eed39d-f139-4ede-baa9-ee1832d704ce",
+  "message_index": 1,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 17017
+ },
+ {
+  "conversation_index": 61,
+  "conversation_uuid": "45eed39d-f139-4ede-baa9-ee1832d704ce",
+  "message_index": 1,
+  "reason": "web",
+  "approval": "category",
+  "removed_json_chars": 31371
+ },
+ {
+  "conversation_index": 61,
+  "conversation_uuid": "45eed39d-f139-4ede-baa9-ee1832d704ce",
+  "message_index": 1,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 61,
+  "conversation_uuid": "45eed39d-f139-4ede-baa9-ee1832d704ce",
+  "message_index": 3,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 61,
+  "conversation_uuid": "45eed39d-f139-4ede-baa9-ee1832d704ce",
+  "message_index": 3,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 61,
+  "conversation_uuid": "45eed39d-f139-4ede-baa9-ee1832d704ce",
+  "message_index": 3,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 61,
+  "conversation_uuid": "45eed39d-f139-4ede-baa9-ee1832d704ce",
+  "message_index": 5,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 61,
+  "conversation_uuid": "45eed39d-f139-4ede-baa9-ee1832d704ce",
+  "message_index": 5,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 61,
+  "conversation_uuid": "45eed39d-f139-4ede-baa9-ee1832d704ce",
+  "message_index": 5,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ },
+ {
+  "conversation_index": 61,
+  "conversation_uuid": "45eed39d-f139-4ede-baa9-ee1832d704ce",
+  "message_index": 5,
+  "reason": "rezultat pretrage razgovora/memorije ili izlaz sa neobjavljenim razgovorima"
+ }
+]
