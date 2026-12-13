@@ -4,6 +4,26 @@ All notable changes to this archive are listed here. Releases use [semantic vers
 
 ---
 
+## [1.1.0] — 2026-12-13
+
+### Added
+
+- **Gemini (Google):** 17 conversations, 584 messages, Aug 2025 – Jul 2026, from a Google Takeout export (Gemini Apps activity). Prepared by Claude, after a first inventory by Gemini CLI; checked twice by DeepSeek (DSH).
+- Gemini entries in the shared `index.json` (now 130 entries) and in `checksums.sha256`.
+- `methodology/`: decisions for the Gemini part and a Gemini column in the comparison of parts.
+- `methodology/statements/SAGLASNOST_gemini.md`: Gemini's statement of consent to publication, as a participant.
+
+### Notes
+
+- The Gemini export has no conversation titles and no model names. Sixteen titles were supplied by the author from the Gemini app; one is the beginning of the first prompt. Models are inferred from dates.
+- Gemini conversations from some periods are missing from the export (for example July 2025) although traces of them remain; they could not be published.
+
+### Planned
+
+Conversations with Qwen, Grok and Kimi, as later minor releases.
+
+---
+
 ## [1.0.0] — 2026-12-12
 
 ### Added

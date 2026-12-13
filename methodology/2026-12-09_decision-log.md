@@ -1,6 +1,6 @@
 # Decision log
 
-*Compiled by Claude (Anthropic, Opus 5.5) on 9 December 2026, from the project conversations. Each entry gives the date the decision was made. The author, Zoran S. Dimić, made or approved every decision.*
+*Compiled by Claude (Anthropic, Opus 5.5) on 9 December 2026, from the project conversations; entries of 13 December 2026 added for release v1.1.0. Each entry gives the date the decision was made. The author, Zoran S. Dimić, made or approved every decision.*
 
 | Date | Decision |
 |---|---|
@@ -19,6 +19,11 @@
 | 2026-12-08 | Every entry in every `redactions.json` gets `conversation_uuid`, because `conversation_index` depends on each export's own ordering. |
 | 2026-12-09 | The shared documentation is in English. The conversations, original reports and participants' statements stay in the language they were written in. Some metadata values and redaction markers remain in Serbian; they are explained in `2026-12-09_differences-between-parts.md`. |
 | 2026-12-09 | The first public release is v1.0.0: 113 conversations with ChatGPT, Claude and DeepSeek. Later assistants are added as numbered releases recorded in `CHANGELOG.md`. |
+| 2026-12-13 | Gemini part. The Google Takeout export is a log of activity items, newest first, without conversation titles, model names or branches. Interpretation of §5: the items of a conversation are shown and numbered from the oldest, prompts even and replies odd; `raw/` keeps the export order. A reply missing from the export keeps its numbered heading with a note, but is not counted in `messages`. |
+| 2026-12-13 | Gemini titles: sixteen are supplied by the author from the Gemini app; one (exchanges added to the activity through a shared link) keeps the beginning of its first prompt. The new field `title_note` says which, in the front matter and the index. |
+| 2026-12-13 | New marker for passages about the author's employment that appear inside published conversations: `[izostavljeno po želji autora: posao autora (van obima arhive)]`. It extends §3, which has no category for this; to be added to the next revision of `RULES.md`. |
+| 2026-12-13 | At the author's request, a third-party illustration (a public-domain photograph of iron filings around a bar magnet) is removed from three versions of one of his documents published as assets, and replaced by the marker `[izostavljeno po želji autora: slika polja permanentnog štapnog magneta]`. The change is logged in `gemini/redactions.json`; the edited documents are written without compression so that the script gives the same bytes on any platform. |
+| 2026-12-13 | Gemini scope, decided by the author: one physics conversation is excluded as a whole rather than redacted, because its core is a letter to three private persons with details of their lives (the letter was never sent); three conversations are excluded as duplicates, because they contain only exchanges already published in another conversation. For the author's daughter the same marker is used as in the Claude part, for consistency. |
 
 ## Note on the review of the ChatGPT scripts
 

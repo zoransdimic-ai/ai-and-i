@@ -1,0 +1,46 @@
+[
+ {
+  "header": "Gemini апликације",
+  "title": "Послат је упит Započni istraživanje",
+  "time": "2026-01-26T15:03:54.710Z",
+  "products": [
+   "Gemini апликације"
+  ],
+  "details": [
+   {
+    "name": "https://gemini.google.com/app/ef08ee77c224b8fe",
+    "url": "https://gemini.google.com/app/ef08ee77c224b8fe"
+   }
+  ],
+  "activityControls": [
+   "Активности у Gemini апликацијама"
+  ],
+  "safeHtmlItem": [
+   {
+    "html": "<p>Something went wrong. Please try again.</p>\n"
+   }
+  ]
+ },
+ {
+  "header": "Gemini апликације",
+  "title": "Послат је упит Zdravo Gemini,\nmolim te da izračunaš sledeći integral:\n\n$$Q_{unified} = \\int_0^{\\lambda/2} \\sqrt{u(r) \\cdot\n\\epsilon(r)} \\cdot \\sqrt[4]{ \\frac{2 \\cdot \\frac{2\\pi^2}{\\lambda^2} \\cdot r\n\\cdot (\\lambda/2 + r)^2}{ \\frac{E}{F_{max}} } } \\cdot 4\\pi r^2 dr$$\n\ngde je:\n- E = m_e c² ≈ 8.187 × 10^{-14} J\n- λ = h c / E ≈ 2.426 × 10^{-12} m (Comptonova talasna dužina elektrona)\n- Gornja granica integrala: λ/2 ≈ 1.213 × 10^{-12} m$\n- $u(r) = \\frac{h c (2\\pi)^{3/2}}{\\lambda^4} e^{-\\frac{2\\pi^2 r^2}{\\lambda^2}}$\n- $ε(r) = ε_0 exp\\left( \\frac{E}{F_{\\max}} \\frac{1}{\\lambda/2 + r} \\right)$, sa $F_max = c^4 / G ≈ 1.21 × 10^{44} N$ (Planckova sila)",
+  "time": "2026-01-26T15:01:42.467Z",
+  "products": [
+   "Gemini апликације"
+  ],
+  "details": [
+   {
+    "name": "https://gemini.google.com/app/ef08ee77c224b8fe",
+    "url": "https://gemini.google.com/app/ef08ee77c224b8fe"
+   }
+  ],
+  "activityControls": [
+   "Активности у Gemini апликацијама"
+  ],
+  "safeHtmlItem": [
+   {
+    "html": "<p>Evo mog plana. Recite mi ako želite nešto promijeniti prije nego što počnem istraživati.</p>\n<p>(1) Verifikuj vrednosti fizičkih konstanti (epsilon_0, h, c, G) i potvrdi konzistentnost sa datim parametrima (E, lambda, F_max).<br>\n(2) Izračunaj bezdimenzioni odnos E/F_max i proceni red veličine argumenta u eksponencijalnoj funkciji za epsilon(r). Odredi da li se epsilon(r) može aproksimirati sa epsilon_0.<br>\n(3) Analitički supstituiši izraze za u(r) i epsilon(r) u glavni integral Q_{unified} i uprosti algebarski izraz, posebno kombinujući korene i stepene.<br>\n(4) Izdvoji sve konstantne faktore ispred integrala kako bi se dobio čistiji podintegralni izraz koji zavisi samo od r.<br>\n(5) Analiziraj ponašanje podintegralne funkcije u granicama od 0 do lambda/2, s obzirom na Gaussov član u u(r) i polinomijalne članove.<br>\n(6) Izvrši aproksimativno ili numeričko izračunavanje definisanog integrala dela koji zavisi od r (metodom smene promenljive ili numeričkom kvadraturom kao što je Simpsonovo pravilo).<br>\n(7) Pomnoži rezultat integracije sa prethodno izdvojenim konstantama kako bi se dobila konačna numerička vrednost za Q_{unified}.</p>\n"
+   }
+  ]
+ }
+]

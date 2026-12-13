@@ -1,0 +1,167 @@
+[
+ {
+  "conversation_index": 0,
+  "conversation_uuid": "1f33347b819b88c6",
+  "activity_index": 412,
+  "message_index": 46,
+  "field": "prompt",
+  "reason": "posao autora (van obima arhive)",
+  "approval": "individual",
+  "replaced_chars": 101,
+  "note": "Odobreno u formularu (chat), 13. 12. 2026"
+ },
+ {
+  "conversation_index": 1,
+  "conversation_uuid": "55f4d824adfc6eeb",
+  "activity_index": 332,
+  "message_index": 96,
+  "field": "prompt",
+  "reason": "lična istorija autora",
+  "approval": "individual",
+  "replaced_chars": 359,
+  "note": "Odobreno u formularu (chat), 13. 12. 2026"
+ },
+ {
+  "conversation_index": 1,
+  "conversation_uuid": "55f4d824adfc6eeb",
+  "activity_index": 332,
+  "message_index": 97,
+  "field": "response",
+  "reason": "lična istorija autora (ponovljena u odgovoru)",
+  "approval": "individual",
+  "replaced_chars": 104,
+  "note": "Odobreno u formularu (chat), 13. 12. 2026"
+ },
+ {
+  "conversation_index": 1,
+  "conversation_uuid": "55f4d824adfc6eeb",
+  "activity_index": 332,
+  "message_index": 97,
+  "field": "response",
+  "reason": "lična istorija autora (ponovljena u odgovoru)",
+  "approval": "individual",
+  "replaced_chars": 32,
+  "note": "Odobreno u formularu (chat), 13. 12. 2026"
+ },
+ {
+  "conversation_index": 1,
+  "conversation_uuid": "55f4d824adfc6eeb",
+  "activity_index": 136,
+  "message_index": 116,
+  "field": "prompt",
+  "reason": "privatnost drugih osoba",
+  "approval": "individual",
+  "replaced_chars": 60,
+  "note": "Odobreno u formularu (chat), 13. 12. 2026"
+ },
+ {
+  "conversation_index": 6,
+  "conversation_uuid": "162830d20a6515ec",
+  "activity_index": 302,
+  "message_index": 0,
+  "field": "prompt",
+  "reason": "posao autora (van obima arhive)",
+  "approval": "individual",
+  "replaced_chars": 93,
+  "note": "Odobreno u formularu (chat), 13. 12. 2026"
+ },
+ {
+  "conversation_index": 6,
+  "conversation_uuid": "162830d20a6515ec",
+  "activity_index": 302,
+  "message_index": 1,
+  "field": "response",
+  "reason": "posao autora (van obima arhive)",
+  "approval": "individual",
+  "replaced_chars": 234,
+  "note": "Odobreno u formularu (chat), 13. 12. 2026"
+ },
+ {
+  "conversation_index": 6,
+  "conversation_uuid": "162830d20a6515ec",
+  "activity_index": 302,
+  "message_index": 1,
+  "field": "response",
+  "reason": "posao autora (van obima arhive)",
+  "approval": "individual",
+  "replaced_chars": 114,
+  "note": "Odobreno u formularu (chat), 13. 12. 2026"
+ },
+ {
+  "conversation_index": 6,
+  "conversation_uuid": "162830d20a6515ec",
+  "activity_index": 301,
+  "message_index": 2,
+  "field": "prompt",
+  "reason": "posao autora (van obima arhive)",
+  "approval": "individual",
+  "replaced_chars": 111,
+  "note": "Odobreno u formularu (chat), 13. 12. 2026"
+ },
+ {
+  "conversation_index": 6,
+  "conversation_uuid": "162830d20a6515ec",
+  "activity_index": 301,
+  "message_index": 3,
+  "field": "response",
+  "reason": "posao autora (van obima arhive)",
+  "approval": "individual",
+  "replaced_chars": 41,
+  "note": "Odobreno u formularu (chat), 13. 12. 2026"
+ },
+ {
+  "conversation_index": 11,
+  "conversation_uuid": "0e00edceac19c20c",
+  "activity_index": 91,
+  "message_index": 6,
+  "field": "prompt",
+  "reason": "lična istorija autora",
+  "approval": "individual",
+  "replaced_chars": 63,
+  "note": "Odobreno u formularu (chat), 13. 12. 2026"
+ },
+ {
+  "conversation_index": 11,
+  "conversation_uuid": "0e00edceac19c20c",
+  "activity_index": 89,
+  "message_index": 11,
+  "field": "response",
+  "reason": "lična istorija autora (ponovljena u odgovoru)",
+  "approval": "individual",
+  "replaced_chars": 33,
+  "note": "Odobreno u formularu (chat), 13. 12. 2026"
+ },
+ {
+  "conversation_index": 13,
+  "conversation_uuid": "bfa986d2ae62cfa9",
+  "activity_index": 63,
+  "message_index": 0,
+  "field": "attachment",
+  "asset": "gemini/assets/2026-05-18_teorija-postojanja-i-fizika_01.docx",
+  "reason": "slika iz spoljnog izvora uklonjena iz priloga po želji autora",
+  "approval": "individual",
+  "note": "Odobreno u chatu 13. 12. 2026"
+ },
+ {
+  "conversation_index": 13,
+  "conversation_uuid": "bfa986d2ae62cfa9",
+  "activity_index": 60,
+  "message_index": 6,
+  "field": "attachment",
+  "asset": "gemini/assets/2026-05-18_teorija-postojanja-i-fizika_02.docx",
+  "reason": "slika iz spoljnog izvora uklonjena iz priloga po želji autora",
+  "approval": "individual",
+  "note": "Odobreno u chatu 13. 12. 2026"
+ },
+ {
+  "conversation_index": 13,
+  "conversation_uuid": "bfa986d2ae62cfa9",
+  "activity_index": 52,
+  "message_index": 20,
+  "field": "attachment",
+  "asset": "gemini/assets/2026-05-18_teorija-postojanja-i-fizika_04.docx",
+  "reason": "slika iz spoljnog izvora uklonjena iz priloga po želji autora",
+  "approval": "individual",
+  "note": "Odobreno u chatu 13. 12. 2026"
+ }
+]

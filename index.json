@@ -1827,6 +1827,42 @@
   "tags": []
  },
  {
+  "title": "Zdravo, sledi tekst od oko tridesetak strana, ali koji ću …",
+  "title_note": "izvoz ne beleži naslove razgovora; naslov je početak prvog upita. Ove razmene su u aktivnost dodate preko deljenog linka; u Gemini aplikaciji ih autor pronalazi unutar razgovora „Dečja percepcija vremena: 2-7 godina“ (app/55f4d824adfc6eeb, u arhivi razgovor od 2025-09-19), a izvoz ih beleži pod posebnim identifikatorom (provera autora, 13. 12. 2026)",
+  "assistant": "Gemini (Google)",
+  "created_utc": "2025-08-08T19:28:03.286Z",
+  "updated_utc": "2025-08-08T19:28:03.286Z",
+  "conversation_uuid": "1f33347b819b88c6",
+  "messages": 48,
+  "message_records": 24,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Gemini 2.5 Flash",
+   "Gemini 2.5 Pro"
+  ],
+  "model_note": "izvoz (Google Takeout, Gemini Apps aktivnost) ne beleži model; kandidati su najnoviji model svake porodice dostupan u Gemini aplikaciji na datume razmena, po zvaničnim beleškama o izdanjima",
+  "model_source": "date-inferred",
+  "model_evidence": [
+   "https://gemini.google/release-notes/"
+  ],
+  "topic": [
+   "physics",
+   "ancient-knowledge"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Google Takeout (Gemini Apps activity), 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-13",
+  "assets": [],
+  "file_md": "gemini/conversations/2025-08-08_zdravo-sledi-tekst-od-oko-tridesetak-strana-ali-koji-cu.md",
+  "file_json": "gemini/raw/2025-08-08_zdravo-sledi-tekst-od-oko-tridesetak-strana-ali-koji-cu.json",
+  "tags": []
+ },
+ {
   "title": "Gravitaciono skretanje fotona",
   "assistant": "ChatGPT (OpenAI)",
   "created_utc": "2025-08-13T09:25:44.437078Z",
@@ -2010,6 +2046,44 @@
   "tags": []
  },
  {
+  "title": "Dečja percepcija vremena: 2-7 godina",
+  "title_note": "naslov iz Gemini aplikacije, dostavio autor (izvoz ne beleži naslove)",
+  "assistant": "Gemini (Google)",
+  "created_utc": "2025-09-19T15:47:26.646Z",
+  "updated_utc": "2026-02-15T17:19:49.210Z",
+  "conversation_uuid": "55f4d824adfc6eeb",
+  "messages": 124,
+  "message_records": 62,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Gemini 2.5 Flash",
+   "Gemini 2.5 Pro",
+   "Gemini 3 Pro",
+   "Gemini 3 Flash"
+  ],
+  "model_note": "izvoz (Google Takeout, Gemini Apps aktivnost) ne beleži model; kandidati su najnoviji model svake porodice dostupan u Gemini aplikaciji na datume razmena, po zvaničnim beleškama o izdanjima; razgovor je trajao od 2025-09-19 do 2026-02-15, pa se model mogao menjati; autor se u prvoj poruci obraća sa „Gemini 2.5 Pro“; izvoz to ne beleži",
+  "model_source": "date-inferred",
+  "model_evidence": [
+   "https://gemini.google/release-notes/"
+  ],
+  "topic": [
+   "physics",
+   "mathematics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Google Takeout (Gemini Apps activity), 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-13",
+  "assets": [],
+  "file_md": "gemini/conversations/2025-09-19_decja-percepcija-vremena-2-7-godina.md",
+  "file_json": "gemini/raw/2025-09-19_decja-percepcija-vremena-2-7-godina.json",
+  "tags": []
+ },
+ {
   "title": "Time perception in young children",
   "assistant": "Claude (Anthropic)",
   "created_utc": "2025-09-21T13:26:43.611957Z",
@@ -2042,6 +2116,146 @@
   "assets": [],
   "file_md": "claude/conversations/2025-09-21_time-perception-in-young-children.md",
   "file_json": "claude/raw/2025-09-21_time-perception-in-young-children.json",
+  "tags": []
+ },
+ {
+  "title": "Jednačina direktne proporcionalnosti i izvodi",
+  "title_note": "naslov iz Gemini aplikacije, dostavio autor (izvoz ne beleži naslove)",
+  "assistant": "Gemini (Google)",
+  "created_utc": "2025-09-24T12:30:50.860Z",
+  "updated_utc": "2025-09-26T23:30:29.659Z",
+  "conversation_uuid": "97b46ca84d1a5485",
+  "messages": 12,
+  "message_records": 6,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Gemini 2.5 Flash",
+   "Gemini 2.5 Pro"
+  ],
+  "model_note": "izvoz (Google Takeout, Gemini Apps aktivnost) ne beleži model; kandidati su najnoviji model svake porodice dostupan u Gemini aplikaciji na datume razmena, po zvaničnim beleškama o izdanjima",
+  "model_source": "date-inferred",
+  "model_evidence": [
+   "https://gemini.google/release-notes/"
+  ],
+  "topic": [
+   "mathematics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Google Takeout (Gemini Apps activity), 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-13",
+  "assets": [],
+  "file_md": "gemini/conversations/2025-09-24_jednacina-direktne-proporcionalnosti-i-izvodi.md",
+  "file_json": "gemini/raw/2025-09-24_jednacina-direktne-proporcionalnosti-i-izvodi.json",
+  "tags": []
+ },
+ {
+  "title": "Demistifikacija Lagranžijana: Energija i Kretanje",
+  "title_note": "naslov iz Gemini aplikacije, dostavio autor (izvoz ne beleži naslove)",
+  "assistant": "Gemini (Google)",
+  "created_utc": "2025-09-25T09:34:27.463Z",
+  "updated_utc": "2025-09-25T10:56:42.289Z",
+  "conversation_uuid": "1c8d3f32e30d308a",
+  "messages": 4,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Gemini 2.5 Flash",
+   "Gemini 2.5 Pro"
+  ],
+  "model_note": "izvoz (Google Takeout, Gemini Apps aktivnost) ne beleži model; kandidati su najnoviji model svake porodice dostupan u Gemini aplikaciji na datume razmena, po zvaničnim beleškama o izdanjima",
+  "model_source": "date-inferred",
+  "model_evidence": [
+   "https://gemini.google/release-notes/"
+  ],
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Google Takeout (Gemini Apps activity), 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-13",
+  "assets": [],
+  "file_md": "gemini/conversations/2025-09-25_demistifikacija-lagranzijana-energija-i-kretanje.md",
+  "file_json": "gemini/raw/2025-09-25_demistifikacija-lagranzijana-energija-i-kretanje.json",
+  "tags": []
+ },
+ {
+  "title": "Sudari čestica: rezultati i objašnjenja",
+  "title_note": "naslov iz Gemini aplikacije, dostavio autor (izvoz ne beleži naslove)",
+  "assistant": "Gemini (Google)",
+  "created_utc": "2025-09-30T01:18:36.619Z",
+  "updated_utc": "2025-09-30T02:02:34.845Z",
+  "conversation_uuid": "d2a3dbffaaaeb158",
+  "messages": 10,
+  "message_records": 5,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Gemini 2.5 Flash",
+   "Gemini 2.5 Pro"
+  ],
+  "model_note": "izvoz (Google Takeout, Gemini Apps aktivnost) ne beleži model; kandidati su najnoviji model svake porodice dostupan u Gemini aplikaciji na datume razmena, po zvaničnim beleškama o izdanjima",
+  "model_source": "date-inferred",
+  "model_evidence": [
+   "https://gemini.google/release-notes/"
+  ],
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Google Takeout (Gemini Apps activity), 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-13",
+  "assets": [],
+  "file_md": "gemini/conversations/2025-09-30_sudari-cestica-rezultati-i-objasnjenja.md",
+  "file_json": "gemini/raw/2025-09-30_sudari-cestica-rezultati-i-objasnjenja.json",
+  "tags": []
+ },
+ {
+  "title": "General Relativity: A Global Achievement",
+  "title_note": "naslov iz Gemini aplikacije, dostavio autor (izvoz ne beleži naslove)",
+  "assistant": "Gemini (Google)",
+  "created_utc": "2025-10-04T17:18:20.348Z",
+  "updated_utc": "2025-10-04T21:29:22.218Z",
+  "conversation_uuid": "5d82bf60eb4532ba",
+  "messages": 10,
+  "message_records": 5,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Gemini 2.5 Flash",
+   "Gemini 2.5 Pro"
+  ],
+  "model_note": "izvoz (Google Takeout, Gemini Apps aktivnost) ne beleži model; kandidati su najnoviji model svake porodice dostupan u Gemini aplikaciji na datume razmena, po zvaničnim beleškama o izdanjima",
+  "model_source": "date-inferred",
+  "model_evidence": [
+   "https://gemini.google/release-notes/"
+  ],
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "en",
+  "source": "Google Takeout (Gemini Apps activity), 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-13",
+  "assets": [],
+  "file_md": "gemini/conversations/2025-10-04_general-relativity-a-global-achievement.md",
+  "file_json": "gemini/raw/2025-10-04_general-relativity-a-global-achievement.json",
   "tags": []
  },
  {
@@ -2234,6 +2448,85 @@
   "tags": []
  },
  {
+  "title": "Predlozi za zajedničko istraživanje",
+  "title_note": "naslov iz Gemini aplikacije, dostavio autor (izvoz ne beleži naslove)",
+  "assistant": "Gemini (Google)",
+  "created_utc": "2025-12-12T12:02:30.814Z",
+  "updated_utc": "2026-03-06T20:07:02.355Z",
+  "conversation_uuid": "162830d20a6515ec",
+  "messages": 8,
+  "message_records": 4,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Gemini 2.5 Flash",
+   "Gemini 3 Pro",
+   "Gemini 3 Flash",
+   "Gemini 3.1 Pro"
+  ],
+  "model_note": "izvoz (Google Takeout, Gemini Apps aktivnost) ne beleži model; kandidati su najnoviji model svake porodice dostupan u Gemini aplikaciji na datume razmena, po zvaničnim beleškama o izdanjima; razgovor je trajao od 2025-12-12 do 2026-03-06, pa se model mogao menjati",
+  "model_source": "date-inferred",
+  "model_evidence": [
+   "https://gemini.google/release-notes/"
+  ],
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Google Takeout (Gemini Apps activity), 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-13",
+  "assets": [],
+  "file_md": "gemini/conversations/2025-12-12_predlozi-za-zajednicko-istrazivanje.md",
+  "file_json": "gemini/raw/2025-12-12_predlozi-za-zajednicko-istrazivanje.json",
+  "tags": []
+ },
+ {
+  "title": "Zenonovi paradoksi kretanja i njihova rešenja",
+  "title_note": "naslov iz Gemini aplikacije, dostavio autor (izvoz ne beleži naslove)",
+  "assistant": "Gemini (Google)",
+  "created_utc": "2026-01-05T12:25:46.948Z",
+  "updated_utc": "2026-01-29T11:45:05.054Z",
+  "conversation_uuid": "2eb7638127c97271",
+  "messages": 241,
+  "message_records": 121,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Gemini 3 Flash",
+   "Gemini 3 Pro"
+  ],
+  "model_note": "izvoz (Google Takeout, Gemini Apps aktivnost) ne beleži model; kandidati su najnoviji model svake porodice dostupan u Gemini aplikaciji na datume razmena, po zvaničnim beleškama o izdanjima",
+  "model_source": "date-inferred",
+  "model_evidence": [
+   "https://gemini.google/release-notes/"
+  ],
+  "topic": [
+   "physics",
+   "mathematics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Google Takeout (Gemini Apps activity), 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-13",
+  "assets": [
+   {
+    "file": "gemini/assets/2026-01-05_zenonovi-paradoksi-kretanja-i-njihova-resenja_01.docx",
+    "title": "Gaus.docx",
+    "provenance": "author-uploaded"
+   }
+  ],
+  "file_md": "gemini/conversations/2026-01-05_zenonovi-paradoksi-kretanja-i-njihova-resenja.md",
+  "file_json": "gemini/raw/2026-01-05_zenonovi-paradoksi-kretanja-i-njihova-resenja.json",
+  "tags": []
+ },
+ {
   "title": "Precesija Merkurove orbite",
   "assistant": "ChatGPT (OpenAI)",
   "created_utc": "2026-01-18T02:06:02.345138Z",
@@ -2332,6 +2625,41 @@
   "tags": []
  },
  {
+  "title": "Integralni Izračun Fizikalnih Veličina",
+  "title_note": "naslov iz Gemini aplikacije, dostavio autor (izvoz ne beleži naslove)",
+  "assistant": "Gemini (Google)",
+  "created_utc": "2026-01-26T15:01:42.467Z",
+  "updated_utc": "2026-01-26T15:03:54.710Z",
+  "conversation_uuid": "ef08ee77c224b8fe",
+  "messages": 4,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Gemini 3 Flash",
+   "Gemini 3 Pro"
+  ],
+  "model_note": "izvoz (Google Takeout, Gemini Apps aktivnost) ne beleži model; kandidati su najnoviji model svake porodice dostupan u Gemini aplikaciji na datume razmena, po zvaničnim beleškama o izdanjima",
+  "model_source": "date-inferred",
+  "model_evidence": [
+   "https://gemini.google/release-notes/"
+  ],
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Google Takeout (Gemini Apps activity), 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-13",
+  "assets": [],
+  "file_md": "gemini/conversations/2026-01-26_integralni-izracun-fizikalnih-velicina.md",
+  "file_json": "gemini/raw/2026-01-26_integralni-izracun-fizikalnih-velicina.json",
+  "tags": []
+ },
+ {
   "title": "Gamma-gamma procesi",
   "assistant": "ChatGPT (OpenAI)",
   "created_utc": "2026-01-29T12:24:14.162862Z",
@@ -2418,6 +2746,200 @@
   "assets": [],
   "file_md": "chatgpt/conversations/2026-02-05_pregled-godine-uz-chatgpt.md",
   "file_json": "chatgpt/raw/2026-02-05_pregled-godine-uz-chatgpt.json",
+  "tags": []
+ },
+ {
+  "title": "Analiza i korekcija filozofskog teksta",
+  "title_note": "naslov iz Gemini aplikacije, dostavio autor (izvoz ne beleži naslove)",
+  "assistant": "Gemini (Google)",
+  "created_utc": "2026-02-27T09:28:04.814Z",
+  "updated_utc": "2026-03-15T14:45:08.487Z",
+  "conversation_uuid": "f642e413ac541df7",
+  "messages": 20,
+  "message_records": 10,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Gemini 3 Flash",
+   "Gemini 3.1 Pro"
+  ],
+  "model_note": "izvoz (Google Takeout, Gemini Apps aktivnost) ne beleži model; kandidati su najnoviji model svake porodice dostupan u Gemini aplikaciji na datume razmena, po zvaničnim beleškama o izdanjima; razgovor je trajao od 2026-02-27 do 2026-03-15, pa se model mogao menjati",
+  "model_source": "date-inferred",
+  "model_evidence": [
+   "https://gemini.google/release-notes/"
+  ],
+  "topic": [
+   "physics",
+   "mathematics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Google Takeout (Gemini Apps activity), 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-13",
+  "assets": [
+   {
+    "file": "gemini/assets/2026-02-27_analiza-i-korekcija-filozofskog-teksta_01.docx",
+    "title": "FOUNDATIONS_1.docx",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "gemini/assets/2026-02-27_analiza-i-korekcija-filozofskog-teksta_02.docx",
+    "title": "FOUNDATIONS_1 -.docx",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "gemini/assets/2026-02-27_analiza-i-korekcija-filozofskog-teksta_03.docx",
+    "title": "Foundations 2 -.docx",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "gemini/assets/2026-02-27_analiza-i-korekcija-filozofskog-teksta_04.docx",
+    "title": "FOUNDATIONS_DKO-0_zd.docx",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "gemini/assets/2026-02-27_analiza-i-korekcija-filozofskog-teksta_05.docx",
+    "title": "FOUNDATIONS_zd&AI.docx",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "gemini/assets/2026-02-27_analiza-i-korekcija-filozofskog-teksta_06.docx",
+    "title": "FOUNDATIONS_zd&AI.docx",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "gemini/assets/2026-02-27_analiza-i-korekcija-filozofskog-teksta_07.docx",
+    "title": "FOUNDATIONS_DKO-0_zd.docx",
+    "provenance": "author-uploaded"
+   }
+  ],
+  "file_md": "gemini/conversations/2026-02-27_analiza-i-korekcija-filozofskog-teksta.md",
+  "file_json": "gemini/raw/2026-02-27_analiza-i-korekcija-filozofskog-teksta.json",
+  "tags": []
+ },
+ {
+  "title": "Ksantoska stela: Pseudoistorija vs. Nauka",
+  "title_note": "naslov iz Gemini aplikacije, dostavio autor (izvoz ne beleži naslove)",
+  "assistant": "Gemini (Google)",
+  "created_utc": "2026-03-04T01:58:55.485Z",
+  "updated_utc": "2026-03-04T02:03:33.401Z",
+  "conversation_uuid": "475c78dc571c9b53",
+  "messages": 4,
+  "message_records": 2,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Gemini 3 Flash",
+   "Gemini 3.1 Pro"
+  ],
+  "model_note": "izvoz (Google Takeout, Gemini Apps aktivnost) ne beleži model; kandidati su najnoviji model svake porodice dostupan u Gemini aplikaciji na datume razmena, po zvaničnim beleškama o izdanjima",
+  "model_source": "date-inferred",
+  "model_evidence": [
+   "https://gemini.google/release-notes/"
+  ],
+  "topic": [
+   "ancient-knowledge"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Google Takeout (Gemini Apps activity), 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-13",
+  "assets": [],
+  "file_md": "gemini/conversations/2026-03-04_ksantoska-stela-pseudoistorija-vs-nauka.md",
+  "file_json": "gemini/raw/2026-03-04_ksantoska-stela-pseudoistorija-vs-nauka.json",
+  "tags": []
+ },
+ {
+  "title": "Analiza Fizike: Solitoni i Unifikacija",
+  "title_note": "naslov iz Gemini aplikacije, dostavio autor (izvoz ne beleži naslove)",
+  "assistant": "Gemini (Google)",
+  "created_utc": "2026-03-29T11:47:42.965Z",
+  "updated_utc": "2026-04-01T09:19:23.944Z",
+  "conversation_uuid": "0e00edceac19c20c",
+  "messages": 22,
+  "message_records": 11,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Gemini 3 Flash",
+   "Gemini 3.1 Pro"
+  ],
+  "model_note": "izvoz (Google Takeout, Gemini Apps aktivnost) ne beleži model; kandidati su najnoviji model svake porodice dostupan u Gemini aplikaciji na datume razmena, po zvaničnim beleškama o izdanjima; razgovor je trajao od 2026-03-29 do 2026-04-01, pa se model mogao menjati",
+  "model_source": "date-inferred",
+  "model_evidence": [
+   "https://gemini.google/release-notes/"
+  ],
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Google Takeout (Gemini Apps activity), 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-13",
+  "assets": [
+   {
+    "file": "gemini/assets/2026-03-29_analiza-fizike-solitoni-i-unifikacija_01.pdf",
+    "title": "2_FundamentalPhysics_Appendixes.pdf",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "gemini/assets/2026-03-29_analiza-fizike-solitoni-i-unifikacija_02.pdf",
+    "title": "1_FundamentalPhysics.pdf",
+    "provenance": "author-uploaded"
+   }
+  ],
+  "file_md": "gemini/conversations/2026-03-29_analiza-fizike-solitoni-i-unifikacija.md",
+  "file_json": "gemini/raw/2026-03-29_analiza-fizike-solitoni-i-unifikacija.json",
+  "tags": []
+ },
+ {
+  "title": "Deca i sila kroz igru",
+  "title_note": "naslov iz Gemini aplikacije, dostavio autor (izvoz ne beleži naslove)",
+  "assistant": "Gemini (Google)",
+  "created_utc": "2026-04-05T11:26:40.989Z",
+  "updated_utc": "2026-04-05T15:36:47.011Z",
+  "conversation_uuid": "d1728a54acde0bff",
+  "messages": 13,
+  "message_records": 7,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Gemini 3 Flash",
+   "Gemini 3.1 Pro"
+  ],
+  "model_note": "izvoz (Google Takeout, Gemini Apps aktivnost) ne beleži model; kandidati su najnoviji model svake porodice dostupan u Gemini aplikaciji na datume razmena, po zvaničnim beleškama o izdanjima",
+  "model_source": "date-inferred",
+  "model_evidence": [
+   "https://gemini.google/release-notes/"
+  ],
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Google Takeout (Gemini Apps activity), 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-13",
+  "assets": [
+   {
+    "file": "gemini/assets/2026-04-05_deca-i-sila-kroz-igru_01.mp4",
+    "title": "video.mp4",
+    "provenance": "assistant-generated"
+   }
+  ],
+  "file_md": "gemini/conversations/2026-04-05_deca-i-sila-kroz-igru.md",
+  "file_json": "gemini/raw/2026-04-05_deca-i-sila-kroz-igru.json",
   "tags": []
  },
  {
@@ -2856,6 +3378,64 @@
   "tags": []
  },
  {
+  "title": "Teorija postojanja i fizika",
+  "title_note": "naslov iz Gemini aplikacije, dostavio autor (izvoz ne beleži naslove)",
+  "assistant": "Gemini (Google)",
+  "created_utc": "2026-05-18T22:16:54.733Z",
+  "updated_utc": "2026-05-20T12:39:38.669Z",
+  "conversation_uuid": "bfa986d2ae62cfa9",
+  "messages": 28,
+  "message_records": 14,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Gemini 3 Flash",
+   "Gemini 3.1 Pro",
+   "Gemini 3.5 Flash"
+  ],
+  "model_note": "izvoz (Google Takeout, Gemini Apps aktivnost) ne beleži model; kandidati su najnoviji model svake porodice dostupan u Gemini aplikaciji na datume razmena, po zvaničnim beleškama o izdanjima",
+  "model_source": "date-inferred",
+  "model_evidence": [
+   "https://gemini.google/release-notes/"
+  ],
+  "topic": [
+   "physics",
+   "ancient-knowledge"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Google Takeout (Gemini Apps activity), 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-13",
+  "assets": [
+   {
+    "file": "gemini/assets/2026-05-18_teorija-postojanja-i-fizika_01.docx",
+    "title": "UvodZaMojuTeoriju_ispravljeno_v2.docx",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "gemini/assets/2026-05-18_teorija-postojanja-i-fizika_02.docx",
+    "title": "UvodZaMojuTeoriju_ispravljeno_v2.docx",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "gemini/assets/2026-05-18_teorija-postojanja-i-fizika_03.docx",
+    "title": "Ovako bih ja učio decu u osnovnoj školi.docx",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "gemini/assets/2026-05-18_teorija-postojanja-i-fizika_04.docx",
+    "title": "UvodZaMojuTeoriju_ispravljeno_v3.docx",
+    "provenance": "author-uploaded"
+   }
+  ],
+  "file_md": "gemini/conversations/2026-05-18_teorija-postojanja-i-fizika.md",
+  "file_json": "gemini/raw/2026-05-18_teorija-postojanja-i-fizika.json",
+  "tags": []
+ },
+ {
   "title": "Analiza dokumenta sa prekoračenjem limita",
   "assistant": "Claude (Anthropic)",
   "created_utc": "2026-05-20T16:39:17.398172Z",
@@ -2959,6 +3539,41 @@
   ],
   "file_md": "chatgpt/conversations/2026-05-23_brzina-u-gravitacionom-polju.md",
   "file_json": "chatgpt/raw/2026-05-23_brzina-u-gravitacionom-polju.json",
+  "tags": []
+ },
+ {
+  "title": "Rekonstrukcija Jednačine Brzine i Zamene",
+  "title_note": "naslov iz Gemini aplikacije, dostavio autor (izvoz ne beleži naslove)",
+  "assistant": "Gemini (Google)",
+  "created_utc": "2026-05-23T16:46:41.009Z",
+  "updated_utc": "2026-05-23T16:46:41.009Z",
+  "conversation_uuid": "c4d643c023d92e32",
+  "messages": 2,
+  "message_records": 1,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Gemini 3.5 Flash",
+   "Gemini 3.1 Pro"
+  ],
+  "model_note": "izvoz (Google Takeout, Gemini Apps aktivnost) ne beleži model; kandidati su najnoviji model svake porodice dostupan u Gemini aplikaciji na datume razmena, po zvaničnim beleškama o izdanjima",
+  "model_source": "date-inferred",
+  "model_evidence": [
+   "https://gemini.google/release-notes/"
+  ],
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Google Takeout (Gemini Apps activity), 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-13",
+  "assets": [],
+  "file_md": "gemini/conversations/2026-05-23_rekonstrukcija-jednacine-brzine-i-zamene.md",
+  "file_json": "gemini/raw/2026-05-23_rekonstrukcija-jednacine-brzine-i-zamene.json",
   "tags": []
  },
  {
@@ -3216,6 +3831,87 @@
   ],
   "file_md": "chatgpt/conversations/2026-06-22_analiza-teksta-u-nastajanju.md",
   "file_json": "chatgpt/raw/2026-06-22_analiza-teksta-u-nastajanju.json",
+  "tags": []
+ },
+ {
+  "title": "Konzistentni glatki kontinuum kao osnova postojanja",
+  "title_note": "naslov iz Gemini aplikacije, dostavio autor (izvoz ne beleži naslove)",
+  "assistant": "Gemini (Google)",
+  "created_utc": "2026-06-28T17:34:09.234Z",
+  "updated_utc": "2026-06-30T16:39:45.202Z",
+  "conversation_uuid": "88c5f8b13ac68056",
+  "messages": 32,
+  "message_records": 16,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Gemini 3.5 Flash",
+   "Gemini 3.1 Pro"
+  ],
+  "model_note": "izvoz (Google Takeout, Gemini Apps aktivnost) ne beleži model; kandidati su najnoviji model svake porodice dostupan u Gemini aplikaciji na datume razmena, po zvaničnim beleškama o izdanjima",
+  "model_source": "date-inferred",
+  "model_evidence": [
+   "https://gemini.google/release-notes/"
+  ],
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Google Takeout (Gemini Apps activity), 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-13",
+  "assets": [
+   {
+    "file": "gemini/assets/2026-06-28_konzistentni-glatki-kontinuum-kao-osnova-postojanja_01.docx",
+    "title": "Ja.docx",
+    "provenance": "author-uploaded"
+   },
+   {
+    "file": "gemini/assets/2026-06-28_konzistentni-glatki-kontinuum-kao-osnova-postojanja_02.docx",
+    "title": "ET_h_konsenzus.docx",
+    "provenance": "author-uploaded"
+   }
+  ],
+  "file_md": "gemini/conversations/2026-06-28_konzistentni-glatki-kontinuum-kao-osnova-postojanja.md",
+  "file_json": "gemini/raw/2026-06-28_konzistentni-glatki-kontinuum-kao-osnova-postojanja.json",
+  "tags": []
+ },
+ {
+  "title": "Tvoja interpretacija Plankovog zakona",
+  "title_note": "naslov iz Gemini aplikacije, dostavio autor (izvoz ne beleži naslove)",
+  "assistant": "Gemini (Google)",
+  "created_utc": "2026-07-05T15:09:08.534Z",
+  "updated_utc": "2026-07-05T15:09:08.534Z",
+  "conversation_uuid": "46de179f46653de5",
+  "messages": 2,
+  "message_records": 1,
+  "branch_messages_omitted": 0,
+  "model": "nije zabeležen u izvozu",
+  "models": [],
+  "model_candidates": [
+   "Gemini 3.5 Flash",
+   "Gemini 3.1 Pro"
+  ],
+  "model_note": "izvoz (Google Takeout, Gemini Apps aktivnost) ne beleži model; kandidati su najnoviji model svake porodice dostupan u Gemini aplikaciji na datume razmena, po zvaničnim beleškama o izdanjima",
+  "model_source": "date-inferred",
+  "model_evidence": [
+   "https://gemini.google/release-notes/"
+  ],
+  "topic": [
+   "physics"
+  ],
+  "thinking_blocks": 0,
+  "thinking_blocks_unreadable": 0,
+  "thinking_kind": "none",
+  "language": "sr",
+  "source": "Google Takeout (Gemini Apps activity), 2026-12-02",
+  "processed_by": "Claude Opus 5.5 (Anthropic), 2026-12-13",
+  "assets": [],
+  "file_md": "gemini/conversations/2026-07-05_tvoja-interpretacija-plankovog-zakona.md",
+  "file_json": "gemini/raw/2026-07-05_tvoja-interpretacija-plankovog-zakona.json",
   "tags": []
  },
  {

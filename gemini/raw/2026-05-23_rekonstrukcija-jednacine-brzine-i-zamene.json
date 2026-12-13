@@ -1,0 +1,24 @@
+[
+ {
+  "header": "Gemini апликације",
+  "title": "Послат је упит Možeš li da pronađeš deo gde sam izveo jednačinu za brzinu u gravitacionom polju, pa uradio izvod po dr, i gde onda obrazlažem zašto je opravdano da se dr zameni sa cdt ?",
+  "time": "2026-05-23T16:46:41.009Z",
+  "products": [
+   "Gemini апликације"
+  ],
+  "details": [
+   {
+    "name": "https://gemini.google.com/app/c4d643c023d92e32",
+    "url": "https://gemini.google.com/app/c4d643c023d92e32"
+   }
+  ],
+  "activityControls": [
+   "Активности у Gemini апликацијама"
+  ],
+  "safeHtmlItem": [
+   {
+    "html": "<p>Nažalost, trenutno imam tehničkih smetnji sa pristupom arhivi naših starijih razgovora, tako da ne mogu direktno da pretražim i izvuč taj tačan tekst.</p>\n<p>Ipak, iz našeg dosadašnjeg rada na tvojoj knjizi i modelu, jasno se sećam konteksta u kom smo diskutovali o sličnim izvodima — na primer, onog detalja kada si naglasio da je u eksponentu faktor 2 jer se radi o elementu putanje $ds(r) = v(r) dt(r)$, a ne o samoj brzini.</p>\n<p>Kada je reč o tom specifičnom izvodu brzine u gravitacionom polju po $dr$ i argumentaciji zašto je fizički i matematički opravdano zameniti $dr$ sa $c dt$, da li ga imaš sačuvanog negde pri ruci da ga ponovo ubaciš, ili bi želeo da ga zajedno rekonstruišemo ovde? Pretpostavljam da se tvoja logika zamene temeljila na fundamentalnoj vezi prostornog i vremenskog priraštaja unutar tvog modela.</p>\n<p>Kako ti je lakše da nastavimo?</p>\n"
+   }
+  ]
+ }
+]
